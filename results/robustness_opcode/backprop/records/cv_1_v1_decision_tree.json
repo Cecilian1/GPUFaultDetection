@@ -1,0 +1,354 @@
+{
+  "signature": "943dbc57521aff52a4c98bbd8f91999b1a579bc4f3f6126f137ea80a9968ed6c",
+  "program": "backprop",
+  "stage": "cv",
+  "fold": 1,
+  "variant": "v1",
+  "model": "decision_tree",
+  "fit_inputs": [
+    "backprop_10",
+    "backprop_11",
+    "backprop_12",
+    "backprop_2",
+    "backprop_3",
+    "backprop_4",
+    "backprop_6",
+    "backprop_7",
+    "backprop_8"
+  ],
+  "eval_inputs": [
+    "backprop_1",
+    "backprop_5",
+    "backprop_9"
+  ],
+  "fit_rows": 23400,
+  "feature_count": 147,
+  "categorical_columns": [
+    "kernel_name",
+    "instruction_site"
+  ],
+  "feature_names": [
+    "kernel_name_bpnn_adjust_weights_cuda(float*,int,float*,int,float*,float*)",
+    "kernel_name_bpnn_layerforward_CUDA(float*,float*,float*,float*,int,int)",
+    "instruction_site_bpnn_adjust_weights_cuda(float*,int,float*,int,float*,float*)|0x0",
+    "instruction_site_bpnn_adjust_weights_cuda(float*,int,float*,int,float*,float*)|0x100",
+    "instruction_site_bpnn_adjust_weights_cuda(float*,int,float*,int,float*,float*)|0x110",
+    "instruction_site_bpnn_adjust_weights_cuda(float*,int,float*,int,float*,float*)|0x120",
+    "instruction_site_bpnn_adjust_weights_cuda(float*,int,float*,int,float*,float*)|0x130",
+    "instruction_site_bpnn_adjust_weights_cuda(float*,int,float*,int,float*,float*)|0x140",
+    "instruction_site_bpnn_adjust_weights_cuda(float*,int,float*,int,float*,float*)|0x150",
+    "instruction_site_bpnn_adjust_weights_cuda(float*,int,float*,int,float*,float*)|0x160",
+    "instruction_site_bpnn_adjust_weights_cuda(float*,int,float*,int,float*,float*)|0x170",
+    "instruction_site_bpnn_adjust_weights_cuda(float*,int,float*,int,float*,float*)|0x180",
+    "instruction_site_bpnn_adjust_weights_cuda(float*,int,float*,int,float*,float*)|0x190",
+    "instruction_site_bpnn_adjust_weights_cuda(float*,int,float*,int,float*,float*)|0x1a0",
+    "instruction_site_bpnn_adjust_weights_cuda(float*,int,float*,int,float*,float*)|0x1b0",
+    "instruction_site_bpnn_adjust_weights_cuda(float*,int,float*,int,float*,float*)|0x1c0",
+    "instruction_site_bpnn_adjust_weights_cuda(float*,int,float*,int,float*,float*)|0x1d0",
+    "instruction_site_bpnn_adjust_weights_cuda(float*,int,float*,int,float*,float*)|0x1f0",
+    "instruction_site_bpnn_adjust_weights_cuda(float*,int,float*,int,float*,float*)|0x20",
+    "instruction_site_bpnn_adjust_weights_cuda(float*,int,float*,int,float*,float*)|0x200",
+    "instruction_site_bpnn_adjust_weights_cuda(float*,int,float*,int,float*,float*)|0x210",
+    "instruction_site_bpnn_adjust_weights_cuda(float*,int,float*,int,float*,float*)|0x220",
+    "instruction_site_bpnn_adjust_weights_cuda(float*,int,float*,int,float*,float*)|0x230",
+    "instruction_site_bpnn_adjust_weights_cuda(float*,int,float*,int,float*,float*)|0x240",
+    "instruction_site_bpnn_adjust_weights_cuda(float*,int,float*,int,float*,float*)|0x250",
+    "instruction_site_bpnn_adjust_weights_cuda(float*,int,float*,int,float*,float*)|0x260",
+    "instruction_site_bpnn_adjust_weights_cuda(float*,int,float*,int,float*,float*)|0x270",
+    "instruction_site_bpnn_adjust_weights_cuda(float*,int,float*,int,float*,float*)|0x280",
+    "instruction_site_bpnn_adjust_weights_cuda(float*,int,float*,int,float*,float*)|0x290",
+    "instruction_site_bpnn_adjust_weights_cuda(float*,int,float*,int,float*,float*)|0x2e0",
+    "instruction_site_bpnn_adjust_weights_cuda(float*,int,float*,int,float*,float*)|0x2f0",
+    "instruction_site_bpnn_adjust_weights_cuda(float*,int,float*,int,float*,float*)|0x30",
+    "instruction_site_bpnn_adjust_weights_cuda(float*,int,float*,int,float*,float*)|0x300",
+    "instruction_site_bpnn_adjust_weights_cuda(float*,int,float*,int,float*,float*)|0x310",
+    "instruction_site_bpnn_adjust_weights_cuda(float*,int,float*,int,float*,float*)|0x320",
+    "instruction_site_bpnn_adjust_weights_cuda(float*,int,float*,int,float*,float*)|0x330",
+    "instruction_site_bpnn_adjust_weights_cuda(float*,int,float*,int,float*,float*)|0x340",
+    "instruction_site_bpnn_adjust_weights_cuda(float*,int,float*,int,float*,float*)|0x350",
+    "instruction_site_bpnn_adjust_weights_cuda(float*,int,float*,int,float*,float*)|0x360",
+    "instruction_site_bpnn_adjust_weights_cuda(float*,int,float*,int,float*,float*)|0x370",
+    "instruction_site_bpnn_adjust_weights_cuda(float*,int,float*,int,float*,float*)|0x380",
+    "instruction_site_bpnn_adjust_weights_cuda(float*,int,float*,int,float*,float*)|0x390",
+    "instruction_site_bpnn_adjust_weights_cuda(float*,int,float*,int,float*,float*)|0x3b0",
+    "instruction_site_bpnn_adjust_weights_cuda(float*,int,float*,int,float*,float*)|0x3c0",
+    "instruction_site_bpnn_adjust_weights_cuda(float*,int,float*,int,float*,float*)|0x3d0",
+    "instruction_site_bpnn_adjust_weights_cuda(float*,int,float*,int,float*,float*)|0x3e0",
+    "instruction_site_bpnn_adjust_weights_cuda(float*,int,float*,int,float*,float*)|0x3f0",
+    "instruction_site_bpnn_adjust_weights_cuda(float*,int,float*,int,float*,float*)|0x40",
+    "instruction_site_bpnn_adjust_weights_cuda(float*,int,float*,int,float*,float*)|0x400",
+    "instruction_site_bpnn_adjust_weights_cuda(float*,int,float*,int,float*,float*)|0x410",
+    "instruction_site_bpnn_adjust_weights_cuda(float*,int,float*,int,float*,float*)|0x50",
+    "instruction_site_bpnn_adjust_weights_cuda(float*,int,float*,int,float*,float*)|0x60",
+    "instruction_site_bpnn_adjust_weights_cuda(float*,int,float*,int,float*,float*)|0x70",
+    "instruction_site_bpnn_adjust_weights_cuda(float*,int,float*,int,float*,float*)|0x80",
+    "instruction_site_bpnn_adjust_weights_cuda(float*,int,float*,int,float*,float*)|0x90",
+    "instruction_site_bpnn_adjust_weights_cuda(float*,int,float*,int,float*,float*)|0xa0",
+    "instruction_site_bpnn_adjust_weights_cuda(float*,int,float*,int,float*,float*)|0xb0",
+    "instruction_site_bpnn_adjust_weights_cuda(float*,int,float*,int,float*,float*)|0xc0",
+    "instruction_site_bpnn_adjust_weights_cuda(float*,int,float*,int,float*,float*)|0xd0",
+    "instruction_site_bpnn_adjust_weights_cuda(float*,int,float*,int,float*,float*)|0xe0",
+    "instruction_site_bpnn_adjust_weights_cuda(float*,int,float*,int,float*,float*)|0xf0",
+    "instruction_site_bpnn_layerforward_CUDA(float*,float*,float*,float*,int,int)|0x0",
+    "instruction_site_bpnn_layerforward_CUDA(float*,float*,float*,float*,int,int)|0x100",
+    "instruction_site_bpnn_layerforward_CUDA(float*,float*,float*,float*,int,int)|0x110",
+    "instruction_site_bpnn_layerforward_CUDA(float*,float*,float*,float*,int,int)|0x120",
+    "instruction_site_bpnn_layerforward_CUDA(float*,float*,float*,float*,int,int)|0x130",
+    "instruction_site_bpnn_layerforward_CUDA(float*,float*,float*,float*,int,int)|0x170",
+    "instruction_site_bpnn_layerforward_CUDA(float*,float*,float*,float*,int,int)|0x180",
+    "instruction_site_bpnn_layerforward_CUDA(float*,float*,float*,float*,int,int)|0x190",
+    "instruction_site_bpnn_layerforward_CUDA(float*,float*,float*,float*,int,int)|0x1a0",
+    "instruction_site_bpnn_layerforward_CUDA(float*,float*,float*,float*,int,int)|0x1b0",
+    "instruction_site_bpnn_layerforward_CUDA(float*,float*,float*,float*,int,int)|0x1c0",
+    "instruction_site_bpnn_layerforward_CUDA(float*,float*,float*,float*,int,int)|0x1d0",
+    "instruction_site_bpnn_layerforward_CUDA(float*,float*,float*,float*,int,int)|0x1e0",
+    "instruction_site_bpnn_layerforward_CUDA(float*,float*,float*,float*,int,int)|0x1f0",
+    "instruction_site_bpnn_layerforward_CUDA(float*,float*,float*,float*,int,int)|0x20",
+    "instruction_site_bpnn_layerforward_CUDA(float*,float*,float*,float*,int,int)|0x200",
+    "instruction_site_bpnn_layerforward_CUDA(float*,float*,float*,float*,int,int)|0x210",
+    "instruction_site_bpnn_layerforward_CUDA(float*,float*,float*,float*,int,int)|0x220",
+    "instruction_site_bpnn_layerforward_CUDA(float*,float*,float*,float*,int,int)|0x230",
+    "instruction_site_bpnn_layerforward_CUDA(float*,float*,float*,float*,int,int)|0x240",
+    "instruction_site_bpnn_layerforward_CUDA(float*,float*,float*,float*,int,int)|0x250",
+    "instruction_site_bpnn_layerforward_CUDA(float*,float*,float*,float*,int,int)|0x260",
+    "instruction_site_bpnn_layerforward_CUDA(float*,float*,float*,float*,int,int)|0x270",
+    "instruction_site_bpnn_layerforward_CUDA(float*,float*,float*,float*,int,int)|0x280",
+    "instruction_site_bpnn_layerforward_CUDA(float*,float*,float*,float*,int,int)|0x2a0",
+    "instruction_site_bpnn_layerforward_CUDA(float*,float*,float*,float*,int,int)|0x2b0",
+    "instruction_site_bpnn_layerforward_CUDA(float*,float*,float*,float*,int,int)|0x2c0",
+    "instruction_site_bpnn_layerforward_CUDA(float*,float*,float*,float*,int,int)|0x2f0",
+    "instruction_site_bpnn_layerforward_CUDA(float*,float*,float*,float*,int,int)|0x30",
+    "instruction_site_bpnn_layerforward_CUDA(float*,float*,float*,float*,int,int)|0x300",
+    "instruction_site_bpnn_layerforward_CUDA(float*,float*,float*,float*,int,int)|0x310",
+    "instruction_site_bpnn_layerforward_CUDA(float*,float*,float*,float*,int,int)|0x320",
+    "instruction_site_bpnn_layerforward_CUDA(float*,float*,float*,float*,int,int)|0x340",
+    "instruction_site_bpnn_layerforward_CUDA(float*,float*,float*,float*,int,int)|0x360",
+    "instruction_site_bpnn_layerforward_CUDA(float*,float*,float*,float*,int,int)|0x380",
+    "instruction_site_bpnn_layerforward_CUDA(float*,float*,float*,float*,int,int)|0x390",
+    "instruction_site_bpnn_layerforward_CUDA(float*,float*,float*,float*,int,int)|0x3b0",
+    "instruction_site_bpnn_layerforward_CUDA(float*,float*,float*,float*,int,int)|0x3c0",
+    "instruction_site_bpnn_layerforward_CUDA(float*,float*,float*,float*,int,int)|0x3e0",
+    "instruction_site_bpnn_layerforward_CUDA(float*,float*,float*,float*,int,int)|0x3f0",
+    "instruction_site_bpnn_layerforward_CUDA(float*,float*,float*,float*,int,int)|0x40",
+    "instruction_site_bpnn_layerforward_CUDA(float*,float*,float*,float*,int,int)|0x400",
+    "instruction_site_bpnn_layerforward_CUDA(float*,float*,float*,float*,int,int)|0x430",
+    "instruction_site_bpnn_layerforward_CUDA(float*,float*,float*,float*,int,int)|0x450",
+    "instruction_site_bpnn_layerforward_CUDA(float*,float*,float*,float*,int,int)|0x460",
+    "instruction_site_bpnn_layerforward_CUDA(float*,float*,float*,float*,int,int)|0x470",
+    "instruction_site_bpnn_layerforward_CUDA(float*,float*,float*,float*,int,int)|0x480",
+    "instruction_site_bpnn_layerforward_CUDA(float*,float*,float*,float*,int,int)|0x490",
+    "instruction_site_bpnn_layerforward_CUDA(float*,float*,float*,float*,int,int)|0x4a0",
+    "instruction_site_bpnn_layerforward_CUDA(float*,float*,float*,float*,int,int)|0x4e0",
+    "instruction_site_bpnn_layerforward_CUDA(float*,float*,float*,float*,int,int)|0x4f0",
+    "instruction_site_bpnn_layerforward_CUDA(float*,float*,float*,float*,int,int)|0x50",
+    "instruction_site_bpnn_layerforward_CUDA(float*,float*,float*,float*,int,int)|0x500",
+    "instruction_site_bpnn_layerforward_CUDA(float*,float*,float*,float*,int,int)|0x540",
+    "instruction_site_bpnn_layerforward_CUDA(float*,float*,float*,float*,int,int)|0x550",
+    "instruction_site_bpnn_layerforward_CUDA(float*,float*,float*,float*,int,int)|0x560",
+    "instruction_site_bpnn_layerforward_CUDA(float*,float*,float*,float*,int,int)|0x5a0",
+    "instruction_site_bpnn_layerforward_CUDA(float*,float*,float*,float*,int,int)|0x5c0",
+    "instruction_site_bpnn_layerforward_CUDA(float*,float*,float*,float*,int,int)|0x5d0",
+    "instruction_site_bpnn_layerforward_CUDA(float*,float*,float*,float*,int,int)|0x620",
+    "instruction_site_bpnn_layerforward_CUDA(float*,float*,float*,float*,int,int)|0x660",
+    "instruction_site_bpnn_layerforward_CUDA(float*,float*,float*,float*,int,int)|0x680",
+    "instruction_site_bpnn_layerforward_CUDA(float*,float*,float*,float*,int,int)|0x6e0",
+    "instruction_site_bpnn_layerforward_CUDA(float*,float*,float*,float*,int,int)|0x70",
+    "instruction_site_bpnn_layerforward_CUDA(float*,float*,float*,float*,int,int)|0x720",
+    "instruction_site_bpnn_layerforward_CUDA(float*,float*,float*,float*,int,int)|0x730",
+    "instruction_site_bpnn_layerforward_CUDA(float*,float*,float*,float*,int,int)|0x740",
+    "instruction_site_bpnn_layerforward_CUDA(float*,float*,float*,float*,int,int)|0x780",
+    "instruction_site_bpnn_layerforward_CUDA(float*,float*,float*,float*,int,int)|0x7d0",
+    "instruction_site_bpnn_layerforward_CUDA(float*,float*,float*,float*,int,int)|0x7e0",
+    "instruction_site_bpnn_layerforward_CUDA(float*,float*,float*,float*,int,int)|0x7f0",
+    "instruction_site_bpnn_layerforward_CUDA(float*,float*,float*,float*,int,int)|0x80",
+    "instruction_site_bpnn_layerforward_CUDA(float*,float*,float*,float*,int,int)|0x90",
+    "instruction_site_bpnn_layerforward_CUDA(float*,float*,float*,float*,int,int)|0xa0",
+    "instruction_site_bpnn_layerforward_CUDA(float*,float*,float*,float*,int,int)|0xb0",
+    "instruction_site_bpnn_layerforward_CUDA(float*,float*,float*,float*,int,int)|0xc0",
+    "instruction_site_bpnn_layerforward_CUDA(float*,float*,float*,float*,int,int)|0xd0",
+    "instruction_site_bpnn_layerforward_CUDA(float*,float*,float*,float*,int,int)|0xe0",
+    "instruction_site_bpnn_layerforward_CUDA(float*,float*,float*,float*,int,int)|0xf0",
+    "kernel_index",
+    "instID",
+    "regNo",
+    "fip_pos",
+    "flip_0_to_1",
+    "blockID",
+    "blockTID"
+  ],
+  "fit_seconds": 0.18324699999357108,
+  "metrics": {
+    "rows": 7800,
+    "accuracy": 0.8928205128205128,
+    "macro_f1": 0.7704839121694739,
+    "balanced_accuracy": 0.8074237209403569,
+    "per_class": {
+      "Masked": {
+        "precision": 0.9917106254709872,
+        "recall": 0.9457420050305426,
+        "f1": 0.9681809821592791,
+        "support": 5566
+      },
+      "SDC": {
+        "precision": 0.44640883977900553,
+        "recall": 0.6905982905982906,
+        "f1": 0.5422818791946309,
+        "support": 585
+      },
+      "DUE": {
+        "precision": 0.8166351606805293,
+        "recall": 0.7859308671922377,
+        "f1": 0.8009888751545118,
+        "support": 1649
+      }
+    },
+    "confusion_matrix": [
+      [
+        5264,
+        173,
+        129
+      ],
+      [
+        19,
+        404,
+        162
+      ],
+      [
+        25,
+        328,
+        1296
+      ]
+    ]
+  },
+  "per_input": {
+    "backprop_1": {
+      "rows": 2600,
+      "accuracy": 0.8992307692307693,
+      "macro_f1": 0.7851104898641257,
+      "balanced_accuracy": 0.8131902358405297,
+      "per_class": {
+        "Masked": {
+          "precision": 0.9904386951631046,
+          "recall": 0.9477933261571583,
+          "f1": 0.9686468646864687,
+          "support": 1858
+        },
+        "SDC": {
+          "precision": 0.49310344827586206,
+          "recall": 0.6713615023474179,
+          "f1": 0.5685884691848907,
+          "support": 213
+        },
+        "DUE": {
+          "precision": 0.8157894736842105,
+          "recall": 0.8204158790170132,
+          "f1": 0.8180961357210179,
+          "support": 529
+        }
+      },
+      "confusion_matrix": [
+        [
+          1761,
+          60,
+          37
+        ],
+        [
+          9,
+          143,
+          61
+        ],
+        [
+          8,
+          87,
+          434
+        ]
+      ]
+    },
+    "backprop_5": {
+      "rows": 2600,
+      "accuracy": 0.8873076923076924,
+      "macro_f1": 0.7556678661857874,
+      "balanced_accuracy": 0.8057131170904173,
+      "per_class": {
+        "Masked": {
+          "precision": 0.9892290249433107,
+          "recall": 0.944775311315647,
+          "f1": 0.9664912766546663,
+          "support": 1847
+        },
+        "SDC": {
+          "precision": 0.3885350318471338,
+          "recall": 0.7176470588235294,
+          "f1": 0.5041322314049587,
+          "support": 170
+        },
+        "DUE": {
+          "precision": 0.842911877394636,
+          "recall": 0.7547169811320755,
+          "f1": 0.7963800904977375,
+          "support": 583
+        }
+      },
+      "confusion_matrix": [
+        [
+          1745,
+          62,
+          40
+        ],
+        [
+          6,
+          122,
+          42
+        ],
+        [
+          13,
+          130,
+          440
+        ]
+      ]
+    },
+    "backprop_9": {
+      "rows": 2600,
+      "accuracy": 0.8919230769230769,
+      "macro_f1": 0.7702883795172991,
+      "balanced_accuracy": 0.8062065079463258,
+      "per_class": {
+        "Masked": {
+          "precision": 0.9954699886749717,
+          "recall": 0.9446534121440086,
+          "f1": 0.9693961952026469,
+          "support": 1861
+        },
+        "SDC": {
+          "precision": 0.46179401993355484,
+          "recall": 0.6881188118811881,
+          "f1": 0.5526838966202783,
+          "support": 202
+        },
+        "DUE": {
+          "precision": 0.7917448405253283,
+          "recall": 0.7858472998137802,
+          "f1": 0.788785046728972,
+          "support": 537
+        }
+      },
+      "confusion_matrix": [
+        [
+          1758,
+          51,
+          52
+        ],
+        [
+          4,
+          139,
+          59
+        ],
+        [
+          4,
+          111,
+          422
+        ]
+      ]
+    }
+  }
+}

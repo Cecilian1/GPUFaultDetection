@@ -1,0 +1,299 @@
+{
+  "signature": "71335220cf1d47ecd55ccbf8efbac6d2f6281e1178fa379d51c5e719a5e471f5",
+  "program": "pathfinder",
+  "stage": "cv",
+  "fold": 2,
+  "variant": "v1_opcode",
+  "model": "linear_svm",
+  "fit_inputs": [
+    "pathfinder_1",
+    "pathfinder_11",
+    "pathfinder_12",
+    "pathfinder_3",
+    "pathfinder_4",
+    "pathfinder_5",
+    "pathfinder_7",
+    "pathfinder_8",
+    "pathfinder_9"
+  ],
+  "eval_inputs": [
+    "pathfinder_2",
+    "pathfinder_6",
+    "pathfinder_10"
+  ],
+  "fit_rows": 23400,
+  "feature_count": 90,
+  "categorical_columns": [
+    "kernel_name",
+    "instruction_site",
+    "opcode_family",
+    "opcode"
+  ],
+  "feature_names": [
+    "kernel_name_dynproc_kernel(int,int*,int*,int*,int,int,int,int)",
+    "instruction_site_dynproc_kernel(int,int*,int*,int*,int,int,int,int)|0x0",
+    "instruction_site_dynproc_kernel(int,int*,int*,int*,int,int,int,int)|0x100",
+    "instruction_site_dynproc_kernel(int,int*,int*,int*,int,int,int,int)|0x110",
+    "instruction_site_dynproc_kernel(int,int*,int*,int*,int,int,int,int)|0x140",
+    "instruction_site_dynproc_kernel(int,int*,int*,int*,int,int,int,int)|0x190",
+    "instruction_site_dynproc_kernel(int,int*,int*,int*,int,int,int,int)|0x1a0",
+    "instruction_site_dynproc_kernel(int,int*,int*,int*,int,int,int,int)|0x1b0",
+    "instruction_site_dynproc_kernel(int,int*,int*,int*,int,int,int,int)|0x1c0",
+    "instruction_site_dynproc_kernel(int,int*,int*,int*,int,int,int,int)|0x1d0",
+    "instruction_site_dynproc_kernel(int,int*,int*,int*,int,int,int,int)|0x1e0",
+    "instruction_site_dynproc_kernel(int,int*,int*,int*,int,int,int,int)|0x1f0",
+    "instruction_site_dynproc_kernel(int,int*,int*,int*,int,int,int,int)|0x20",
+    "instruction_site_dynproc_kernel(int,int*,int*,int*,int,int,int,int)|0x210",
+    "instruction_site_dynproc_kernel(int,int*,int*,int*,int,int,int,int)|0x220",
+    "instruction_site_dynproc_kernel(int,int*,int*,int*,int,int,int,int)|0x230",
+    "instruction_site_dynproc_kernel(int,int*,int*,int*,int,int,int,int)|0x240",
+    "instruction_site_dynproc_kernel(int,int*,int*,int*,int,int,int,int)|0x250",
+    "instruction_site_dynproc_kernel(int,int*,int*,int*,int,int,int,int)|0x290",
+    "instruction_site_dynproc_kernel(int,int*,int*,int*,int,int,int,int)|0x2a0",
+    "instruction_site_dynproc_kernel(int,int*,int*,int*,int,int,int,int)|0x2b0",
+    "instruction_site_dynproc_kernel(int,int*,int*,int*,int,int,int,int)|0x2c0",
+    "instruction_site_dynproc_kernel(int,int*,int*,int*,int,int,int,int)|0x2d0",
+    "instruction_site_dynproc_kernel(int,int*,int*,int*,int,int,int,int)|0x2f0",
+    "instruction_site_dynproc_kernel(int,int*,int*,int*,int,int,int,int)|0x30",
+    "instruction_site_dynproc_kernel(int,int*,int*,int*,int,int,int,int)|0x300",
+    "instruction_site_dynproc_kernel(int,int*,int*,int*,int,int,int,int)|0x310",
+    "instruction_site_dynproc_kernel(int,int*,int*,int*,int,int,int,int)|0x350",
+    "instruction_site_dynproc_kernel(int,int*,int*,int*,int,int,int,int)|0x360",
+    "instruction_site_dynproc_kernel(int,int*,int*,int*,int,int,int,int)|0x370",
+    "instruction_site_dynproc_kernel(int,int*,int*,int*,int,int,int,int)|0x380",
+    "instruction_site_dynproc_kernel(int,int*,int*,int*,int,int,int,int)|0x390",
+    "instruction_site_dynproc_kernel(int,int*,int*,int*,int,int,int,int)|0x3a0",
+    "instruction_site_dynproc_kernel(int,int*,int*,int*,int,int,int,int)|0x3b0",
+    "instruction_site_dynproc_kernel(int,int*,int*,int*,int,int,int,int)|0x3d0",
+    "instruction_site_dynproc_kernel(int,int*,int*,int*,int,int,int,int)|0x3f0",
+    "instruction_site_dynproc_kernel(int,int*,int*,int*,int,int,int,int)|0x40",
+    "instruction_site_dynproc_kernel(int,int*,int*,int*,int,int,int,int)|0x410",
+    "instruction_site_dynproc_kernel(int,int*,int*,int*,int,int,int,int)|0x420",
+    "instruction_site_dynproc_kernel(int,int*,int*,int*,int,int,int,int)|0x430",
+    "instruction_site_dynproc_kernel(int,int*,int*,int*,int,int,int,int)|0x480",
+    "instruction_site_dynproc_kernel(int,int*,int*,int*,int,int,int,int)|0x490",
+    "instruction_site_dynproc_kernel(int,int*,int*,int*,int,int,int,int)|0x4b0",
+    "instruction_site_dynproc_kernel(int,int*,int*,int*,int,int,int,int)|0x4c0",
+    "instruction_site_dynproc_kernel(int,int*,int*,int*,int,int,int,int)|0x4d0",
+    "instruction_site_dynproc_kernel(int,int*,int*,int*,int,int,int,int)|0x530",
+    "instruction_site_dynproc_kernel(int,int*,int*,int*,int,int,int,int)|0x550",
+    "instruction_site_dynproc_kernel(int,int*,int*,int*,int,int,int,int)|0x560",
+    "instruction_site_dynproc_kernel(int,int*,int*,int*,int,int,int,int)|0x570",
+    "instruction_site_dynproc_kernel(int,int*,int*,int*,int,int,int,int)|0x60",
+    "instruction_site_dynproc_kernel(int,int*,int*,int*,int,int,int,int)|0x70",
+    "instruction_site_dynproc_kernel(int,int*,int*,int*,int,int,int,int)|0x80",
+    "instruction_site_dynproc_kernel(int,int*,int*,int*,int,int,int,int)|0x90",
+    "instruction_site_dynproc_kernel(int,int*,int*,int*,int,int,int,int)|0xa0",
+    "instruction_site_dynproc_kernel(int,int*,int*,int*,int,int,int,int)|0xb0",
+    "instruction_site_dynproc_kernel(int,int*,int*,int*,int,int,int,int)|0xf0",
+    "opcode_family_BMOV",
+    "opcode_family_IADD3",
+    "opcode_family_IMAD",
+    "opcode_family_LDG",
+    "opcode_family_LDS",
+    "opcode_family_LEA",
+    "opcode_family_LOP3",
+    "opcode_family_PRMT",
+    "opcode_family_S2R",
+    "opcode_family_SEL",
+    "opcode_family_SHF",
+    "opcode_BMOV.32.CLEAR",
+    "opcode_IADD3",
+    "opcode_IMAD",
+    "opcode_IMAD.IADD",
+    "opcode_IMAD.MOV",
+    "opcode_IMAD.MOV.U32",
+    "opcode_IMAD.SHL.U32",
+    "opcode_IMAD.WIDE",
+    "opcode_LDG.E.SYS",
+    "opcode_LDS.U",
+    "opcode_LEA",
+    "opcode_LOP3.LUT",
+    "opcode_PRMT",
+    "opcode_S2R",
+    "opcode_SEL",
+    "opcode_SHF.R.S32.HI",
+    "kernel_index",
+    "instID",
+    "regNo",
+    "fip_pos",
+    "flip_0_to_1",
+    "blockID",
+    "blockTID"
+  ],
+  "fit_seconds": 0.31590540000615874,
+  "metrics": {
+    "rows": 7800,
+    "accuracy": 0.763974358974359,
+    "macro_f1": 0.6720882461170431,
+    "balanced_accuracy": 0.7430609444478903,
+    "per_class": {
+      "Masked": {
+        "precision": 0.928801102434543,
+        "recall": 0.7413382218148488,
+        "f1": 0.8245488836782546,
+        "support": 5455
+      },
+      "SDC": {
+        "precision": 0.32512733446519526,
+        "recall": 0.5759398496240602,
+        "f1": 0.4156266956049919,
+        "support": 665
+      },
+      "DUE": {
+        "precision": 0.6754850088183422,
+        "recall": 0.9119047619047619,
+        "f1": 0.7760891590678825,
+        "support": 1680
+      }
+    },
+    "confusion_matrix": [
+      [
+        4044,
+        717,
+        694
+      ],
+      [
+        240,
+        383,
+        42
+      ],
+      [
+        70,
+        78,
+        1532
+      ]
+    ]
+  },
+  "per_input": {
+    "pathfinder_2": {
+      "rows": 2600,
+      "accuracy": 0.7573076923076923,
+      "macro_f1": 0.6611646549609382,
+      "balanced_accuracy": 0.7405648037130002,
+      "per_class": {
+        "Masked": {
+          "precision": 0.9354166666666667,
+          "recall": 0.7312703583061889,
+          "f1": 0.8208409506398537,
+          "support": 1842
+        },
+        "SDC": {
+          "precision": 0.3009950248756219,
+          "recall": 0.5761904761904761,
+          "f1": 0.3954248366013072,
+          "support": 210
+        },
+        "DUE": {
+          "precision": 0.6609498680738787,
+          "recall": 0.9142335766423357,
+          "f1": 0.7672281776416539,
+          "support": 548
+        }
+      },
+      "confusion_matrix": [
+        [
+          1347,
+          259,
+          236
+        ],
+        [
+          68,
+          121,
+          21
+        ],
+        [
+          25,
+          22,
+          501
+        ]
+      ]
+    },
+    "pathfinder_6": {
+      "rows": 2600,
+      "accuracy": 0.7534615384615385,
+      "macro_f1": 0.6183943467269424,
+      "balanced_accuracy": 0.7247341879761184,
+      "per_class": {
+        "Masked": {
+          "precision": 0.943127962085308,
+          "recall": 0.7187822497420021,
+          "f1": 0.8158125915080527,
+          "support": 1938
+        },
+        "SDC": {
+          "precision": 0.1752021563342318,
+          "recall": 0.5241935483870968,
+          "f1": 0.26262626262626265,
+          "support": 124
+        },
+        "DUE": {
+          "precision": 0.6662234042553191,
+          "recall": 0.9312267657992565,
+          "f1": 0.7767441860465116,
+          "support": 538
+        }
+      },
+      "confusion_matrix": [
+        [
+          1393,
+          297,
+          248
+        ],
+        [
+          56,
+          65,
+          3
+        ],
+        [
+          28,
+          9,
+          501
+        ]
+      ]
+    },
+    "pathfinder_10": {
+      "rows": 2600,
+      "accuracy": 0.7811538461538462,
+      "macro_f1": 0.7191320093630494,
+      "balanced_accuracy": 0.7553098393614844,
+      "per_class": {
+        "Masked": {
+          "precision": 0.907446068197634,
+          "recall": 0.7785074626865671,
+          "f1": 0.8380462724935732,
+          "support": 1675
+        },
+        "SDC": {
+          "precision": 0.48641975308641977,
+          "recall": 0.595166163141994,
+          "f1": 0.5353260869565217,
+          "support": 331
+        },
+        "DUE": {
+          "precision": 0.6992084432717678,
+          "recall": 0.8922558922558923,
+          "f1": 0.7840236686390533,
+          "support": 594
+        }
+      },
+      "confusion_matrix": [
+        [
+          1304,
+          161,
+          210
+        ],
+        [
+          116,
+          197,
+          18
+        ],
+        [
+          17,
+          47,
+          530
+        ]
+      ]
+    }
+  }
+}

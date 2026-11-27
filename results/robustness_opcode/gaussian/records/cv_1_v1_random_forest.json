@@ -1,0 +1,299 @@
+{
+  "signature": "ffec85f5653cdb5d91fc35e8227794b43499fd51da70f590f257cfb8c1accd29",
+  "program": "gaussian",
+  "stage": "cv",
+  "fold": 1,
+  "variant": "v1",
+  "model": "random_forest",
+  "fit_inputs": [
+    "gaussian_10",
+    "gaussian_11",
+    "gaussian_12",
+    "gaussian_2",
+    "gaussian_3",
+    "gaussian_4",
+    "gaussian_6",
+    "gaussian_7",
+    "gaussian_8"
+  ],
+  "eval_inputs": [
+    "gaussian_1",
+    "gaussian_5",
+    "gaussian_9"
+  ],
+  "fit_rows": 23400,
+  "feature_count": 92,
+  "categorical_columns": [
+    "kernel_name",
+    "instruction_site"
+  ],
+  "feature_names": [
+    "kernel_name_Fan1(float*,float*,int,int)",
+    "kernel_name_Fan2(float*,float*,float*,int,int,int)",
+    "instruction_site_Fan1(float*,float*,int,int)|0x0",
+    "instruction_site_Fan1(float*,float*,int,int)|0x100",
+    "instruction_site_Fan1(float*,float*,int,int)|0x110",
+    "instruction_site_Fan1(float*,float*,int,int)|0x120",
+    "instruction_site_Fan1(float*,float*,int,int)|0x130",
+    "instruction_site_Fan1(float*,float*,int,int)|0x140",
+    "instruction_site_Fan1(float*,float*,int,int)|0x160",
+    "instruction_site_Fan1(float*,float*,int,int)|0x190",
+    "instruction_site_Fan1(float*,float*,int,int)|0x1a0",
+    "instruction_site_Fan1(float*,float*,int,int)|0x1b0",
+    "instruction_site_Fan1(float*,float*,int,int)|0x1c0",
+    "instruction_site_Fan1(float*,float*,int,int)|0x20",
+    "instruction_site_Fan1(float*,float*,int,int)|0x220",
+    "instruction_site_Fan1(float*,float*,int,int)|0x230",
+    "instruction_site_Fan1(float*,float*,int,int)|0x240",
+    "instruction_site_Fan1(float*,float*,int,int)|0x250",
+    "instruction_site_Fan1(float*,float*,int,int)|0x260",
+    "instruction_site_Fan1(float*,float*,int,int)|0x270",
+    "instruction_site_Fan1(float*,float*,int,int)|0x280",
+    "instruction_site_Fan1(float*,float*,int,int)|0x290",
+    "instruction_site_Fan1(float*,float*,int,int)|0x2a0",
+    "instruction_site_Fan1(float*,float*,int,int)|0x2b0",
+    "instruction_site_Fan1(float*,float*,int,int)|0x2d0",
+    "instruction_site_Fan1(float*,float*,int,int)|0x2f0",
+    "instruction_site_Fan1(float*,float*,int,int)|0x30",
+    "instruction_site_Fan1(float*,float*,int,int)|0x300",
+    "instruction_site_Fan1(float*,float*,int,int)|0x310",
+    "instruction_site_Fan1(float*,float*,int,int)|0x340",
+    "instruction_site_Fan1(float*,float*,int,int)|0x350",
+    "instruction_site_Fan1(float*,float*,int,int)|0x380",
+    "instruction_site_Fan1(float*,float*,int,int)|0x390",
+    "instruction_site_Fan1(float*,float*,int,int)|0x3a0",
+    "instruction_site_Fan1(float*,float*,int,int)|0x3c0",
+    "instruction_site_Fan1(float*,float*,int,int)|0x3d0",
+    "instruction_site_Fan1(float*,float*,int,int)|0x3e0",
+    "instruction_site_Fan1(float*,float*,int,int)|0x3f0",
+    "instruction_site_Fan1(float*,float*,int,int)|0x40",
+    "instruction_site_Fan1(float*,float*,int,int)|0x400",
+    "instruction_site_Fan1(float*,float*,int,int)|0x4a0",
+    "instruction_site_Fan1(float*,float*,int,int)|0x50",
+    "instruction_site_Fan1(float*,float*,int,int)|0x520",
+    "instruction_site_Fan1(float*,float*,int,int)|0x60",
+    "instruction_site_Fan1(float*,float*,int,int)|0x90",
+    "instruction_site_Fan1(float*,float*,int,int)|0xa0",
+    "instruction_site_Fan1(float*,float*,int,int)|0xa70",
+    "instruction_site_Fan1(float*,float*,int,int)|0xa80",
+    "instruction_site_Fan1(float*,float*,int,int)|0xb0",
+    "instruction_site_Fan1(float*,float*,int,int)|0xc0",
+    "instruction_site_Fan1(float*,float*,int,int)|0xd0",
+    "instruction_site_Fan1(float*,float*,int,int)|0xe0",
+    "instruction_site_Fan1(float*,float*,int,int)|0xf0",
+    "instruction_site_Fan2(float*,float*,float*,int,int,int)|0x0",
+    "instruction_site_Fan2(float*,float*,float*,int,int,int)|0x100",
+    "instruction_site_Fan2(float*,float*,float*,int,int,int)|0x110",
+    "instruction_site_Fan2(float*,float*,float*,int,int,int)|0x120",
+    "instruction_site_Fan2(float*,float*,float*,int,int,int)|0x130",
+    "instruction_site_Fan2(float*,float*,float*,int,int,int)|0x140",
+    "instruction_site_Fan2(float*,float*,float*,int,int,int)|0x150",
+    "instruction_site_Fan2(float*,float*,float*,int,int,int)|0x160",
+    "instruction_site_Fan2(float*,float*,float*,int,int,int)|0x170",
+    "instruction_site_Fan2(float*,float*,float*,int,int,int)|0x180",
+    "instruction_site_Fan2(float*,float*,float*,int,int,int)|0x190",
+    "instruction_site_Fan2(float*,float*,float*,int,int,int)|0x1a0",
+    "instruction_site_Fan2(float*,float*,float*,int,int,int)|0x1b0",
+    "instruction_site_Fan2(float*,float*,float*,int,int,int)|0x1d0",
+    "instruction_site_Fan2(float*,float*,float*,int,int,int)|0x20",
+    "instruction_site_Fan2(float*,float*,float*,int,int,int)|0x200",
+    "instruction_site_Fan2(float*,float*,float*,int,int,int)|0x210",
+    "instruction_site_Fan2(float*,float*,float*,int,int,int)|0x220",
+    "instruction_site_Fan2(float*,float*,float*,int,int,int)|0x230",
+    "instruction_site_Fan2(float*,float*,float*,int,int,int)|0x240",
+    "instruction_site_Fan2(float*,float*,float*,int,int,int)|0x250",
+    "instruction_site_Fan2(float*,float*,float*,int,int,int)|0x260",
+    "instruction_site_Fan2(float*,float*,float*,int,int,int)|0x270",
+    "instruction_site_Fan2(float*,float*,float*,int,int,int)|0x30",
+    "instruction_site_Fan2(float*,float*,float*,int,int,int)|0x40",
+    "instruction_site_Fan2(float*,float*,float*,int,int,int)|0x50",
+    "instruction_site_Fan2(float*,float*,float*,int,int,int)|0x60",
+    "instruction_site_Fan2(float*,float*,float*,int,int,int)|0x90",
+    "instruction_site_Fan2(float*,float*,float*,int,int,int)|0xa0",
+    "instruction_site_Fan2(float*,float*,float*,int,int,int)|0xb0",
+    "instruction_site_Fan2(float*,float*,float*,int,int,int)|0xc0",
+    "instruction_site_Fan2(float*,float*,float*,int,int,int)|0xd0",
+    "kernel_index",
+    "instID",
+    "regNo",
+    "fip_pos",
+    "flip_0_to_1",
+    "blockID",
+    "blockTID"
+  ],
+  "fit_seconds": 1.467974699997285,
+  "metrics": {
+    "rows": 7800,
+    "accuracy": 0.7844871794871795,
+    "macro_f1": 0.7338651208113398,
+    "balanced_accuracy": 0.7507990349204676,
+    "per_class": {
+      "Masked": {
+        "precision": 0.8932584269662921,
+        "recall": 0.9405010438413361,
+        "f1": 0.916271186440678,
+        "support": 2874
+      },
+      "SDC": {
+        "precision": 0.4250451535219747,
+        "recall": 0.5820280296784831,
+        "f1": 0.4913013221990257,
+        "support": 1213
+      },
+      "DUE": {
+        "precision": 0.8705428846771603,
+        "recall": 0.7298680312415836,
+        "f1": 0.7940228537943158,
+        "support": 3713
+      }
+    },
+    "confusion_matrix": [
+      [
+        2703,
+        126,
+        45
+      ],
+      [
+        149,
+        706,
+        358
+      ],
+      [
+        174,
+        829,
+        2710
+      ]
+    ]
+  },
+  "per_input": {
+    "gaussian_1": {
+      "rows": 2600,
+      "accuracy": 0.8123076923076923,
+      "macro_f1": 0.760025899606111,
+      "balanced_accuracy": 0.7790810320212552,
+      "per_class": {
+        "Masked": {
+          "precision": 0.9037698412698413,
+          "recall": 0.9499478623566214,
+          "f1": 0.9262836807320793,
+          "support": 959
+        },
+        "SDC": {
+          "precision": 0.4521575984990619,
+          "recall": 0.6211340206185567,
+          "f1": 0.5233441910966341,
+          "support": 388
+        },
+        "DUE": {
+          "precision": 0.9065155807365439,
+          "recall": 0.7661612130885874,
+          "f1": 0.8304498269896193,
+          "support": 1253
+        }
+      },
+      "confusion_matrix": [
+        [
+          911,
+          41,
+          7
+        ],
+        [
+          55,
+          241,
+          92
+        ],
+        [
+          42,
+          251,
+          960
+        ]
+      ]
+    },
+    "gaussian_5": {
+      "rows": 2600,
+      "accuracy": 0.7673076923076924,
+      "macro_f1": 0.7225938276531999,
+      "balanced_accuracy": 0.7477422704672888,
+      "per_class": {
+        "Masked": {
+          "precision": 0.8839285714285714,
+          "recall": 0.9388830347734457,
+          "f1": 0.9105774144098109,
+          "support": 949
+        },
+        "SDC": {
+          "precision": 0.39589905362776023,
+          "recall": 0.6197530864197531,
+          "f1": 0.48315688161693937,
+          "support": 405
+        },
+        "DUE": {
+          "precision": 0.8903966597077244,
+          "recall": 0.6845906902086677,
+          "f1": 0.7740471869328494,
+          "support": 1246
+        }
+      },
+      "confusion_matrix": [
+        [
+          891,
+          48,
+          10
+        ],
+        [
+          59,
+          251,
+          95
+        ],
+        [
+          58,
+          335,
+          853
+        ]
+      ]
+    },
+    "gaussian_9": {
+      "rows": 2600,
+      "accuracy": 0.7738461538461539,
+      "macro_f1": 0.7189460104178519,
+      "balanced_accuracy": 0.727038587084429,
+      "per_class": {
+        "Masked": {
+          "precision": 0.8920792079207921,
+          "recall": 0.932712215320911,
+          "f1": 0.9119433198380567,
+          "support": 966
+        },
+        "SDC": {
+          "precision": 0.4331983805668016,
+          "recall": 0.5095238095238095,
+          "f1": 0.4682713347921225,
+          "support": 420
+        },
+        "DUE": {
+          "precision": 0.8184306569343066,
+          "recall": 0.7388797364085667,
+          "f1": 0.7766233766233767,
+          "support": 1214
+        }
+      },
+      "confusion_matrix": [
+        [
+          901,
+          37,
+          28
+        ],
+        [
+          35,
+          214,
+          171
+        ],
+        [
+          74,
+          243,
+          897
+        ]
+      ]
+    }
+  }
+}

@@ -1,0 +1,386 @@
+{
+  "signature": "e4e25468d34ce227b5cc4a95f105fffca088cea4bfd3ed643b725dae4a937ee5",
+  "program": "mvt",
+  "stage": "cv",
+  "fold": 3,
+  "variant": "v1_opcode",
+  "model": "random_forest",
+  "fit_inputs": [
+    "mvt_1",
+    "mvt_10",
+    "mvt_12",
+    "mvt_2",
+    "mvt_4",
+    "mvt_5",
+    "mvt_6",
+    "mvt_8",
+    "mvt_9"
+  ],
+  "eval_inputs": [
+    "mvt_3",
+    "mvt_7",
+    "mvt_11"
+  ],
+  "fit_rows": 23400,
+  "feature_count": 177,
+  "categorical_columns": [
+    "kernel_name",
+    "instruction_site",
+    "opcode_family",
+    "opcode"
+  ],
+  "feature_names": [
+    "kernel_name_mvt_kernel1(int,float*,float*,float*)",
+    "kernel_name_mvt_kernel2(int,float*,float*,float*)",
+    "instruction_site_mvt_kernel1(int,float*,float*,float*)|0x0",
+    "instruction_site_mvt_kernel1(int,float*,float*,float*)|0x100",
+    "instruction_site_mvt_kernel1(int,float*,float*,float*)|0x110",
+    "instruction_site_mvt_kernel1(int,float*,float*,float*)|0x120",
+    "instruction_site_mvt_kernel1(int,float*,float*,float*)|0x130",
+    "instruction_site_mvt_kernel1(int,float*,float*,float*)|0x160",
+    "instruction_site_mvt_kernel1(int,float*,float*,float*)|0x170",
+    "instruction_site_mvt_kernel1(int,float*,float*,float*)|0x180",
+    "instruction_site_mvt_kernel1(int,float*,float*,float*)|0x1b0",
+    "instruction_site_mvt_kernel1(int,float*,float*,float*)|0x1c0",
+    "instruction_site_mvt_kernel1(int,float*,float*,float*)|0x1d0",
+    "instruction_site_mvt_kernel1(int,float*,float*,float*)|0x1f0",
+    "instruction_site_mvt_kernel1(int,float*,float*,float*)|0x20",
+    "instruction_site_mvt_kernel1(int,float*,float*,float*)|0x200",
+    "instruction_site_mvt_kernel1(int,float*,float*,float*)|0x210",
+    "instruction_site_mvt_kernel1(int,float*,float*,float*)|0x230",
+    "instruction_site_mvt_kernel1(int,float*,float*,float*)|0x240",
+    "instruction_site_mvt_kernel1(int,float*,float*,float*)|0x250",
+    "instruction_site_mvt_kernel1(int,float*,float*,float*)|0x270",
+    "instruction_site_mvt_kernel1(int,float*,float*,float*)|0x280",
+    "instruction_site_mvt_kernel1(int,float*,float*,float*)|0x290",
+    "instruction_site_mvt_kernel1(int,float*,float*,float*)|0x2b0",
+    "instruction_site_mvt_kernel1(int,float*,float*,float*)|0x2c0",
+    "instruction_site_mvt_kernel1(int,float*,float*,float*)|0x2d0",
+    "instruction_site_mvt_kernel1(int,float*,float*,float*)|0x2f0",
+    "instruction_site_mvt_kernel1(int,float*,float*,float*)|0x30",
+    "instruction_site_mvt_kernel1(int,float*,float*,float*)|0x300",
+    "instruction_site_mvt_kernel1(int,float*,float*,float*)|0x310",
+    "instruction_site_mvt_kernel1(int,float*,float*,float*)|0x330",
+    "instruction_site_mvt_kernel1(int,float*,float*,float*)|0x340",
+    "instruction_site_mvt_kernel1(int,float*,float*,float*)|0x350",
+    "instruction_site_mvt_kernel1(int,float*,float*,float*)|0x370",
+    "instruction_site_mvt_kernel1(int,float*,float*,float*)|0x380",
+    "instruction_site_mvt_kernel1(int,float*,float*,float*)|0x390",
+    "instruction_site_mvt_kernel1(int,float*,float*,float*)|0x3b0",
+    "instruction_site_mvt_kernel1(int,float*,float*,float*)|0x3c0",
+    "instruction_site_mvt_kernel1(int,float*,float*,float*)|0x3d0",
+    "instruction_site_mvt_kernel1(int,float*,float*,float*)|0x3f0",
+    "instruction_site_mvt_kernel1(int,float*,float*,float*)|0x40",
+    "instruction_site_mvt_kernel1(int,float*,float*,float*)|0x400",
+    "instruction_site_mvt_kernel1(int,float*,float*,float*)|0x410",
+    "instruction_site_mvt_kernel1(int,float*,float*,float*)|0x430",
+    "instruction_site_mvt_kernel1(int,float*,float*,float*)|0x440",
+    "instruction_site_mvt_kernel1(int,float*,float*,float*)|0x450",
+    "instruction_site_mvt_kernel1(int,float*,float*,float*)|0x470",
+    "instruction_site_mvt_kernel1(int,float*,float*,float*)|0x480",
+    "instruction_site_mvt_kernel1(int,float*,float*,float*)|0x490",
+    "instruction_site_mvt_kernel1(int,float*,float*,float*)|0x4b0",
+    "instruction_site_mvt_kernel1(int,float*,float*,float*)|0x4c0",
+    "instruction_site_mvt_kernel1(int,float*,float*,float*)|0x4d0",
+    "instruction_site_mvt_kernel1(int,float*,float*,float*)|0x4f0",
+    "instruction_site_mvt_kernel1(int,float*,float*,float*)|0x500",
+    "instruction_site_mvt_kernel1(int,float*,float*,float*)|0x510",
+    "instruction_site_mvt_kernel1(int,float*,float*,float*)|0x530",
+    "instruction_site_mvt_kernel1(int,float*,float*,float*)|0x540",
+    "instruction_site_mvt_kernel1(int,float*,float*,float*)|0x550",
+    "instruction_site_mvt_kernel1(int,float*,float*,float*)|0x570",
+    "instruction_site_mvt_kernel1(int,float*,float*,float*)|0x580",
+    "instruction_site_mvt_kernel1(int,float*,float*,float*)|0x590",
+    "instruction_site_mvt_kernel1(int,float*,float*,float*)|0x5a0",
+    "instruction_site_mvt_kernel1(int,float*,float*,float*)|0x5c0",
+    "instruction_site_mvt_kernel1(int,float*,float*,float*)|0x5d0",
+    "instruction_site_mvt_kernel1(int,float*,float*,float*)|0x5e0",
+    "instruction_site_mvt_kernel1(int,float*,float*,float*)|0x5f0",
+    "instruction_site_mvt_kernel1(int,float*,float*,float*)|0x60",
+    "instruction_site_mvt_kernel1(int,float*,float*,float*)|0x600",
+    "instruction_site_mvt_kernel1(int,float*,float*,float*)|0x620",
+    "instruction_site_mvt_kernel1(int,float*,float*,float*)|0x630",
+    "instruction_site_mvt_kernel1(int,float*,float*,float*)|0x640",
+    "instruction_site_mvt_kernel1(int,float*,float*,float*)|0x90",
+    "instruction_site_mvt_kernel1(int,float*,float*,float*)|0xa0",
+    "instruction_site_mvt_kernel1(int,float*,float*,float*)|0xb0",
+    "instruction_site_mvt_kernel1(int,float*,float*,float*)|0xd0",
+    "instruction_site_mvt_kernel1(int,float*,float*,float*)|0xe0",
+    "instruction_site_mvt_kernel2(int,float*,float*,float*)|0x0",
+    "instruction_site_mvt_kernel2(int,float*,float*,float*)|0x100",
+    "instruction_site_mvt_kernel2(int,float*,float*,float*)|0x110",
+    "instruction_site_mvt_kernel2(int,float*,float*,float*)|0x120",
+    "instruction_site_mvt_kernel2(int,float*,float*,float*)|0x130",
+    "instruction_site_mvt_kernel2(int,float*,float*,float*)|0x160",
+    "instruction_site_mvt_kernel2(int,float*,float*,float*)|0x170",
+    "instruction_site_mvt_kernel2(int,float*,float*,float*)|0x180",
+    "instruction_site_mvt_kernel2(int,float*,float*,float*)|0x1b0",
+    "instruction_site_mvt_kernel2(int,float*,float*,float*)|0x1c0",
+    "instruction_site_mvt_kernel2(int,float*,float*,float*)|0x1d0",
+    "instruction_site_mvt_kernel2(int,float*,float*,float*)|0x1f0",
+    "instruction_site_mvt_kernel2(int,float*,float*,float*)|0x20",
+    "instruction_site_mvt_kernel2(int,float*,float*,float*)|0x200",
+    "instruction_site_mvt_kernel2(int,float*,float*,float*)|0x210",
+    "instruction_site_mvt_kernel2(int,float*,float*,float*)|0x230",
+    "instruction_site_mvt_kernel2(int,float*,float*,float*)|0x240",
+    "instruction_site_mvt_kernel2(int,float*,float*,float*)|0x250",
+    "instruction_site_mvt_kernel2(int,float*,float*,float*)|0x270",
+    "instruction_site_mvt_kernel2(int,float*,float*,float*)|0x280",
+    "instruction_site_mvt_kernel2(int,float*,float*,float*)|0x290",
+    "instruction_site_mvt_kernel2(int,float*,float*,float*)|0x2b0",
+    "instruction_site_mvt_kernel2(int,float*,float*,float*)|0x2c0",
+    "instruction_site_mvt_kernel2(int,float*,float*,float*)|0x2d0",
+    "instruction_site_mvt_kernel2(int,float*,float*,float*)|0x2f0",
+    "instruction_site_mvt_kernel2(int,float*,float*,float*)|0x30",
+    "instruction_site_mvt_kernel2(int,float*,float*,float*)|0x300",
+    "instruction_site_mvt_kernel2(int,float*,float*,float*)|0x310",
+    "instruction_site_mvt_kernel2(int,float*,float*,float*)|0x330",
+    "instruction_site_mvt_kernel2(int,float*,float*,float*)|0x340",
+    "instruction_site_mvt_kernel2(int,float*,float*,float*)|0x350",
+    "instruction_site_mvt_kernel2(int,float*,float*,float*)|0x370",
+    "instruction_site_mvt_kernel2(int,float*,float*,float*)|0x380",
+    "instruction_site_mvt_kernel2(int,float*,float*,float*)|0x390",
+    "instruction_site_mvt_kernel2(int,float*,float*,float*)|0x3b0",
+    "instruction_site_mvt_kernel2(int,float*,float*,float*)|0x3c0",
+    "instruction_site_mvt_kernel2(int,float*,float*,float*)|0x3d0",
+    "instruction_site_mvt_kernel2(int,float*,float*,float*)|0x3f0",
+    "instruction_site_mvt_kernel2(int,float*,float*,float*)|0x40",
+    "instruction_site_mvt_kernel2(int,float*,float*,float*)|0x400",
+    "instruction_site_mvt_kernel2(int,float*,float*,float*)|0x410",
+    "instruction_site_mvt_kernel2(int,float*,float*,float*)|0x430",
+    "instruction_site_mvt_kernel2(int,float*,float*,float*)|0x440",
+    "instruction_site_mvt_kernel2(int,float*,float*,float*)|0x450",
+    "instruction_site_mvt_kernel2(int,float*,float*,float*)|0x470",
+    "instruction_site_mvt_kernel2(int,float*,float*,float*)|0x480",
+    "instruction_site_mvt_kernel2(int,float*,float*,float*)|0x490",
+    "instruction_site_mvt_kernel2(int,float*,float*,float*)|0x4b0",
+    "instruction_site_mvt_kernel2(int,float*,float*,float*)|0x4c0",
+    "instruction_site_mvt_kernel2(int,float*,float*,float*)|0x4d0",
+    "instruction_site_mvt_kernel2(int,float*,float*,float*)|0x4f0",
+    "instruction_site_mvt_kernel2(int,float*,float*,float*)|0x500",
+    "instruction_site_mvt_kernel2(int,float*,float*,float*)|0x510",
+    "instruction_site_mvt_kernel2(int,float*,float*,float*)|0x530",
+    "instruction_site_mvt_kernel2(int,float*,float*,float*)|0x540",
+    "instruction_site_mvt_kernel2(int,float*,float*,float*)|0x550",
+    "instruction_site_mvt_kernel2(int,float*,float*,float*)|0x570",
+    "instruction_site_mvt_kernel2(int,float*,float*,float*)|0x580",
+    "instruction_site_mvt_kernel2(int,float*,float*,float*)|0x590",
+    "instruction_site_mvt_kernel2(int,float*,float*,float*)|0x5a0",
+    "instruction_site_mvt_kernel2(int,float*,float*,float*)|0x5c0",
+    "instruction_site_mvt_kernel2(int,float*,float*,float*)|0x5d0",
+    "instruction_site_mvt_kernel2(int,float*,float*,float*)|0x5e0",
+    "instruction_site_mvt_kernel2(int,float*,float*,float*)|0x5f0",
+    "instruction_site_mvt_kernel2(int,float*,float*,float*)|0x60",
+    "instruction_site_mvt_kernel2(int,float*,float*,float*)|0x600",
+    "instruction_site_mvt_kernel2(int,float*,float*,float*)|0x620",
+    "instruction_site_mvt_kernel2(int,float*,float*,float*)|0x630",
+    "instruction_site_mvt_kernel2(int,float*,float*,float*)|0x640",
+    "instruction_site_mvt_kernel2(int,float*,float*,float*)|0x90",
+    "instruction_site_mvt_kernel2(int,float*,float*,float*)|0xa0",
+    "instruction_site_mvt_kernel2(int,float*,float*,float*)|0xb0",
+    "instruction_site_mvt_kernel2(int,float*,float*,float*)|0xd0",
+    "instruction_site_mvt_kernel2(int,float*,float*,float*)|0xe0",
+    "opcode_family_FFMA",
+    "opcode_family_IADD3",
+    "opcode_family_IMAD",
+    "opcode_family_LDG",
+    "opcode_family_LEA",
+    "opcode_family_LOP3",
+    "opcode_family_MOV",
+    "opcode_family_S2R",
+    "opcode_FFMA",
+    "opcode_IADD3",
+    "opcode_IADD3.X",
+    "opcode_IMAD",
+    "opcode_IMAD.MOV.U32",
+    "opcode_IMAD.WIDE",
+    "opcode_IMAD.X",
+    "opcode_LDG.E.SYS",
+    "opcode_LEA",
+    "opcode_LOP3.LUT",
+    "opcode_MOV",
+    "opcode_S2R",
+    "kernel_index",
+    "instID",
+    "regNo",
+    "fip_pos",
+    "flip_0_to_1",
+    "blockID",
+    "blockTID"
+  ],
+  "fit_seconds": 1.7854511000041384,
+  "metrics": {
+    "rows": 7800,
+    "accuracy": 0.8507692307692307,
+    "macro_f1": 0.5930783901628404,
+    "balanced_accuracy": 0.5981260026990952,
+    "per_class": {
+      "Masked": {
+        "precision": 0.8927148095010362,
+        "recall": 0.9248554913294798,
+        "f1": 0.9085009733939,
+        "support": 6055
+      },
+      "SDC": {
+        "precision": 0.1318181818181818,
+        "recall": 0.05742574257425743,
+        "f1": 0.08,
+        "support": 505
+      },
+      "DUE": {
+        "precision": 0.7704667176740627,
+        "recall": 0.8120967741935484,
+        "f1": 0.7907341970946211,
+        "support": 1240
+      }
+    },
+    "confusion_matrix": [
+      [
+        5600,
+        179,
+        276
+      ],
+      [
+        452,
+        29,
+        24
+      ],
+      [
+        221,
+        12,
+        1007
+      ]
+    ]
+  },
+  "per_input": {
+    "mvt_3": {
+      "rows": 2600,
+      "accuracy": 0.8607692307692307,
+      "macro_f1": 0.5791987580255095,
+      "balanced_accuracy": 0.5863611770208738,
+      "per_class": {
+        "Masked": {
+          "precision": 0.8967289719626168,
+          "recall": 0.9356411506582155,
+          "f1": 0.9157718921498449,
+          "support": 2051
+        },
+        "SDC": {
+          "precision": 0.08,
+          "recall": 0.025974025974025976,
+          "f1": 0.0392156862745098,
+          "support": 154
+        },
+        "DUE": {
+          "precision": 0.7682926829268293,
+          "recall": 0.7974683544303798,
+          "f1": 0.782608695652174,
+          "support": 395
+        }
+      },
+      "confusion_matrix": [
+        [
+          1919,
+          44,
+          88
+        ],
+        [
+          143,
+          4,
+          7
+        ],
+        [
+          78,
+          2,
+          315
+        ]
+      ]
+    },
+    "mvt_7": {
+      "rows": 2600,
+      "accuracy": 0.8673076923076923,
+      "macro_f1": 0.5849594512244491,
+      "balanced_accuracy": 0.5888472309741167,
+      "per_class": {
+        "Masked": {
+          "precision": 0.9004207573632539,
+          "recall": 0.9404296875,
+          "f1": 0.919990446620492,
+          "support": 2048
+        },
+        "SDC": {
+          "precision": 0.08163265306122448,
+          "recall": 0.027586206896551724,
+          "f1": 0.041237113402061855,
+          "support": 145
+        },
+        "DUE": {
+          "precision": 0.7888349514563107,
+          "recall": 0.7985257985257985,
+          "f1": 0.7936507936507936,
+          "support": 407
+        }
+      },
+      "confusion_matrix": [
+        [
+          1926,
+          44,
+          78
+        ],
+        [
+          132,
+          4,
+          9
+        ],
+        [
+          81,
+          1,
+          325
+        ]
+      ]
+    },
+    "mvt_11": {
+      "rows": 2600,
+      "accuracy": 0.8242307692307692,
+      "macro_f1": 0.6040936326623975,
+      "balanced_accuracy": 0.6123601849184973,
+      "per_class": {
+        "Masked": {
+          "precision": 0.8801404212637913,
+          "recall": 0.897239263803681,
+          "f1": 0.8886075949367088,
+          "support": 1956
+        },
+        "SDC": {
+          "precision": 0.17355371900826447,
+          "recall": 0.10194174757281553,
+          "f1": 0.12844036697247707,
+          "support": 206
+        },
+        "DUE": {
+          "precision": 0.756701030927835,
+          "recall": 0.8378995433789954,
+          "f1": 0.7952329360780065,
+          "support": 438
+        }
+      },
+      "confusion_matrix": [
+        [
+          1755,
+          91,
+          110
+        ],
+        [
+          177,
+          21,
+          8
+        ],
+        [
+          62,
+          9,
+          367
+        ]
+      ]
+    }
+  }
+}

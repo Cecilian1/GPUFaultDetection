@@ -1,0 +1,250 @@
+{
+  "source": "frozen training inputs 1-12 and validation inputs 13-15; final test labels not opened",
+  "site_key": [
+    "kernel_name",
+    "pcOffset"
+  ],
+  "eligibility": "same site in all 15 inputs, at least 10 trials per input",
+  "site_adjustment": "weighted mean of per-input site rates; fixed weights are pooled trial proportions of eligible sites",
+  "majority_consistency": "same unique most frequent label across 15 inputs; tied sites omitted from denominator",
+  "entropy": "Shannon entropy of three-class outcomes in bits; site-adjusted entropy uses fixed pooled site weights",
+  "limitations": [
+    "static site is not a paired injection run",
+    "register, bit, direction, thread and timing may still differ",
+    "largest gaps are descriptive and selected after viewing the data",
+    "no causal claim or independent-trial assumption"
+  ],
+  "programs": [
+    {
+      "program": "2mm",
+      "rows": 39000,
+      "split_sha256": {
+        "train": "c19f679a341ff69866a47da4f7d16bcf77c389ca6e383d292a000b7f4e141318",
+        "validation": "55b5d1e364d18dc1333ec666ff0c432dbab16e6d4ea06855cc44cf9fa9307c0b"
+      },
+      "unique_static_sites": 169,
+      "sites_present_all_inputs": 169,
+      "eligible_sites_min_10_per_input": 152,
+      "eligible_unique_sites": 152,
+      "eligible_rows": 36222,
+      "eligible_row_fraction": 0.9287692307692308,
+      "stable_majority_sites": 32,
+      "eligible_sites_with_a_tie": 59,
+      "stable_majority_fraction_without_ties": 0.34408602150537637,
+      "fault_settings_present_2plus_inputs": 7798,
+      "fault_settings_present_all_inputs": 0,
+      "sdc_rate_range_percentage_points": 30.42307692307692,
+      "site_adjusted_sdc_range_percentage_points": 30.043444131697573
+    },
+    {
+      "program": "atax",
+      "rows": 39000,
+      "split_sha256": {
+        "train": "787a1b1dc245bf266b2661a48321d5967b0a2d36137441086d82f14557a86723",
+        "validation": "33657e7e6d463ca74ac1e6708001dcbadd16ae9ff02e15fde5299be421426e1f"
+      },
+      "unique_static_sites": 148,
+      "sites_present_all_inputs": 148,
+      "eligible_sites_min_10_per_input": 145,
+      "eligible_unique_sites": 145,
+      "eligible_rows": 38640,
+      "eligible_row_fraction": 0.9907692307692307,
+      "stable_majority_sites": 7,
+      "eligible_sites_with_a_tie": 27,
+      "stable_majority_fraction_without_ties": 0.059322033898305086,
+      "fault_settings_present_2plus_inputs": 7023,
+      "fault_settings_present_all_inputs": 0,
+      "sdc_rate_range_percentage_points": 72.34615384615385,
+      "site_adjusted_sdc_range_percentage_points": 72.36024844720502
+    },
+    {
+      "program": "backprop",
+      "rows": 39000,
+      "split_sha256": {
+        "train": "5042dd4970a60244d3822b8df027854ae27ed03db7384d0bd5dd6f5f7476b75b",
+        "validation": "c85bc2625a33dfdb380bf211c73b6f0095d10e36160c84c849756e00e31e89cc"
+      },
+      "unique_static_sites": 138,
+      "sites_present_all_inputs": 130,
+      "eligible_sites_min_10_per_input": 119,
+      "eligible_unique_sites": 119,
+      "eligible_rows": 37592,
+      "eligible_row_fraction": 0.9638974358974359,
+      "stable_majority_sites": 85,
+      "eligible_sites_with_a_tie": 25,
+      "stable_majority_fraction_without_ties": 0.9042553191489362,
+      "fault_settings_present_2plus_inputs": 5059,
+      "fault_settings_present_all_inputs": 0,
+      "sdc_rate_range_percentage_points": 3.5769230769230775,
+      "site_adjusted_sdc_range_percentage_points": 3.4922205191321054
+    },
+    {
+      "program": "conv2d",
+      "rows": 39000,
+      "split_sha256": {
+        "train": "5319f0e2f64e3a8f786230ff699706e94778d06f17873ed64985d8a8aab2c37c",
+        "validation": "75b7c6632f02acc1eeac37207e58e78816e278bb546889d08830d60c170d0064"
+      },
+      "unique_static_sites": 34,
+      "sites_present_all_inputs": 34,
+      "eligible_sites_min_10_per_input": 34,
+      "eligible_unique_sites": 34,
+      "eligible_rows": 39000,
+      "eligible_row_fraction": 1.0,
+      "stable_majority_sites": 18,
+      "eligible_sites_with_a_tie": 6,
+      "stable_majority_fraction_without_ties": 0.6428571428571429,
+      "fault_settings_present_2plus_inputs": 1724,
+      "fault_settings_present_all_inputs": 106,
+      "sdc_rate_range_percentage_points": 9.269230769230772,
+      "site_adjusted_sdc_range_percentage_points": 9.269230769230772
+    },
+    {
+      "program": "gaussian",
+      "rows": 39000,
+      "split_sha256": {
+        "train": "199e06ad94d7962dc0b1643fe1349a66c849e64a7dedee83d67fd5d0e0365a78",
+        "validation": "ae6b415cd05ff118aa9e4663bcbfb286fc54e0b4ba28e63a114098c84a56d8ee"
+      },
+      "unique_static_sites": 83,
+      "sites_present_all_inputs": 65,
+      "eligible_sites_min_10_per_input": 65,
+      "eligible_unique_sites": 65,
+      "eligible_rows": 31313,
+      "eligible_row_fraction": 0.8028974358974359,
+      "stable_majority_sites": 30,
+      "eligible_sites_with_a_tie": 9,
+      "stable_majority_fraction_without_ties": 0.5357142857142857,
+      "fault_settings_present_2plus_inputs": 3720,
+      "fault_settings_present_all_inputs": 3,
+      "sdc_rate_range_percentage_points": 8.461538461538462,
+      "site_adjusted_sdc_range_percentage_points": 11.5896702566592
+    },
+    {
+      "program": "gemm",
+      "rows": 39000,
+      "split_sha256": {
+        "train": "b80888fe86cdb23ca19514280162051afa99b292a36acb64c806fecced6ef522",
+        "validation": "a276b9f394edf11698c6bd56416ad0d664c6f7e70a6ce852b86c80b5e2cee6d5"
+      },
+      "unique_static_sites": 174,
+      "sites_present_all_inputs": 92,
+      "eligible_sites_min_10_per_input": 81,
+      "eligible_unique_sites": 81,
+      "eligible_rows": 23410,
+      "eligible_row_fraction": 0.6002564102564103,
+      "stable_majority_sites": 8,
+      "eligible_sites_with_a_tie": 37,
+      "stable_majority_fraction_without_ties": 0.18181818181818182,
+      "fault_settings_present_2plus_inputs": 7683,
+      "fault_settings_present_all_inputs": 0,
+      "sdc_rate_range_percentage_points": 37.0,
+      "site_adjusted_sdc_range_percentage_points": 39.04866304168561
+    },
+    {
+      "program": "lavaMD",
+      "rows": 39000,
+      "split_sha256": {
+        "train": "5ff87e7f61880e45a422ef69f34eb2c8340886b1fa0b6c49b2228209a9eb988d",
+        "validation": "7fdd8722c533b30d132d2aca9473b5dc098fc320f2c1d4e7cc96159b20598758"
+      },
+      "unique_static_sites": 185,
+      "sites_present_all_inputs": 179,
+      "eligible_sites_min_10_per_input": 49,
+      "eligible_unique_sites": 49,
+      "eligible_rows": 12492,
+      "eligible_row_fraction": 0.3203076923076923,
+      "stable_majority_sites": 23,
+      "eligible_sites_with_a_tie": 14,
+      "stable_majority_fraction_without_ties": 0.6571428571428571,
+      "fault_settings_present_2plus_inputs": 8330,
+      "fault_settings_present_all_inputs": 0,
+      "sdc_rate_range_percentage_points": 18.46153846153846,
+      "site_adjusted_sdc_range_percentage_points": 17.250855572655976
+    },
+    {
+      "program": "mvt",
+      "rows": 39000,
+      "split_sha256": {
+        "train": "9081819047a12544e584ac22554e312168ce6e0b43bb4a47d76ceac09249540f",
+        "validation": "6fa79159c46fdb1e142185a2ae22834148aeeb49194cda6f824b81039659249f"
+      },
+      "unique_static_sites": 148,
+      "sites_present_all_inputs": 148,
+      "eligible_sites_min_10_per_input": 144,
+      "eligible_unique_sites": 144,
+      "eligible_rows": 38427,
+      "eligible_row_fraction": 0.9853076923076923,
+      "stable_majority_sites": 14,
+      "eligible_sites_with_a_tie": 17,
+      "stable_majority_fraction_without_ties": 0.11023622047244094,
+      "fault_settings_present_2plus_inputs": 6972,
+      "fault_settings_present_all_inputs": 0,
+      "sdc_rate_range_percentage_points": 55.96153846153846,
+      "site_adjusted_sdc_range_percentage_points": 55.64265065273695
+    },
+    {
+      "program": "nn",
+      "rows": 30000,
+      "split_sha256": {
+        "train": "490e2d166f4f82ba285392560656d095f2fde64a3fe3752c77cecc6ed55d3a81",
+        "validation": "ff877131e88997aa01199a7da57026b0dc190e11c727399e1810942705d38517"
+      },
+      "unique_static_sites": 24,
+      "sites_present_all_inputs": 24,
+      "eligible_sites_min_10_per_input": 24,
+      "eligible_unique_sites": 24,
+      "eligible_rows": 30000,
+      "eligible_row_fraction": 1.0,
+      "stable_majority_sites": 18,
+      "eligible_sites_with_a_tie": 1,
+      "stable_majority_fraction_without_ties": 0.782608695652174,
+      "fault_settings_present_2plus_inputs": 1206,
+      "fault_settings_present_all_inputs": 122,
+      "sdc_rate_range_percentage_points": 2.099999999999999,
+      "site_adjusted_sdc_range_percentage_points": 2.100000000000002
+    },
+    {
+      "program": "nw",
+      "rows": 39000,
+      "split_sha256": {
+        "train": "92efa877813cea960e99fcd6f5fb344b8073b3c41cbecaff4717dfeaf7fb9da6",
+        "validation": "ffbdc32cda0c0e55ff11e8a227063ab32700d0eeca234ba7233b9b302f72b9e4"
+      },
+      "unique_static_sites": 878,
+      "sites_present_all_inputs": 466,
+      "eligible_sites_min_10_per_input": 0,
+      "eligible_unique_sites": 0,
+      "eligible_rows": 0,
+      "eligible_row_fraction": 0.0,
+      "stable_majority_sites": 0,
+      "eligible_sites_with_a_tie": 0,
+      "stable_majority_fraction_without_ties": null,
+      "fault_settings_present_2plus_inputs": 9705,
+      "fault_settings_present_all_inputs": 0,
+      "sdc_rate_range_percentage_points": 1.4230769230769227,
+      "site_adjusted_sdc_range_percentage_points": null
+    },
+    {
+      "program": "pathfinder",
+      "rows": 39000,
+      "split_sha256": {
+        "train": "7d7d19f43025b713a191bf4073a8698ba052e8ce1257a81d4188e58f5b682cfb",
+        "validation": "4d1f55828ee91c70925013079034d683b3f1735e1a21415fb78707f2d74fd3e2"
+      },
+      "unique_static_sites": 55,
+      "sites_present_all_inputs": 55,
+      "eligible_sites_min_10_per_input": 55,
+      "eligible_unique_sites": 55,
+      "eligible_rows": 39000,
+      "eligible_row_fraction": 1.0,
+      "stable_majority_sites": 40,
+      "eligible_sites_with_a_tie": 3,
+      "stable_majority_fraction_without_ties": 0.7692307692307693,
+      "fault_settings_present_2plus_inputs": 2269,
+      "fault_settings_present_all_inputs": 35,
+      "sdc_rate_range_percentage_points": 9.884615384615385,
+      "site_adjusted_sdc_range_percentage_points": 9.92701607349182
+    }
+  ]
+}

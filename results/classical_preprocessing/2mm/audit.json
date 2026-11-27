@@ -1,0 +1,57 @@
+{
+  "program": "2mm",
+  "fit_on": "train only",
+  "test_accessed": false,
+  "feature_count": 178,
+  "train": {
+    "path": "datasets\\splits\\2mm\\train.csv",
+    "sha256": "c19f679a341ff69866a47da4f7d16bcf77c389ca6e383d292a000b7f4e141318",
+    "rows": 31200,
+    "inputs": [
+      "2mm_1",
+      "2mm_10",
+      "2mm_11",
+      "2mm_12",
+      "2mm_2",
+      "2mm_3",
+      "2mm_4",
+      "2mm_5",
+      "2mm_6",
+      "2mm_7",
+      "2mm_8",
+      "2mm_9"
+    ],
+    "labels": {
+      "Masked": 8539,
+      "SDC": 13678,
+      "DUE": 8983
+    },
+    "matrix_shape": [
+      31200,
+      178
+    ]
+  },
+  "validation": {
+    "path": "datasets\\splits\\2mm\\validation.csv",
+    "sha256": "55b5d1e364d18dc1333ec666ff0c432dbab16e6d4ea06855cc44cf9fa9307c0b",
+    "rows": 7800,
+    "inputs": [
+      "2mm_13",
+      "2mm_14",
+      "2mm_15"
+    ],
+    "labels": {
+      "Masked": 2161,
+      "SDC": 4262,
+      "DUE": 1377
+    },
+    "matrix_shape": [
+      7800,
+      178
+    ],
+    "unseen_categories": {
+      "kernel_name": 0,
+      "instruction_site": 0
+    }
+  }
+}

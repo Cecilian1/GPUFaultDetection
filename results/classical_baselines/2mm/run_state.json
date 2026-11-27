@@ -1,0 +1,12 @@
+{
+  "program": "2mm",
+  "status": "complete",
+  "run_identity": "85cee5ad51c28ec0b6ff9c32e5f45bc6a04d4e5dfb18c25aaca03141c147114a",
+  "completed_models": [
+    "linear_svm",
+    "decision_tree",
+    "random_forest",
+    "adaboost"
+  ],
+  "selected_model": "linear_svm"
+}

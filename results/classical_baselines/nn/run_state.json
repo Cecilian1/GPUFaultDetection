@@ -1,0 +1,12 @@
+{
+  "program": "nn",
+  "status": "complete",
+  "run_identity": "2a2d92faa127e0c3b3cc8522308de73a26b9a9ed1b089463a53ccf5336c34c94",
+  "completed_models": [
+    "linear_svm",
+    "decision_tree",
+    "random_forest",
+    "adaboost"
+  ],
+  "selected_model": "random_forest"
+}

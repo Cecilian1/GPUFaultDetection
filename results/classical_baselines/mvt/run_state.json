@@ -1,0 +1,12 @@
+{
+  "program": "mvt",
+  "status": "complete",
+  "run_identity": "f7e3b1eb4f45622cda08ad92e73dc9d0a88d2fb3fd8a63971f0018bfa5c81ef0",
+  "completed_models": [
+    "linear_svm",
+    "decision_tree",
+    "random_forest",
+    "adaboost"
+  ],
+  "selected_model": "decision_tree"
+}

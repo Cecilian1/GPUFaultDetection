@@ -1,0 +1,33 @@
+{
+  "recorded_at": "2026-11-13T03:36:16.336365+00:00",
+  "system": "Windows-11-10.0.26200-SP0",
+  "python": "3.12.13",
+  "packages": {
+    "torch": null,
+    "pandas": null,
+    "numpy": null,
+    "scikit-learn": null,
+    "tqdm": null
+  },
+  "gpu": {
+    "returncode": 0,
+    "stdout": "NVIDIA GeForce RTX 4050 Laptop GPU, 555.97, 6141",
+    "stderr": ""
+  },
+  "cuda_compiler": {
+    "error": "[WinError 2] 系统找不到指定的文件。"
+  },
+  "git": {
+    "returncode": 0,
+    "stdout": "git version 2.49.0.windows.1",
+    "stderr": ""
+  },
+  "upstream_commit": {
+    "returncode": 0,
+    "stdout": "d33765dd017f1320f13524e452f167b0e01816ea",
+    "stderr": ""
+  },
+  "torch_runtime": {
+    "error": "No module named 'torch'"
+  }
+}

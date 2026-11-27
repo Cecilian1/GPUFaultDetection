@@ -1,0 +1,62 @@
+{
+  "program": "2mm",
+  "train_sha256": "c19f679a341ff69866a47da4f7d16bcf77c389ca6e383d292a000b7f4e141318",
+  "validation_sha256": "55b5d1e364d18dc1333ec666ff0c432dbab16e6d4ea06855cc44cf9fa9307c0b",
+  "instruction_sha256": "5a18b074000f94153fd26b6b6da44bb8784f673ec069496a8f0068fc5ec1d61e",
+  "config_sha256": "aa3f9192be9438fb9de0971d44ff1ac329c3330b255e87c0e50b986083f17bed",
+  "code_sha256": {
+    "run_feature_robustness.py": "845c4bedca43fa8fe97aa7d9ec3aad965084e9e43cf81f07a5aff770327eb221",
+    "classical_features.py": "7fe9df5bf6e8e7ad98e4adeae080d7a6a2577f0a4e5b43c94bbdd13257f25c84",
+    "opcode_features.py": "17d245bf37c892e49237ded8156951a39cf0e1bea0fc3fc6707a9b39fbb7859c",
+    "train_classical_baselines.py": "43c28922b9ab1ae5c800a9333a56e5f2f4fc17b1ebdbde2f9744142bbfe4b873"
+  },
+  "sklearn_version": "1.9.1",
+  "seed": 42,
+  "labels": {
+    "0": "Masked",
+    "1": "SDC",
+    "2": "DUE"
+  },
+  "train_inputs": [
+    "2mm_1",
+    "2mm_10",
+    "2mm_11",
+    "2mm_12",
+    "2mm_2",
+    "2mm_3",
+    "2mm_4",
+    "2mm_5",
+    "2mm_6",
+    "2mm_7",
+    "2mm_8",
+    "2mm_9"
+  ],
+  "validation_inputs": [
+    "2mm_13",
+    "2mm_14",
+    "2mm_15"
+  ],
+  "folds": [
+    [
+      "2mm_1",
+      "2mm_5",
+      "2mm_9"
+    ],
+    [
+      "2mm_2",
+      "2mm_6",
+      "2mm_10"
+    ],
+    [
+      "2mm_3",
+      "2mm_7",
+      "2mm_11"
+    ],
+    [
+      "2mm_4",
+      "2mm_8",
+      "2mm_12"
+    ]
+  ],
+  "test_labels_accessed": false
+}

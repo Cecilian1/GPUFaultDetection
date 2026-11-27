@@ -1,0 +1,123 @@
+{
+  "2mm": {
+    "feature_count": 202,
+    "train_rows": 31200,
+    "validation_rows": 7800,
+    "unseen_validation": {
+      "kernel_name": 0,
+      "instruction_site": 0,
+      "opcode_family": 0,
+      "opcode": 0
+    }
+  },
+  "atax": {
+    "feature_count": 176,
+    "train_rows": 31200,
+    "validation_rows": 7800,
+    "unseen_validation": {
+      "kernel_name": 0,
+      "instruction_site": 0,
+      "opcode_family": 0,
+      "opcode": 0
+    }
+  },
+  "backprop": {
+    "feature_count": 189,
+    "train_rows": 31200,
+    "validation_rows": 7800,
+    "unseen_validation": {
+      "kernel_name": 0,
+      "instruction_site": 0,
+      "opcode_family": 0,
+      "opcode": 0
+    }
+  },
+  "conv2d": {
+    "feature_count": 59,
+    "train_rows": 31200,
+    "validation_rows": 7800,
+    "unseen_validation": {
+      "kernel_name": 0,
+      "instruction_site": 0,
+      "opcode_family": 0,
+      "opcode": 0
+    }
+  },
+  "gaussian": {
+    "feature_count": 118,
+    "train_rows": 31200,
+    "validation_rows": 7800,
+    "unseen_validation": {
+      "kernel_name": 0,
+      "instruction_site": 0,
+      "opcode_family": 0,
+      "opcode": 0
+    }
+  },
+  "gemm": {
+    "feature_count": 202,
+    "train_rows": 31200,
+    "validation_rows": 7800,
+    "unseen_validation": {
+      "kernel_name": 0,
+      "instruction_site": 0,
+      "opcode_family": 0,
+      "opcode": 0
+    }
+  },
+  "lavaMD": {
+    "feature_count": 229,
+    "train_rows": 31200,
+    "validation_rows": 7800,
+    "unseen_validation": {
+      "kernel_name": 0,
+      "instruction_site": 0,
+      "opcode_family": 0,
+      "opcode": 0
+    }
+  },
+  "mvt": {
+    "feature_count": 177,
+    "train_rows": 31200,
+    "validation_rows": 7800,
+    "unseen_validation": {
+      "kernel_name": 0,
+      "instruction_site": 0,
+      "opcode_family": 0,
+      "opcode": 0
+    }
+  },
+  "nn": {
+    "feature_count": 55,
+    "train_rows": 24000,
+    "validation_rows": 6000,
+    "unseen_validation": {
+      "kernel_name": 0,
+      "instruction_site": 0,
+      "opcode_family": 0,
+      "opcode": 0
+    }
+  },
+  "nw": {
+    "feature_count": 912,
+    "train_rows": 31200,
+    "validation_rows": 7800,
+    "unseen_validation": {
+      "kernel_name": 0,
+      "instruction_site": 0,
+      "opcode_family": 0,
+      "opcode": 0
+    }
+  },
+  "pathfinder": {
+    "feature_count": 90,
+    "train_rows": 31200,
+    "validation_rows": 7800,
+    "unseen_validation": {
+      "kernel_name": 0,
+      "instruction_site": 0,
+      "opcode_family": 0,
+      "opcode": 0
+    }
+  }
+}

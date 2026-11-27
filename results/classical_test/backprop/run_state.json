@@ -1,0 +1,6 @@
+{
+  "program": "backprop",
+  "status": "complete",
+  "model_sha256": "22209ea52612f5b55751ba0f1f404155e92e76b6e84667ebc0651ee4556c6b13",
+  "test_sha256": "c38b24310972ee8e2ff830b94bc1b1d6d3a4a3250381cc7f21990d617bb0e759"
+}

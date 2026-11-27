@@ -1,0 +1,6 @@
+{
+  "program": "conv2d",
+  "status": "complete",
+  "model_sha256": "582881fd5bb34948d40de330be56e0d93934afce63fb1f766248c623ed84cf66",
+  "test_sha256": "6acd0a81299d30dfb2f57ec75652220dad50d0be24f661bc1e98dccacbe3658e"
+}

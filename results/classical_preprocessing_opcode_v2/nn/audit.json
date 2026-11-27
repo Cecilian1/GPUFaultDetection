@@ -1,0 +1,49 @@
+{
+  "program": "nn",
+  "fit_on": "train only",
+  "test_accessed": false,
+  "feature_count": 55,
+  "train": {
+    "path": "datasets\\splits\\nn\\train.csv",
+    "sha256": "490e2d166f4f82ba285392560656d095f2fde64a3fe3752c77cecc6ed55d3a81",
+    "rows": 24000,
+    "inputs": [
+      "nn_1",
+      "nn_10",
+      "nn_11",
+      "nn_12",
+      "nn_2",
+      "nn_3",
+      "nn_4",
+      "nn_5",
+      "nn_6",
+      "nn_7",
+      "nn_8",
+      "nn_9"
+    ],
+    "matrix_shape": [
+      24000,
+      55
+    ]
+  },
+  "validation": {
+    "path": "datasets\\splits\\nn\\validation.csv",
+    "sha256": "ff877131e88997aa01199a7da57026b0dc190e11c727399e1810942705d38517",
+    "rows": 6000,
+    "inputs": [
+      "nn_13",
+      "nn_14",
+      "nn_15"
+    ],
+    "matrix_shape": [
+      6000,
+      55
+    ],
+    "unseen_categories": {
+      "kernel_name": 0,
+      "instruction_site": 0,
+      "opcode_family": 0,
+      "opcode": 0
+    }
+  }
+}

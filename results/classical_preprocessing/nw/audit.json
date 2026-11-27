@@ -1,0 +1,57 @@
+{
+  "program": "nw",
+  "fit_on": "train only",
+  "test_accessed": false,
+  "feature_count": 887,
+  "train": {
+    "path": "datasets\\splits\\nw\\train.csv",
+    "sha256": "92efa877813cea960e99fcd6f5fb344b8073b3c41cbecaff4717dfeaf7fb9da6",
+    "rows": 31200,
+    "inputs": [
+      "nw_1",
+      "nw_10",
+      "nw_11",
+      "nw_12",
+      "nw_2",
+      "nw_3",
+      "nw_4",
+      "nw_5",
+      "nw_6",
+      "nw_7",
+      "nw_8",
+      "nw_9"
+    ],
+    "labels": {
+      "Masked": 25599,
+      "SDC": 1318,
+      "DUE": 4283
+    },
+    "matrix_shape": [
+      31200,
+      887
+    ]
+  },
+  "validation": {
+    "path": "datasets\\splits\\nw\\validation.csv",
+    "sha256": "ffbdc32cda0c0e55ff11e8a227063ab32700d0eeca234ba7233b9b302f72b9e4",
+    "rows": 7800,
+    "inputs": [
+      "nw_13",
+      "nw_14",
+      "nw_15"
+    ],
+    "labels": {
+      "Masked": 6481,
+      "SDC": 293,
+      "DUE": 1026
+    },
+    "matrix_shape": [
+      7800,
+      887
+    ],
+    "unseen_categories": {
+      "kernel_name": 0,
+      "instruction_site": 0
+    }
+  }
+}

@@ -1,0 +1,268 @@
+{
+  "signature": "41aee54179a2b1cf6f88fc0da5d50eafba7c930facb87e48a1acfb3b464ff1c7",
+  "program": "conv2d",
+  "stage": "cv",
+  "fold": 3,
+  "variant": "v1_opcode",
+  "model": "decision_tree",
+  "fit_inputs": [
+    "conv2d_1",
+    "conv2d_10",
+    "conv2d_12",
+    "conv2d_2",
+    "conv2d_4",
+    "conv2d_5",
+    "conv2d_6",
+    "conv2d_8",
+    "conv2d_9"
+  ],
+  "eval_inputs": [
+    "conv2d_3",
+    "conv2d_7",
+    "conv2d_11"
+  ],
+  "fit_rows": 23400,
+  "feature_count": 59,
+  "categorical_columns": [
+    "kernel_name",
+    "instruction_site",
+    "opcode_family",
+    "opcode"
+  ],
+  "feature_names": [
+    "kernel_name_convolution2D_kernel(int,int,float*,float*)",
+    "instruction_site_convolution2D_kernel(int,int,float*,float*)|0x0",
+    "instruction_site_convolution2D_kernel(int,int,float*,float*)|0x100",
+    "instruction_site_convolution2D_kernel(int,int,float*,float*)|0x110",
+    "instruction_site_convolution2D_kernel(int,int,float*,float*)|0x120",
+    "instruction_site_convolution2D_kernel(int,int,float*,float*)|0x130",
+    "instruction_site_convolution2D_kernel(int,int,float*,float*)|0x140",
+    "instruction_site_convolution2D_kernel(int,int,float*,float*)|0x150",
+    "instruction_site_convolution2D_kernel(int,int,float*,float*)|0x160",
+    "instruction_site_convolution2D_kernel(int,int,float*,float*)|0x170",
+    "instruction_site_convolution2D_kernel(int,int,float*,float*)|0x180",
+    "instruction_site_convolution2D_kernel(int,int,float*,float*)|0x190",
+    "instruction_site_convolution2D_kernel(int,int,float*,float*)|0x1a0",
+    "instruction_site_convolution2D_kernel(int,int,float*,float*)|0x1b0",
+    "instruction_site_convolution2D_kernel(int,int,float*,float*)|0x1c0",
+    "instruction_site_convolution2D_kernel(int,int,float*,float*)|0x1d0",
+    "instruction_site_convolution2D_kernel(int,int,float*,float*)|0x1e0",
+    "instruction_site_convolution2D_kernel(int,int,float*,float*)|0x1f0",
+    "instruction_site_convolution2D_kernel(int,int,float*,float*)|0x20",
+    "instruction_site_convolution2D_kernel(int,int,float*,float*)|0x200",
+    "instruction_site_convolution2D_kernel(int,int,float*,float*)|0x210",
+    "instruction_site_convolution2D_kernel(int,int,float*,float*)|0x220",
+    "instruction_site_convolution2D_kernel(int,int,float*,float*)|0x230",
+    "instruction_site_convolution2D_kernel(int,int,float*,float*)|0x240",
+    "instruction_site_convolution2D_kernel(int,int,float*,float*)|0x250",
+    "instruction_site_convolution2D_kernel(int,int,float*,float*)|0x260",
+    "instruction_site_convolution2D_kernel(int,int,float*,float*)|0x270",
+    "instruction_site_convolution2D_kernel(int,int,float*,float*)|0x30",
+    "instruction_site_convolution2D_kernel(int,int,float*,float*)|0x40",
+    "instruction_site_convolution2D_kernel(int,int,float*,float*)|0x50",
+    "instruction_site_convolution2D_kernel(int,int,float*,float*)|0x60",
+    "instruction_site_convolution2D_kernel(int,int,float*,float*)|0x70",
+    "instruction_site_convolution2D_kernel(int,int,float*,float*)|0x80",
+    "instruction_site_convolution2D_kernel(int,int,float*,float*)|0xa0",
+    "instruction_site_convolution2D_kernel(int,int,float*,float*)|0xb0",
+    "opcode_family_FFMA",
+    "opcode_family_FMUL",
+    "opcode_family_IADD3",
+    "opcode_family_IMAD",
+    "opcode_family_LDG",
+    "opcode_family_LEA",
+    "opcode_family_MOV",
+    "opcode_family_S2R",
+    "opcode_FFMA",
+    "opcode_FMUL",
+    "opcode_IADD3",
+    "opcode_IMAD",
+    "opcode_IMAD.WIDE",
+    "opcode_LDG.E.SYS",
+    "opcode_LEA",
+    "opcode_MOV",
+    "opcode_S2R",
+    "kernel_index",
+    "instID",
+    "regNo",
+    "fip_pos",
+    "flip_0_to_1",
+    "blockID",
+    "blockTID"
+  ],
+  "fit_seconds": 0.25685089999751654,
+  "metrics": {
+    "rows": 7800,
+    "accuracy": 0.8466666666666667,
+    "macro_f1": 0.7763106606633724,
+    "balanced_accuracy": 0.7794139766821253,
+    "per_class": {
+      "Masked": {
+        "precision": 0.9824481422384317,
+        "recall": 0.955866045686405,
+        "f1": 0.9689748201438849,
+        "support": 4509
+      },
+      "SDC": {
+        "precision": 0.6835568802781917,
+        "recall": 0.7326943556975506,
+        "f1": 0.7072731945515291,
+        "support": 1878
+      },
+      "DUE": {
+        "precision": 0.6557142857142857,
+        "recall": 0.6496815286624203,
+        "f1": 0.6526839672947031,
+        "support": 1413
+      }
+    },
+    "confusion_matrix": [
+      [
+        4310,
+        164,
+        35
+      ],
+      [
+        55,
+        1376,
+        447
+      ],
+      [
+        22,
+        473,
+        918
+      ]
+    ]
+  },
+  "per_input": {
+    "conv2d_3": {
+      "rows": 2600,
+      "accuracy": 0.8411538461538461,
+      "macro_f1": 0.7678830782919491,
+      "balanced_accuracy": 0.7719148173547136,
+      "per_class": {
+        "Masked": {
+          "precision": 0.9829700272479565,
+          "recall": 0.9531043593130779,
+          "f1": 0.9678068410462777,
+          "support": 1514
+        },
+        "SDC": {
+          "precision": 0.6687116564417178,
+          "recall": 0.7100977198697068,
+          "f1": 0.688783570300158,
+          "support": 614
+        },
+        "DUE": {
+          "precision": 0.6416666666666667,
+          "recall": 0.652542372881356,
+          "f1": 0.6470588235294118,
+          "support": 472
+        }
+      },
+      "confusion_matrix": [
+        [
+          1443,
+          62,
+          9
+        ],
+        [
+          15,
+          436,
+          163
+        ],
+        [
+          10,
+          154,
+          308
+        ]
+      ]
+    },
+    "conv2d_7": {
+      "rows": 2600,
+      "accuracy": 0.8361538461538461,
+      "macro_f1": 0.7561942495243318,
+      "balanced_accuracy": 0.7573880629858735,
+      "per_class": {
+        "Masked": {
+          "precision": 0.9809653297076818,
+          "recall": 0.9607190412782957,
+          "f1": 0.970736629667003,
+          "support": 1502
+        },
+        "SDC": {
+          "precision": 0.6546762589928058,
+          "recall": 0.7291666666666666,
+          "f1": 0.6899166034874905,
+          "support": 624
+        },
+        "DUE": {
+          "precision": 0.6359447004608295,
+          "recall": 0.5822784810126582,
+          "f1": 0.6079295154185022,
+          "support": 474
+        }
+      },
+      "confusion_matrix": [
+        [
+          1443,
+          50,
+          9
+        ],
+        [
+          20,
+          455,
+          149
+        ],
+        [
+          8,
+          190,
+          276
+        ]
+      ]
+    },
+    "conv2d_11": {
+      "rows": 2600,
+      "accuracy": 0.8626923076923076,
+      "macro_f1": 0.8040161231288221,
+      "balanced_accuracy": 0.8089334176609569,
+      "per_class": {
+        "Masked": {
+          "precision": 0.9834254143646409,
+          "recall": 0.9537843268586738,
+          "f1": 0.9683781026861612,
+          "support": 1493
+        },
+        "SDC": {
+          "precision": 0.7282282282282282,
+          "recall": 0.7578125,
+          "f1": 0.7427258805513017,
+          "support": 640
+        },
+        "DUE": {
+          "precision": 0.6872427983539094,
+          "recall": 0.715203426124197,
+          "f1": 0.7009443861490031,
+          "support": 467
+        }
+      },
+      "confusion_matrix": [
+        [
+          1424,
+          52,
+          17
+        ],
+        [
+          20,
+          485,
+          135
+        ],
+        [
+          4,
+          129,
+          334
+        ]
+      ]
+    }
+  }
+}

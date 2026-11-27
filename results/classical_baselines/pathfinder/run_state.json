@@ -1,0 +1,12 @@
+{
+  "program": "pathfinder",
+  "status": "complete",
+  "run_identity": "d6abf0506347dbc300447feff37cd57022d650178e26de2f218a5452b6131f49",
+  "completed_models": [
+    "linear_svm",
+    "decision_tree",
+    "random_forest",
+    "adaboost"
+  ],
+  "selected_model": "random_forest"
+}

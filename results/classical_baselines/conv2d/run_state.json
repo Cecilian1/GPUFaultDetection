@@ -1,0 +1,12 @@
+{
+  "program": "conv2d",
+  "status": "complete",
+  "run_identity": "1b89779064d7c8dc207a72c897c467832bb19f9115caad93683fabcd3310f01a",
+  "completed_models": [
+    "linear_svm",
+    "decision_tree",
+    "random_forest",
+    "adaboost"
+  ],
+  "selected_model": "random_forest"
+}

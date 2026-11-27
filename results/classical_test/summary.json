@@ -1,0 +1,72 @@
+{
+  "programs": {
+    "2mm": {
+      "model": "linear_svm",
+      "validation_macro_f1": 0.7066409503108385,
+      "test_macro_f1": 0.7680245657416424,
+      "test_rows": 224187
+    },
+    "atax": {
+      "model": "linear_svm",
+      "validation_macro_f1": 0.5988964037707549,
+      "test_macro_f1": 0.6646028802894622,
+      "test_rows": 107430
+    },
+    "backprop": {
+      "model": "random_forest",
+      "validation_macro_f1": 0.8018547303366926,
+      "test_macro_f1": 0.8334930749254678,
+      "test_rows": 152304
+    },
+    "conv2d": {
+      "model": "random_forest",
+      "validation_macro_f1": 0.788910582424072,
+      "test_macro_f1": 0.8666175697746601,
+      "test_rows": 47792
+    },
+    "gaussian": {
+      "model": "random_forest",
+      "validation_macro_f1": 0.723696081757918,
+      "test_macro_f1": 0.7667128065198004,
+      "test_rows": 82057
+    },
+    "gemm": {
+      "model": "random_forest",
+      "validation_macro_f1": 0.6495651881234226,
+      "test_macro_f1": 0.7105324034462589,
+      "test_rows": 158144
+    },
+    "lavaMD": {
+      "model": "decision_tree",
+      "validation_macro_f1": 0.7775305449298414,
+      "test_macro_f1": 0.7999757628979126,
+      "test_rows": 211535
+    },
+    "mvt": {
+      "model": "decision_tree",
+      "validation_macro_f1": 0.6949639168911531,
+      "test_macro_f1": 0.7303877435270133,
+      "test_rows": 200523
+    },
+    "nn": {
+      "model": "random_forest",
+      "validation_macro_f1": 0.7703260261800041,
+      "test_macro_f1": 0.7305358775347855,
+      "test_rows": 33799
+    },
+    "nw": {
+      "model": "decision_tree",
+      "validation_macro_f1": 0.8084602838639471,
+      "test_macro_f1": 0.8144302560912048,
+      "test_rows": 785930
+    },
+    "pathfinder": {
+      "model": "random_forest",
+      "validation_macro_f1": 0.7794022685655189,
+      "test_macro_f1": 0.823842987740078,
+      "test_rows": 73304
+    }
+  },
+  "mean_validation_macro_f1": 0.7363860888321966,
+  "mean_test_macro_f1": 0.7735596298625714
+}

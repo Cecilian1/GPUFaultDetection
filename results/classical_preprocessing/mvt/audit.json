@@ -1,0 +1,57 @@
+{
+  "program": "mvt",
+  "fit_on": "train only",
+  "test_accessed": false,
+  "feature_count": 157,
+  "train": {
+    "path": "datasets\\splits\\mvt\\train.csv",
+    "sha256": "9081819047a12544e584ac22554e312168ce6e0b43bb4a47d76ceac09249540f",
+    "rows": 31200,
+    "inputs": [
+      "mvt_1",
+      "mvt_10",
+      "mvt_11",
+      "mvt_12",
+      "mvt_2",
+      "mvt_3",
+      "mvt_4",
+      "mvt_5",
+      "mvt_6",
+      "mvt_7",
+      "mvt_8",
+      "mvt_9"
+    ],
+    "labels": {
+      "Masked": 14633,
+      "SDC": 8048,
+      "DUE": 8519
+    },
+    "matrix_shape": [
+      31200,
+      157
+    ]
+  },
+  "validation": {
+    "path": "datasets\\splits\\mvt\\validation.csv",
+    "sha256": "6fa79159c46fdb1e142185a2ae22834148aeeb49194cda6f824b81039659249f",
+    "rows": 7800,
+    "inputs": [
+      "mvt_13",
+      "mvt_14",
+      "mvt_15"
+    ],
+    "labels": {
+      "Masked": 6027,
+      "SDC": 512,
+      "DUE": 1261
+    },
+    "matrix_shape": [
+      7800,
+      157
+    ],
+    "unseen_categories": {
+      "kernel_name": 0,
+      "instruction_site": 0
+    }
+  }
+}

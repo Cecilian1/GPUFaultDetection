@@ -1,0 +1,12 @@
+{
+  "program": "backprop",
+  "status": "complete",
+  "run_identity": "6d2abc7a525033bdab4eab7f5a8e3fbe544be8f97ebbd4419ad92020525178c8",
+  "completed_models": [
+    "linear_svm",
+    "decision_tree",
+    "random_forest",
+    "adaboost"
+  ],
+  "selected_model": "random_forest"
+}

@@ -1,0 +1,12 @@
+{
+  "program": "atax",
+  "status": "complete",
+  "run_identity": "7d3519f04a6affc69e53bb22bb0952454a73ceaeac45f70c9216724f6b4e5bdb",
+  "completed_models": [
+    "linear_svm",
+    "decision_tree",
+    "random_forest",
+    "adaboost"
+  ],
+  "selected_model": "linear_svm"
+}

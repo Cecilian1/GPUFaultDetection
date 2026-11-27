@@ -1,0 +1,49 @@
+{
+  "program": "conv2d",
+  "fit_on": "train only",
+  "test_accessed": false,
+  "feature_count": 59,
+  "train": {
+    "path": "datasets\\splits\\conv2d\\train.csv",
+    "sha256": "5319f0e2f64e3a8f786230ff699706e94778d06f17873ed64985d8a8aab2c37c",
+    "rows": 31200,
+    "inputs": [
+      "conv2d_1",
+      "conv2d_10",
+      "conv2d_11",
+      "conv2d_12",
+      "conv2d_2",
+      "conv2d_3",
+      "conv2d_4",
+      "conv2d_5",
+      "conv2d_6",
+      "conv2d_7",
+      "conv2d_8",
+      "conv2d_9"
+    ],
+    "matrix_shape": [
+      31200,
+      59
+    ]
+  },
+  "validation": {
+    "path": "datasets\\splits\\conv2d\\validation.csv",
+    "sha256": "75b7c6632f02acc1eeac37207e58e78816e278bb546889d08830d60c170d0064",
+    "rows": 7800,
+    "inputs": [
+      "conv2d_13",
+      "conv2d_14",
+      "conv2d_15"
+    ],
+    "matrix_shape": [
+      7800,
+      59
+    ],
+    "unseen_categories": {
+      "kernel_name": 0,
+      "instruction_site": 0,
+      "opcode_family": 0,
+      "opcode": 0
+    }
+  }
+}

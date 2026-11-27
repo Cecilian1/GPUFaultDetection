@@ -1,0 +1,1067 @@
+{
+  "config": "config\\input_split.json",
+  "policy": {
+    "grouping_key": "input",
+    "train_validation_source": "dataset_train.csv",
+    "test_usage": "frozen final evaluation only; no tuning",
+    "original_files_modified": false
+  },
+  "programs": {
+    "2mm": {
+      "splits": {
+        "train": {
+          "rows": 31200,
+          "duplicate_record_excess": 0,
+          "labels": {
+            "0": 8539,
+            "1": 13678,
+            "2": 8983
+          },
+          "inputs": [
+            "2mm_1",
+            "2mm_10",
+            "2mm_11",
+            "2mm_12",
+            "2mm_2",
+            "2mm_3",
+            "2mm_4",
+            "2mm_5",
+            "2mm_6",
+            "2mm_7",
+            "2mm_8",
+            "2mm_9"
+          ],
+          "output": "datasets\\splits\\2mm\\train.csv",
+          "output_sha256": "c19f679a341ff69866a47da4f7d16bcf77c389ca6e383d292a000b7f4e141318",
+          "source": "datasets\\datasets\\2mm\\dataset_train.csv",
+          "source_sha256": "a65835b17c694db3c987d493bda866a6e5043916de685ef771bf8f5efa9c7416"
+        },
+        "validation": {
+          "rows": 7800,
+          "duplicate_record_excess": 0,
+          "labels": {
+            "0": 2161,
+            "1": 4262,
+            "2": 1377
+          },
+          "inputs": [
+            "2mm_13",
+            "2mm_14",
+            "2mm_15"
+          ],
+          "output": "datasets\\splits\\2mm\\validation.csv",
+          "output_sha256": "55b5d1e364d18dc1333ec666ff0c432dbab16e6d4ea06855cc44cf9fa9307c0b",
+          "source": "datasets\\datasets\\2mm\\dataset_train.csv",
+          "source_sha256": "a65835b17c694db3c987d493bda866a6e5043916de685ef771bf8f5efa9c7416"
+        },
+        "test": {
+          "rows": 224187,
+          "duplicate_record_excess": 0,
+          "labels": {
+            "0": 66520,
+            "1": 108702,
+            "2": 48965
+          },
+          "inputs": [
+            "2mm_16",
+            "2mm_17",
+            "2mm_18",
+            "2mm_19",
+            "2mm_20",
+            "2mm_21",
+            "2mm_22",
+            "2mm_23",
+            "2mm_24",
+            "2mm_25",
+            "2mm_26",
+            "2mm_27",
+            "2mm_28",
+            "2mm_29",
+            "2mm_30"
+          ],
+          "output": "datasets\\splits\\2mm\\test.csv",
+          "output_sha256": "dd1d4710fbef5fd5bc40b4e622be96459d3b7d1e9a4d4255fcce5233d9ee47b3",
+          "source": "datasets\\datasets\\2mm\\dataset_test_cleaned.csv",
+          "source_sha256": "dd1d4710fbef5fd5bc40b4e622be96459d3b7d1e9a4d4255fcce5233d9ee47b3"
+        }
+      },
+      "overlap": {
+        "train_vs_validation": {
+          "shared_inputs": [],
+          "exact_rows": 0,
+          "shared_fault_configs_excluding_input": 0
+        },
+        "train_vs_test": {
+          "shared_inputs": [],
+          "exact_rows": 0,
+          "shared_fault_configs_excluding_input": 0
+        },
+        "validation_vs_test": {
+          "shared_inputs": [],
+          "exact_rows": 0,
+          "shared_fault_configs_excluding_input": 0
+        }
+      }
+    },
+    "atax": {
+      "splits": {
+        "train": {
+          "rows": 31200,
+          "duplicate_record_excess": 0,
+          "labels": {
+            "0": 15079,
+            "1": 9540,
+            "2": 6581
+          },
+          "inputs": [
+            "atax_1",
+            "atax_10",
+            "atax_11",
+            "atax_12",
+            "atax_2",
+            "atax_3",
+            "atax_4",
+            "atax_5",
+            "atax_6",
+            "atax_7",
+            "atax_8",
+            "atax_9"
+          ],
+          "output": "datasets\\splits\\atax\\train.csv",
+          "output_sha256": "787a1b1dc245bf266b2661a48321d5967b0a2d36137441086d82f14557a86723",
+          "source": "datasets\\datasets\\atax\\dataset_train.csv",
+          "source_sha256": "b3e500a2ea36b7850ae7657c7c0625724e4ea4a4b31eeb6485d7a6272ec44fa5"
+        },
+        "validation": {
+          "rows": 7800,
+          "duplicate_record_excess": 0,
+          "labels": {
+            "0": 2377,
+            "1": 3363,
+            "2": 2060
+          },
+          "inputs": [
+            "atax_13",
+            "atax_14",
+            "atax_15"
+          ],
+          "output": "datasets\\splits\\atax\\validation.csv",
+          "output_sha256": "33657e7e6d463ca74ac1e6708001dcbadd16ae9ff02e15fde5299be421426e1f",
+          "source": "datasets\\datasets\\atax\\dataset_train.csv",
+          "source_sha256": "b3e500a2ea36b7850ae7657c7c0625724e4ea4a4b31eeb6485d7a6272ec44fa5"
+        },
+        "test": {
+          "rows": 107430,
+          "duplicate_record_excess": 0,
+          "labels": {
+            "0": 41551,
+            "1": 40276,
+            "2": 25603
+          },
+          "inputs": [
+            "atax_16",
+            "atax_17",
+            "atax_18",
+            "atax_19",
+            "atax_20",
+            "atax_21",
+            "atax_22",
+            "atax_23",
+            "atax_24",
+            "atax_25",
+            "atax_26",
+            "atax_27",
+            "atax_28",
+            "atax_29",
+            "atax_30"
+          ],
+          "output": "datasets\\splits\\atax\\test.csv",
+          "output_sha256": "a91df63a65e5477c911f2eaf0ac9e1f2271ad7ec1986a4b6e51db2b23029bebc",
+          "source": "datasets\\datasets\\atax\\dataset_test_cleaned.csv",
+          "source_sha256": "a91df63a65e5477c911f2eaf0ac9e1f2271ad7ec1986a4b6e51db2b23029bebc"
+        }
+      },
+      "overlap": {
+        "train_vs_validation": {
+          "shared_inputs": [],
+          "exact_rows": 0,
+          "shared_fault_configs_excluding_input": 0
+        },
+        "train_vs_test": {
+          "shared_inputs": [],
+          "exact_rows": 0,
+          "shared_fault_configs_excluding_input": 0
+        },
+        "validation_vs_test": {
+          "shared_inputs": [],
+          "exact_rows": 0,
+          "shared_fault_configs_excluding_input": 0
+        }
+      }
+    },
+    "backprop": {
+      "splits": {
+        "train": {
+          "rows": 31200,
+          "duplicate_record_excess": 85,
+          "labels": {
+            "0": 22244,
+            "1": 2413,
+            "2": 6543
+          },
+          "inputs": [
+            "backprop_1",
+            "backprop_10",
+            "backprop_11",
+            "backprop_12",
+            "backprop_2",
+            "backprop_3",
+            "backprop_4",
+            "backprop_5",
+            "backprop_6",
+            "backprop_7",
+            "backprop_8",
+            "backprop_9"
+          ],
+          "output": "datasets\\splits\\backprop\\train.csv",
+          "output_sha256": "5042dd4970a60244d3822b8df027854ae27ed03db7384d0bd5dd6f5f7476b75b",
+          "source": "datasets\\datasets\\backprop\\dataset_train.csv",
+          "source_sha256": "addd63f986d76ec823e442105b1a8b7a73d7e556b29cba0cd55002885e662b12"
+        },
+        "validation": {
+          "rows": 7800,
+          "duplicate_record_excess": 22,
+          "labels": {
+            "0": 5614,
+            "1": 669,
+            "2": 1517
+          },
+          "inputs": [
+            "backprop_13",
+            "backprop_14",
+            "backprop_15"
+          ],
+          "output": "datasets\\splits\\backprop\\validation.csv",
+          "output_sha256": "c85bc2625a33dfdb380bf211c73b6f0095d10e36160c84c849756e00e31e89cc",
+          "source": "datasets\\datasets\\backprop\\dataset_train.csv",
+          "source_sha256": "addd63f986d76ec823e442105b1a8b7a73d7e556b29cba0cd55002885e662b12"
+        },
+        "test": {
+          "rows": 152304,
+          "duplicate_record_excess": 0,
+          "labels": {
+            "0": 108445,
+            "1": 11303,
+            "2": 32556
+          },
+          "inputs": [
+            "backprop_16",
+            "backprop_17",
+            "backprop_18",
+            "backprop_19",
+            "backprop_20",
+            "backprop_21",
+            "backprop_22",
+            "backprop_23",
+            "backprop_24",
+            "backprop_25",
+            "backprop_26",
+            "backprop_27",
+            "backprop_28",
+            "backprop_29",
+            "backprop_30"
+          ],
+          "output": "datasets\\splits\\backprop\\test.csv",
+          "output_sha256": "c38b24310972ee8e2ff830b94bc1b1d6d3a4a3250381cc7f21990d617bb0e759",
+          "source": "datasets\\datasets\\backprop\\dataset_test_cleaned.csv",
+          "source_sha256": "c38b24310972ee8e2ff830b94bc1b1d6d3a4a3250381cc7f21990d617bb0e759"
+        }
+      },
+      "overlap": {
+        "train_vs_validation": {
+          "shared_inputs": [],
+          "exact_rows": 0,
+          "shared_fault_configs_excluding_input": 348
+        },
+        "train_vs_test": {
+          "shared_inputs": [],
+          "exact_rows": 0,
+          "shared_fault_configs_excluding_input": 45
+        },
+        "validation_vs_test": {
+          "shared_inputs": [],
+          "exact_rows": 0,
+          "shared_fault_configs_excluding_input": 16
+        }
+      }
+    },
+    "conv2d": {
+      "splits": {
+        "train": {
+          "rows": 31200,
+          "duplicate_record_excess": 0,
+          "labels": {
+            "0": 17930,
+            "1": 8066,
+            "2": 5204
+          },
+          "inputs": [
+            "conv2d_1",
+            "conv2d_10",
+            "conv2d_11",
+            "conv2d_12",
+            "conv2d_2",
+            "conv2d_3",
+            "conv2d_4",
+            "conv2d_5",
+            "conv2d_6",
+            "conv2d_7",
+            "conv2d_8",
+            "conv2d_9"
+          ],
+          "output": "datasets\\splits\\conv2d\\train.csv",
+          "output_sha256": "5319f0e2f64e3a8f786230ff699706e94778d06f17873ed64985d8a8aab2c37c",
+          "source": "datasets\\datasets\\conv2d\\dataset_train.csv",
+          "source_sha256": "bb6ada7e603f3b8ff6f8b16bae5a91763768ca347be6aa70004e2f065d91dc79"
+        },
+        "validation": {
+          "rows": 7800,
+          "duplicate_record_excess": 0,
+          "labels": {
+            "0": 4531,
+            "1": 1930,
+            "2": 1339
+          },
+          "inputs": [
+            "conv2d_13",
+            "conv2d_14",
+            "conv2d_15"
+          ],
+          "output": "datasets\\splits\\conv2d\\validation.csv",
+          "output_sha256": "75b7c6632f02acc1eeac37207e58e78816e278bb546889d08830d60c170d0064",
+          "source": "datasets\\datasets\\conv2d\\dataset_train.csv",
+          "source_sha256": "bb6ada7e603f3b8ff6f8b16bae5a91763768ca347be6aa70004e2f065d91dc79"
+        },
+        "test": {
+          "rows": 47792,
+          "duplicate_record_excess": 0,
+          "labels": {
+            "0": 28981,
+            "1": 12160,
+            "2": 6651
+          },
+          "inputs": [
+            "conv2d_16",
+            "conv2d_17",
+            "conv2d_18",
+            "conv2d_19",
+            "conv2d_20",
+            "conv2d_21",
+            "conv2d_22",
+            "conv2d_23",
+            "conv2d_24",
+            "conv2d_25",
+            "conv2d_26",
+            "conv2d_27",
+            "conv2d_28",
+            "conv2d_29",
+            "conv2d_30"
+          ],
+          "output": "datasets\\splits\\conv2d\\test.csv",
+          "output_sha256": "6acd0a81299d30dfb2f57ec75652220dad50d0be24f661bc1e98dccacbe3658e",
+          "source": "datasets\\datasets\\conv2d\\dataset_test_cleaned.csv",
+          "source_sha256": "6acd0a81299d30dfb2f57ec75652220dad50d0be24f661bc1e98dccacbe3658e"
+        }
+      },
+      "overlap": {
+        "train_vs_validation": {
+          "shared_inputs": [],
+          "exact_rows": 0,
+          "shared_fault_configs_excluding_input": 0
+        },
+        "train_vs_test": {
+          "shared_inputs": [],
+          "exact_rows": 0,
+          "shared_fault_configs_excluding_input": 0
+        },
+        "validation_vs_test": {
+          "shared_inputs": [],
+          "exact_rows": 0,
+          "shared_fault_configs_excluding_input": 0
+        }
+      }
+    },
+    "gaussian": {
+      "splits": {
+        "train": {
+          "rows": 31200,
+          "duplicate_record_excess": 680,
+          "labels": {
+            "0": 11496,
+            "1": 5459,
+            "2": 14245
+          },
+          "inputs": [
+            "gaussian_1",
+            "gaussian_10",
+            "gaussian_11",
+            "gaussian_12",
+            "gaussian_2",
+            "gaussian_3",
+            "gaussian_4",
+            "gaussian_5",
+            "gaussian_6",
+            "gaussian_7",
+            "gaussian_8",
+            "gaussian_9"
+          ],
+          "output": "datasets\\splits\\gaussian\\train.csv",
+          "output_sha256": "199e06ad94d7962dc0b1643fe1349a66c849e64a7dedee83d67fd5d0e0365a78",
+          "source": "datasets\\datasets\\gaussian\\dataset_train.csv",
+          "source_sha256": "e6bc416273bda8e9658ee221bf554535b94b908cf492db6ae02210283a105c70"
+        },
+        "validation": {
+          "rows": 7800,
+          "duplicate_record_excess": 118,
+          "labels": {
+            "0": 2949,
+            "1": 1226,
+            "2": 3625
+          },
+          "inputs": [
+            "gaussian_13",
+            "gaussian_14",
+            "gaussian_15"
+          ],
+          "output": "datasets\\splits\\gaussian\\validation.csv",
+          "output_sha256": "ae6b415cd05ff118aa9e4663bcbfb286fc54e0b4ba28e63a114098c84a56d8ee",
+          "source": "datasets\\datasets\\gaussian\\dataset_train.csv",
+          "source_sha256": "e6bc416273bda8e9658ee221bf554535b94b908cf492db6ae02210283a105c70"
+        },
+        "test": {
+          "rows": 82057,
+          "duplicate_record_excess": 0,
+          "labels": {
+            "0": 29972,
+            "1": 10140,
+            "2": 41945
+          },
+          "inputs": [
+            "gaussian_16",
+            "gaussian_17",
+            "gaussian_18",
+            "gaussian_19",
+            "gaussian_20",
+            "gaussian_21",
+            "gaussian_22",
+            "gaussian_23",
+            "gaussian_24",
+            "gaussian_25",
+            "gaussian_26",
+            "gaussian_27",
+            "gaussian_28",
+            "gaussian_29",
+            "gaussian_30"
+          ],
+          "output": "datasets\\splits\\gaussian\\test.csv",
+          "output_sha256": "80dfd013cc7cfe2b73a16d137564251b7274e1860d1efbd1fd1a3e20b5f0d8c7",
+          "source": "datasets\\datasets\\gaussian\\dataset_test_cleaned.csv",
+          "source_sha256": "80dfd013cc7cfe2b73a16d137564251b7274e1860d1efbd1fd1a3e20b5f0d8c7"
+        }
+      },
+      "overlap": {
+        "train_vs_validation": {
+          "shared_inputs": [],
+          "exact_rows": 0,
+          "shared_fault_configs_excluding_input": 10
+        },
+        "train_vs_test": {
+          "shared_inputs": [],
+          "exact_rows": 0,
+          "shared_fault_configs_excluding_input": 27
+        },
+        "validation_vs_test": {
+          "shared_inputs": [],
+          "exact_rows": 0,
+          "shared_fault_configs_excluding_input": 3
+        }
+      }
+    },
+    "gemm": {
+      "splits": {
+        "train": {
+          "rows": 31200,
+          "duplicate_record_excess": 0,
+          "labels": {
+            "0": 7475,
+            "1": 10059,
+            "2": 13666
+          },
+          "inputs": [
+            "gemm_1",
+            "gemm_10",
+            "gemm_11",
+            "gemm_12",
+            "gemm_2",
+            "gemm_3",
+            "gemm_4",
+            "gemm_5",
+            "gemm_6",
+            "gemm_7",
+            "gemm_8",
+            "gemm_9"
+          ],
+          "output": "datasets\\splits\\gemm\\train.csv",
+          "output_sha256": "b80888fe86cdb23ca19514280162051afa99b292a36acb64c806fecced6ef522",
+          "source": "datasets\\datasets\\gemm\\dataset_train.csv",
+          "source_sha256": "dc335538f03bf14c29afc008e71c5d091aeb823eaa4a09af0e7c1afd0775f0a9"
+        },
+        "validation": {
+          "rows": 7800,
+          "duplicate_record_excess": 0,
+          "labels": {
+            "0": 2084,
+            "1": 2276,
+            "2": 3440
+          },
+          "inputs": [
+            "gemm_13",
+            "gemm_14",
+            "gemm_15"
+          ],
+          "output": "datasets\\splits\\gemm\\validation.csv",
+          "output_sha256": "a276b9f394edf11698c6bd56416ad0d664c6f7e70a6ce852b86c80b5e2cee6d5",
+          "source": "datasets\\datasets\\gemm\\dataset_train.csv",
+          "source_sha256": "dc335538f03bf14c29afc008e71c5d091aeb823eaa4a09af0e7c1afd0775f0a9"
+        },
+        "test": {
+          "rows": 158144,
+          "duplicate_record_excess": 0,
+          "labels": {
+            "0": 45422,
+            "1": 45510,
+            "2": 67212
+          },
+          "inputs": [
+            "gemm_16",
+            "gemm_17",
+            "gemm_18",
+            "gemm_19",
+            "gemm_20",
+            "gemm_21",
+            "gemm_22",
+            "gemm_23",
+            "gemm_24",
+            "gemm_25",
+            "gemm_26",
+            "gemm_27",
+            "gemm_28",
+            "gemm_29",
+            "gemm_30"
+          ],
+          "output": "datasets\\splits\\gemm\\test.csv",
+          "output_sha256": "8a411f2753b3c1db043e37a680db8977a057850d4ff6d934ea2391b58116ecc8",
+          "source": "datasets\\datasets\\gemm\\dataset_test_cleaned.csv",
+          "source_sha256": "8a411f2753b3c1db043e37a680db8977a057850d4ff6d934ea2391b58116ecc8"
+        }
+      },
+      "overlap": {
+        "train_vs_validation": {
+          "shared_inputs": [],
+          "exact_rows": 0,
+          "shared_fault_configs_excluding_input": 0
+        },
+        "train_vs_test": {
+          "shared_inputs": [],
+          "exact_rows": 0,
+          "shared_fault_configs_excluding_input": 0
+        },
+        "validation_vs_test": {
+          "shared_inputs": [],
+          "exact_rows": 0,
+          "shared_fault_configs_excluding_input": 0
+        }
+      }
+    },
+    "lavaMD": {
+      "splits": {
+        "train": {
+          "rows": 31200,
+          "duplicate_record_excess": 1,
+          "labels": {
+            "0": 14670,
+            "1": 5683,
+            "2": 10847
+          },
+          "inputs": [
+            "lavaMD_1",
+            "lavaMD_10",
+            "lavaMD_11",
+            "lavaMD_12",
+            "lavaMD_2",
+            "lavaMD_3",
+            "lavaMD_4",
+            "lavaMD_5",
+            "lavaMD_6",
+            "lavaMD_7",
+            "lavaMD_8",
+            "lavaMD_9"
+          ],
+          "output": "datasets\\splits\\lavaMD\\train.csv",
+          "output_sha256": "5ff87e7f61880e45a422ef69f34eb2c8340886b1fa0b6c49b2228209a9eb988d",
+          "source": "datasets\\datasets\\lavaMD\\dataset_train.csv",
+          "source_sha256": "151cf8ee02b3562cc11628a38edb9a6752b392fa32aa3e3280889587f563b7bd"
+        },
+        "validation": {
+          "rows": 7800,
+          "duplicate_record_excess": 0,
+          "labels": {
+            "0": 3888,
+            "1": 1668,
+            "2": 2244
+          },
+          "inputs": [
+            "lavaMD_13",
+            "lavaMD_14",
+            "lavaMD_15"
+          ],
+          "output": "datasets\\splits\\lavaMD\\validation.csv",
+          "output_sha256": "7fdd8722c533b30d132d2aca9473b5dc098fc320f2c1d4e7cc96159b20598758",
+          "source": "datasets\\datasets\\lavaMD\\dataset_train.csv",
+          "source_sha256": "151cf8ee02b3562cc11628a38edb9a6752b392fa32aa3e3280889587f563b7bd"
+        },
+        "test": {
+          "rows": 211535,
+          "duplicate_record_excess": 0,
+          "labels": {
+            "0": 105743,
+            "1": 36262,
+            "2": 69530
+          },
+          "inputs": [
+            "lavaMD_16",
+            "lavaMD_17",
+            "lavaMD_18",
+            "lavaMD_19",
+            "lavaMD_20",
+            "lavaMD_21",
+            "lavaMD_22",
+            "lavaMD_23",
+            "lavaMD_24",
+            "lavaMD_25",
+            "lavaMD_26",
+            "lavaMD_27",
+            "lavaMD_28",
+            "lavaMD_29",
+            "lavaMD_30"
+          ],
+          "output": "datasets\\splits\\lavaMD\\test.csv",
+          "output_sha256": "be89929a0677d1219ecd3725c9621741786cb70ffbe9fb6aa77e09cd2e62df90",
+          "source": "datasets\\datasets\\lavaMD\\dataset_test_cleaned.csv",
+          "source_sha256": "be89929a0677d1219ecd3725c9621741786cb70ffbe9fb6aa77e09cd2e62df90"
+        }
+      },
+      "overlap": {
+        "train_vs_validation": {
+          "shared_inputs": [],
+          "exact_rows": 0,
+          "shared_fault_configs_excluding_input": 0
+        },
+        "train_vs_test": {
+          "shared_inputs": [],
+          "exact_rows": 0,
+          "shared_fault_configs_excluding_input": 2
+        },
+        "validation_vs_test": {
+          "shared_inputs": [],
+          "exact_rows": 0,
+          "shared_fault_configs_excluding_input": 0
+        }
+      }
+    },
+    "mvt": {
+      "splits": {
+        "train": {
+          "rows": 31200,
+          "duplicate_record_excess": 0,
+          "labels": {
+            "0": 14633,
+            "1": 8048,
+            "2": 8519
+          },
+          "inputs": [
+            "mvt_1",
+            "mvt_10",
+            "mvt_11",
+            "mvt_12",
+            "mvt_2",
+            "mvt_3",
+            "mvt_4",
+            "mvt_5",
+            "mvt_6",
+            "mvt_7",
+            "mvt_8",
+            "mvt_9"
+          ],
+          "output": "datasets\\splits\\mvt\\train.csv",
+          "output_sha256": "9081819047a12544e584ac22554e312168ce6e0b43bb4a47d76ceac09249540f",
+          "source": "datasets\\datasets\\mvt\\dataset_train.csv",
+          "source_sha256": "1c80cc0864452fddfad6d6dd8a428a8a566f4ae31dbc65efdd3f1f2790a58623"
+        },
+        "validation": {
+          "rows": 7800,
+          "duplicate_record_excess": 0,
+          "labels": {
+            "0": 6027,
+            "1": 512,
+            "2": 1261
+          },
+          "inputs": [
+            "mvt_13",
+            "mvt_14",
+            "mvt_15"
+          ],
+          "output": "datasets\\splits\\mvt\\validation.csv",
+          "output_sha256": "6fa79159c46fdb1e142185a2ae22834148aeeb49194cda6f824b81039659249f",
+          "source": "datasets\\datasets\\mvt\\dataset_train.csv",
+          "source_sha256": "1c80cc0864452fddfad6d6dd8a428a8a566f4ae31dbc65efdd3f1f2790a58623"
+        },
+        "test": {
+          "rows": 200523,
+          "duplicate_record_excess": 0,
+          "labels": {
+            "0": 114954,
+            "1": 43159,
+            "2": 42410
+          },
+          "inputs": [
+            "mvt_16",
+            "mvt_17",
+            "mvt_18",
+            "mvt_19",
+            "mvt_20",
+            "mvt_21",
+            "mvt_22",
+            "mvt_23",
+            "mvt_24",
+            "mvt_25",
+            "mvt_26",
+            "mvt_27",
+            "mvt_28",
+            "mvt_29",
+            "mvt_30"
+          ],
+          "output": "datasets\\splits\\mvt\\test.csv",
+          "output_sha256": "1c9780154fb1063b0ce029cc805138491776508af1fb31579ece8de88e64d1b7",
+          "source": "datasets\\datasets\\mvt\\dataset_test_cleaned.csv",
+          "source_sha256": "1c9780154fb1063b0ce029cc805138491776508af1fb31579ece8de88e64d1b7"
+        }
+      },
+      "overlap": {
+        "train_vs_validation": {
+          "shared_inputs": [],
+          "exact_rows": 0,
+          "shared_fault_configs_excluding_input": 0
+        },
+        "train_vs_test": {
+          "shared_inputs": [],
+          "exact_rows": 0,
+          "shared_fault_configs_excluding_input": 2
+        },
+        "validation_vs_test": {
+          "shared_inputs": [],
+          "exact_rows": 0,
+          "shared_fault_configs_excluding_input": 0
+        }
+      }
+    },
+    "nn": {
+      "splits": {
+        "train": {
+          "rows": 24000,
+          "duplicate_record_excess": 0,
+          "labels": {
+            "0": 15199,
+            "1": 2122,
+            "2": 6679
+          },
+          "inputs": [
+            "nn_1",
+            "nn_10",
+            "nn_11",
+            "nn_12",
+            "nn_2",
+            "nn_3",
+            "nn_4",
+            "nn_5",
+            "nn_6",
+            "nn_7",
+            "nn_8",
+            "nn_9"
+          ],
+          "output": "datasets\\splits\\nn\\train.csv",
+          "output_sha256": "490e2d166f4f82ba285392560656d095f2fde64a3fe3752c77cecc6ed55d3a81",
+          "source": "datasets\\datasets\\nn\\dataset_train.csv",
+          "source_sha256": "00d41507759f16b1d4ff795ae8fcba066ac924c8b35846ba9a5a93d0297ad6b3"
+        },
+        "validation": {
+          "rows": 6000,
+          "duplicate_record_excess": 0,
+          "labels": {
+            "0": 3783,
+            "1": 524,
+            "2": 1693
+          },
+          "inputs": [
+            "nn_13",
+            "nn_14",
+            "nn_15"
+          ],
+          "output": "datasets\\splits\\nn\\validation.csv",
+          "output_sha256": "ff877131e88997aa01199a7da57026b0dc190e11c727399e1810942705d38517",
+          "source": "datasets\\datasets\\nn\\dataset_train.csv",
+          "source_sha256": "00d41507759f16b1d4ff795ae8fcba066ac924c8b35846ba9a5a93d0297ad6b3"
+        },
+        "test": {
+          "rows": 33799,
+          "duplicate_record_excess": 0,
+          "labels": {
+            "0": 22862,
+            "1": 2150,
+            "2": 8787
+          },
+          "inputs": [
+            "nn_16",
+            "nn_17",
+            "nn_18",
+            "nn_19",
+            "nn_20",
+            "nn_21",
+            "nn_22",
+            "nn_23",
+            "nn_24",
+            "nn_25",
+            "nn_26",
+            "nn_27",
+            "nn_28",
+            "nn_29",
+            "nn_30"
+          ],
+          "output": "datasets\\splits\\nn\\test.csv",
+          "output_sha256": "7e3399e44a57c361530f911a781121c8c446d183b1fe01362903b8f40f57d76a",
+          "source": "datasets\\datasets\\nn\\dataset_test_cleaned.csv",
+          "source_sha256": "7e3399e44a57c361530f911a781121c8c446d183b1fe01362903b8f40f57d76a"
+        }
+      },
+      "overlap": {
+        "train_vs_validation": {
+          "shared_inputs": [],
+          "exact_rows": 0,
+          "shared_fault_configs_excluding_input": 0
+        },
+        "train_vs_test": {
+          "shared_inputs": [],
+          "exact_rows": 0,
+          "shared_fault_configs_excluding_input": 0
+        },
+        "validation_vs_test": {
+          "shared_inputs": [],
+          "exact_rows": 0,
+          "shared_fault_configs_excluding_input": 0
+        }
+      }
+    },
+    "nw": {
+      "splits": {
+        "train": {
+          "rows": 31200,
+          "duplicate_record_excess": 0,
+          "labels": {
+            "0": 25599,
+            "1": 1318,
+            "2": 4283
+          },
+          "inputs": [
+            "nw_1",
+            "nw_10",
+            "nw_11",
+            "nw_12",
+            "nw_2",
+            "nw_3",
+            "nw_4",
+            "nw_5",
+            "nw_6",
+            "nw_7",
+            "nw_8",
+            "nw_9"
+          ],
+          "output": "datasets\\splits\\nw\\train.csv",
+          "output_sha256": "92efa877813cea960e99fcd6f5fb344b8073b3c41cbecaff4717dfeaf7fb9da6",
+          "source": "datasets\\datasets\\nw\\dataset_train.csv",
+          "source_sha256": "bcb33389c0d8d3f63d6bd02bca4eea425e7d4fa6677a5ae2b786df6710c91b4f"
+        },
+        "validation": {
+          "rows": 7800,
+          "duplicate_record_excess": 0,
+          "labels": {
+            "0": 6481,
+            "1": 293,
+            "2": 1026
+          },
+          "inputs": [
+            "nw_13",
+            "nw_14",
+            "nw_15"
+          ],
+          "output": "datasets\\splits\\nw\\validation.csv",
+          "output_sha256": "ffbdc32cda0c0e55ff11e8a227063ab32700d0eeca234ba7233b9b302f72b9e4",
+          "source": "datasets\\datasets\\nw\\dataset_train.csv",
+          "source_sha256": "bcb33389c0d8d3f63d6bd02bca4eea425e7d4fa6677a5ae2b786df6710c91b4f"
+        },
+        "test": {
+          "rows": 785930,
+          "duplicate_record_excess": 0,
+          "labels": {
+            "0": 645670,
+            "1": 35174,
+            "2": 105086
+          },
+          "inputs": [
+            "nw_16",
+            "nw_17",
+            "nw_18",
+            "nw_19",
+            "nw_20",
+            "nw_21",
+            "nw_22",
+            "nw_23",
+            "nw_24",
+            "nw_25",
+            "nw_26",
+            "nw_27",
+            "nw_28",
+            "nw_29",
+            "nw_30"
+          ],
+          "output": "datasets\\splits\\nw\\test.csv",
+          "output_sha256": "ec51484340f040fe7cc29ad5c34f8b47f9c43d6119b68352d0f64d3d095f24c9",
+          "source": "datasets\\datasets\\nw\\dataset_test_cleaned.csv",
+          "source_sha256": "ec51484340f040fe7cc29ad5c34f8b47f9c43d6119b68352d0f64d3d095f24c9"
+        }
+      },
+      "overlap": {
+        "train_vs_validation": {
+          "shared_inputs": [],
+          "exact_rows": 0,
+          "shared_fault_configs_excluding_input": 0
+        },
+        "train_vs_test": {
+          "shared_inputs": [],
+          "exact_rows": 0,
+          "shared_fault_configs_excluding_input": 24
+        },
+        "validation_vs_test": {
+          "shared_inputs": [],
+          "exact_rows": 0,
+          "shared_fault_configs_excluding_input": 4
+        }
+      }
+    },
+    "pathfinder": {
+      "splits": {
+        "train": {
+          "rows": 31200,
+          "duplicate_record_excess": 0,
+          "labels": {
+            "0": 21596,
+            "1": 2939,
+            "2": 6665
+          },
+          "inputs": [
+            "pathfinder_1",
+            "pathfinder_10",
+            "pathfinder_11",
+            "pathfinder_12",
+            "pathfinder_2",
+            "pathfinder_3",
+            "pathfinder_4",
+            "pathfinder_5",
+            "pathfinder_6",
+            "pathfinder_7",
+            "pathfinder_8",
+            "pathfinder_9"
+          ],
+          "output": "datasets\\splits\\pathfinder\\train.csv",
+          "output_sha256": "7d7d19f43025b713a191bf4073a8698ba052e8ce1257a81d4188e58f5b682cfb",
+          "source": "datasets\\datasets\\pathfinder\\dataset_train.csv",
+          "source_sha256": "fed239270075d22050482f974956e0fb5decee2b31db2ce471520986ce38dda9"
+        },
+        "validation": {
+          "rows": 7800,
+          "duplicate_record_excess": 0,
+          "labels": {
+            "0": 5482,
+            "1": 672,
+            "2": 1646
+          },
+          "inputs": [
+            "pathfinder_13",
+            "pathfinder_14",
+            "pathfinder_15"
+          ],
+          "output": "datasets\\splits\\pathfinder\\validation.csv",
+          "output_sha256": "4d1f55828ee91c70925013079034d683b3f1735e1a21415fb78707f2d74fd3e2",
+          "source": "datasets\\datasets\\pathfinder\\dataset_train.csv",
+          "source_sha256": "fed239270075d22050482f974956e0fb5decee2b31db2ce471520986ce38dda9"
+        },
+        "test": {
+          "rows": 73304,
+          "duplicate_record_excess": 0,
+          "labels": {
+            "0": 51237,
+            "1": 5909,
+            "2": 16158
+          },
+          "inputs": [
+            "pathfinder_16",
+            "pathfinder_17",
+            "pathfinder_18",
+            "pathfinder_19",
+            "pathfinder_20",
+            "pathfinder_21",
+            "pathfinder_22",
+            "pathfinder_23",
+            "pathfinder_24",
+            "pathfinder_25",
+            "pathfinder_26",
+            "pathfinder_27",
+            "pathfinder_28",
+            "pathfinder_29",
+            "pathfinder_30"
+          ],
+          "output": "datasets\\splits\\pathfinder\\test.csv",
+          "output_sha256": "7d02eed95b83f5a10a191fd1f7fc8dfa543acdd1f0f1430773a1af388a2cf0e1",
+          "source": "datasets\\datasets\\pathfinder\\dataset_test_cleaned.csv",
+          "source_sha256": "7d02eed95b83f5a10a191fd1f7fc8dfa543acdd1f0f1430773a1af388a2cf0e1"
+        }
+      },
+      "overlap": {
+        "train_vs_validation": {
+          "shared_inputs": [],
+          "exact_rows": 0,
+          "shared_fault_configs_excluding_input": 0
+        },
+        "train_vs_test": {
+          "shared_inputs": [],
+          "exact_rows": 0,
+          "shared_fault_configs_excluding_input": 0
+        },
+        "validation_vs_test": {
+          "shared_inputs": [],
+          "exact_rows": 0,
+          "shared_fault_configs_excluding_input": 0
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "program": "gaussian",
+  "fit_on": "train only",
+  "test_accessed": false,
+  "feature_count": 118,
+  "train": {
+    "path": "datasets\\splits\\gaussian\\train.csv",
+    "sha256": "199e06ad94d7962dc0b1643fe1349a66c849e64a7dedee83d67fd5d0e0365a78",
+    "rows": 31200,
+    "inputs": [
+      "gaussian_1",
+      "gaussian_10",
+      "gaussian_11",
+      "gaussian_12",
+      "gaussian_2",
+      "gaussian_3",
+      "gaussian_4",
+      "gaussian_5",
+      "gaussian_6",
+      "gaussian_7",
+      "gaussian_8",
+      "gaussian_9"
+    ],
+    "matrix_shape": [
+      31200,
+      118
+    ]
+  },
+  "validation": {
+    "path": "datasets\\splits\\gaussian\\validation.csv",
+    "sha256": "ae6b415cd05ff118aa9e4663bcbfb286fc54e0b4ba28e63a114098c84a56d8ee",
+    "rows": 7800,
+    "inputs": [
+      "gaussian_13",
+      "gaussian_14",
+      "gaussian_15"
+    ],
+    "matrix_shape": [
+      7800,
+      118
+    ],
+    "unseen_categories": {
+      "kernel_name": 0,
+      "instruction_site": 0,
+      "opcode_family": 0,
+      "opcode": 0
+    }
+  }
+}

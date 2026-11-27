@@ -1,0 +1,12 @@
+{
+  "program": "gemm",
+  "status": "complete",
+  "run_identity": "e1a0ba56b2a3cef15a9cdd122ed73ffd24de0b1054e1ba4fb09de5c49f23aad7",
+  "completed_models": [
+    "linear_svm",
+    "decision_tree",
+    "random_forest",
+    "adaboost"
+  ],
+  "selected_model": "random_forest"
+}

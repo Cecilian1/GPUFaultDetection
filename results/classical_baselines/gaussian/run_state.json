@@ -1,0 +1,12 @@
+{
+  "program": "gaussian",
+  "status": "complete",
+  "run_identity": "d72a27d64d5156634d2bbedd3b9ab81fcbf074fbc5b9d5d930a8069e3a010cfe",
+  "completed_models": [
+    "linear_svm",
+    "decision_tree",
+    "random_forest",
+    "adaboost"
+  ],
+  "selected_model": "random_forest"
+}

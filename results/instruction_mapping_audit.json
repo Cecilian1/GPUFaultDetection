@@ -1,0 +1,647 @@
+{
+  "2mm": {
+    "instruction_file": "datasets\\datasets\\2mm\\pc_extraction.txt",
+    "instruction_file_sha256": "5a18b074000f94153fd26b6b6da44bb8784f673ec069496a8f0068fc5ec1d61e",
+    "mapped_unique_sites": 440,
+    "splits": {
+      "train": {
+        "rows": 31200,
+        "matched_rows": 31200,
+        "matched_fraction": 1.0,
+        "unique_sites": 169,
+        "missing_unique_sites": 0,
+        "missing_examples": [],
+        "opcode_counts": {
+          "LDG.E.SYS": 12436,
+          "FFMA": 5568,
+          "FMUL": 3139,
+          "IADD3": 2673,
+          "S2R": 1593,
+          "MOV": 1467,
+          "IMAD.WIDE": 1103,
+          "IMAD": 751,
+          "IADD3.X": 569,
+          "LEA": 494,
+          "IMAD.MOV.U32": 489,
+          "LOP3.LUT": 395,
+          "CS2R": 372,
+          "IMAD.X": 151
+        },
+        "sha256": "c19f679a341ff69866a47da4f7d16bcf77c389ca6e383d292a000b7f4e141318"
+      },
+      "validation": {
+        "rows": 7800,
+        "matched_rows": 7800,
+        "matched_fraction": 1.0,
+        "unique_sites": 169,
+        "missing_unique_sites": 0,
+        "missing_examples": [],
+        "opcode_counts": {
+          "LDG.E.SYS": 3129,
+          "FFMA": 1380,
+          "FMUL": 777,
+          "IADD3": 657,
+          "S2R": 408,
+          "MOV": 369,
+          "IMAD.WIDE": 276,
+          "IMAD": 189,
+          "IADD3.X": 147,
+          "LEA": 123,
+          "IMAD.MOV.U32": 117,
+          "LOP3.LUT": 96,
+          "CS2R": 93,
+          "IMAD.X": 39
+        },
+        "sha256": "55b5d1e364d18dc1333ec666ff0c432dbab16e6d4ea06855cc44cf9fa9307c0b"
+      }
+    }
+  },
+  "atax": {
+    "instruction_file": "datasets\\datasets\\atax\\pc_extraction.txt",
+    "instruction_file_sha256": "898d8d90f4aa424b320442b27017dfe9c2bd26e5f10868c68f29f618e5529236",
+    "mapped_unique_sites": 400,
+    "splits": {
+      "train": {
+        "rows": 31200,
+        "matched_rows": 31200,
+        "matched_fraction": 1.0,
+        "unique_sites": 148,
+        "missing_unique_sites": 0,
+        "missing_examples": [],
+        "opcode_counts": {
+          "LDG.E.SYS": 13584,
+          "FFMA": 6540,
+          "IADD3": 2856,
+          "MOV": 2736,
+          "IMAD.WIDE": 1836,
+          "IMAD": 972,
+          "S2R": 900,
+          "IADD3.X": 816,
+          "LEA": 480,
+          "LOP3.LUT": 336,
+          "IMAD.MOV.U32": 144
+        },
+        "sha256": "787a1b1dc245bf266b2661a48321d5967b0a2d36137441086d82f14557a86723"
+      },
+      "validation": {
+        "rows": 7800,
+        "matched_rows": 7800,
+        "matched_fraction": 1.0,
+        "unique_sites": 148,
+        "missing_unique_sites": 0,
+        "missing_examples": [],
+        "opcode_counts": {
+          "LDG.E.SYS": 3396,
+          "FFMA": 1635,
+          "IADD3": 714,
+          "MOV": 684,
+          "IMAD.WIDE": 459,
+          "IMAD": 243,
+          "S2R": 225,
+          "IADD3.X": 204,
+          "LEA": 120,
+          "LOP3.LUT": 84,
+          "IMAD.MOV.U32": 36
+        },
+        "sha256": "33657e7e6d463ca74ac1e6708001dcbadd16ae9ff02e15fde5299be421426e1f"
+      }
+    }
+  },
+  "backprop": {
+    "instruction_file": "datasets\\datasets\\backprop\\pc_extraction.txt",
+    "instruction_file_sha256": "05473ae9fa5fad39c49db4dfd9d8eefaffe2e2462f55eab54815bd15e98ae5bf",
+    "mapped_unique_sites": 208,
+    "splits": {
+      "train": {
+        "rows": 31200,
+        "matched_rows": 31200,
+        "matched_fraction": 1.0,
+        "unique_sites": 138,
+        "missing_unique_sites": 0,
+        "missing_examples": [],
+        "opcode_counts": {
+          "LDG.E.SYS": 3205,
+          "F2F.F64.F32": 3058,
+          "IMAD": 2408,
+          "IADD3": 2085,
+          "IMAD.WIDE.U32": 2038,
+          "IMAD.WIDE": 1883,
+          "IMAD.MOV.U32": 1731,
+          "S2R": 1568,
+          "DMUL": 1497,
+          "LDS.U": 1492,
+          "LEA": 1457,
+          "MUFU.RCP": 1151,
+          "I2F.U32.RP": 1113,
+          "MOV": 1068,
+          "F2I.FTZ.U32.TRUNC.NTZ": 1019,
+          "F2F.F32.F64": 986,
+          "DFMA": 892,
+          "IMAD.U32": 843,
+          "DADD": 398,
+          "FMUL": 280,
+          "IABS": 276,
+          "LOP3.LUT": 274,
+          "IMAD.SHL.U32": 265,
+          "FADD": 213
+        },
+        "sha256": "5042dd4970a60244d3822b8df027854ae27ed03db7384d0bd5dd6f5f7476b75b"
+      },
+      "validation": {
+        "rows": 7800,
+        "matched_rows": 7800,
+        "matched_fraction": 1.0,
+        "unique_sites": 138,
+        "missing_unique_sites": 0,
+        "missing_examples": [],
+        "opcode_counts": {
+          "LDG.E.SYS": 809,
+          "F2F.F64.F32": 774,
+          "IMAD": 609,
+          "IADD3": 528,
+          "IMAD.WIDE.U32": 520,
+          "IMAD.WIDE": 470,
+          "IMAD.MOV.U32": 432,
+          "S2R": 388,
+          "DMUL": 376,
+          "LDS.U": 376,
+          "LEA": 358,
+          "MUFU.RCP": 279,
+          "I2F.U32.RP": 276,
+          "MOV": 268,
+          "F2I.FTZ.U32.TRUNC.NTZ": 249,
+          "F2F.F32.F64": 236,
+          "IMAD.U32": 224,
+          "DFMA": 210,
+          "DADD": 90,
+          "FMUL": 75,
+          "IABS": 69,
+          "LOP3.LUT": 68,
+          "IMAD.SHL.U32": 66,
+          "FADD": 50
+        },
+        "sha256": "c85bc2625a33dfdb380bf211c73b6f0095d10e36160c84c849756e00e31e89cc"
+      }
+    }
+  },
+  "conv2d": {
+    "instruction_file": "datasets\\datasets\\conv2d\\pc_extraction.txt",
+    "instruction_file_sha256": "2c406816f1bbc85b8d83f7cbefe504e3223f0f0510f379556ab896744dade236",
+    "mapped_unique_sites": 48,
+    "splits": {
+      "train": {
+        "rows": 31200,
+        "matched_rows": 31200,
+        "matched_fraction": 1.0,
+        "unique_sites": 34,
+        "missing_unique_sites": 0,
+        "missing_examples": [],
+        "opcode_counts": {
+          "LDG.E.SYS": 8316,
+          "FFMA": 7200,
+          "S2R": 3720,
+          "IMAD.WIDE": 2880,
+          "IADD3": 2784,
+          "MOV": 2724,
+          "IMAD": 1752,
+          "FMUL": 912,
+          "LEA": 912
+        },
+        "sha256": "5319f0e2f64e3a8f786230ff699706e94778d06f17873ed64985d8a8aab2c37c"
+      },
+      "validation": {
+        "rows": 7800,
+        "matched_rows": 7800,
+        "matched_fraction": 1.0,
+        "unique_sites": 34,
+        "missing_unique_sites": 0,
+        "missing_examples": [],
+        "opcode_counts": {
+          "LDG.E.SYS": 2079,
+          "FFMA": 1800,
+          "S2R": 930,
+          "IMAD.WIDE": 720,
+          "IADD3": 696,
+          "MOV": 681,
+          "IMAD": 438,
+          "FMUL": 228,
+          "LEA": 228
+        },
+        "sha256": "75b7c6632f02acc1eeac37207e58e78816e278bb546889d08830d60c170d0064"
+      }
+    }
+  },
+  "gaussian": {
+    "instruction_file": "datasets\\datasets\\gaussian\\pc_extraction.txt",
+    "instruction_file_sha256": "7c64b9cf0b6df090b18faf729f78f2ae629206fe6e3ac89d01521fefe0a8c293",
+    "mapped_unique_sites": 232,
+    "splits": {
+      "train": {
+        "rows": 31200,
+        "matched_rows": 31200,
+        "matched_fraction": 1.0,
+        "unique_sites": 83,
+        "missing_unique_sites": 0,
+        "missing_examples": [],
+        "opcode_counts": {
+          "IMAD.MOV.U32": 4387,
+          "IMAD.WIDE": 3917,
+          "FFMA": 3532,
+          "LDG.E.SYS": 3074,
+          "IMAD": 2999,
+          "IADD3": 2448,
+          "LOP3.LUT": 2421,
+          "S2R": 2282,
+          "MOV": 2067,
+          "BMOV.32.CLEAR": 1082,
+          "IMAD.WIDE.U32": 829,
+          "IADD3.X": 710,
+          "SHF.R.U32.HI": 651,
+          "FADD.FTZ": 414,
+          "MUFU.RCP": 387
+        },
+        "sha256": "199e06ad94d7962dc0b1643fe1349a66c849e64a7dedee83d67fd5d0e0365a78"
+      },
+      "validation": {
+        "rows": 7800,
+        "matched_rows": 7800,
+        "matched_fraction": 1.0,
+        "unique_sites": 83,
+        "missing_unique_sites": 0,
+        "missing_examples": [],
+        "opcode_counts": {
+          "IMAD.MOV.U32": 1133,
+          "IMAD.WIDE": 959,
+          "FFMA": 865,
+          "LDG.E.SYS": 759,
+          "IMAD": 747,
+          "LOP3.LUT": 642,
+          "IADD3": 605,
+          "S2R": 554,
+          "MOV": 503,
+          "BMOV.32.CLEAR": 282,
+          "IMAD.WIDE.U32": 200,
+          "IADD3.X": 183,
+          "SHF.R.U32.HI": 172,
+          "FADD.FTZ": 102,
+          "MUFU.RCP": 94
+        },
+        "sha256": "ae6b415cd05ff118aa9e4663bcbfb286fc54e0b4ba28e63a114098c84a56d8ee"
+      }
+    }
+  },
+  "gemm": {
+    "instruction_file": "datasets\\datasets\\gemm\\pc_extraction.txt",
+    "instruction_file_sha256": "2360f6547b4d36ce7c855ccfdd1c951d847053539ded5c901a41ccc75a28f5c1",
+    "mapped_unique_sites": 232,
+    "splits": {
+      "train": {
+        "rows": 31200,
+        "matched_rows": 31200,
+        "matched_fraction": 1.0,
+        "unique_sites": 174,
+        "missing_unique_sites": 0,
+        "missing_examples": [],
+        "opcode_counts": {
+          "LDG.E.SYS": 10497,
+          "FMUL": 5598,
+          "FFMA": 5116,
+          "IADD3": 3069,
+          "MOV": 2453,
+          "IADD3.X": 1302,
+          "S2R": 932,
+          "IMAD.WIDE": 913,
+          "LEA": 747,
+          "IMAD": 363,
+          "LOP3.LUT": 210
+        },
+        "sha256": "b80888fe86cdb23ca19514280162051afa99b292a36acb64c806fecced6ef522"
+      },
+      "validation": {
+        "rows": 7800,
+        "matched_rows": 7800,
+        "matched_fraction": 1.0,
+        "unique_sites": 152,
+        "missing_unique_sites": 0,
+        "missing_examples": [],
+        "opcode_counts": {
+          "LDG.E.SYS": 2664,
+          "FMUL": 1411,
+          "FFMA": 1345,
+          "IADD3": 681,
+          "MOV": 585,
+          "S2R": 265,
+          "IADD3.X": 254,
+          "IMAD.WIDE": 226,
+          "LEA": 207,
+          "IMAD": 104,
+          "LOP3.LUT": 58
+        },
+        "sha256": "a276b9f394edf11698c6bd56416ad0d664c6f7e70a6ce852b86c80b5e2cee6d5"
+      }
+    }
+  },
+  "lavaMD": {
+    "instruction_file": "datasets\\datasets\\lavaMD\\pc_extraction.txt",
+    "instruction_file_sha256": "23d3a11c335c75f947921a07006b455aa8630f6acd855904ff03c9e15c595cb5",
+    "mapped_unique_sites": 384,
+    "splits": {
+      "train": {
+        "rows": 31200,
+        "matched_rows": 31200,
+        "matched_fraction": 1.0,
+        "unique_sites": 185,
+        "missing_unique_sites": 0,
+        "missing_examples": [],
+        "opcode_counts": {
+          "DFMA": 6060,
+          "IMAD.MOV.U32": 4793,
+          "IADD3": 3011,
+          "DADD": 2745,
+          "LDG.E.64.SYS": 2295,
+          "DMUL": 1652,
+          "IMAD.WIDE": 1476,
+          "BMOV.32.CLEAR": 1208,
+          "LEA": 1117,
+          "LDS.U.128": 921,
+          "LDG.E.SYS": 880,
+          "IMAD.X": 777,
+          "IMAD.SHL.U32": 711,
+          "SHF.R.S32.HI": 461,
+          "LEA.HI": 408,
+          "SEL": 394,
+          "LEA.HI.X": 371,
+          "LOP3.LUT": 370,
+          "S2R": 343,
+          "IMAD": 318,
+          "LEA.HI.X.SX32": 300,
+          "LDS.U.64": 297,
+          "SHF.R.S64": 292
+        },
+        "sha256": "5ff87e7f61880e45a422ef69f34eb2c8340886b1fa0b6c49b2228209a9eb988d"
+      },
+      "validation": {
+        "rows": 7800,
+        "matched_rows": 7800,
+        "matched_fraction": 1.0,
+        "unique_sites": 185,
+        "missing_unique_sites": 0,
+        "missing_examples": [],
+        "opcode_counts": {
+          "DFMA": 1740,
+          "IMAD.MOV.U32": 1125,
+          "DADD": 771,
+          "IADD3": 678,
+          "LDG.E.64.SYS": 552,
+          "DMUL": 423,
+          "IMAD.WIDE": 384,
+          "BMOV.32.CLEAR": 294,
+          "LDS.U.128": 249,
+          "LEA": 246,
+          "LDG.E.SYS": 207,
+          "IMAD.SHL.U32": 180,
+          "IMAD.X": 174,
+          "SHF.R.S32.HI": 99,
+          "IMAD": 90,
+          "LEA.HI.X.SX32": 81,
+          "SEL": 81,
+          "LEA.HI": 78,
+          "SHF.R.S64": 75,
+          "LDS.U.64": 75,
+          "LEA.HI.X": 66,
+          "S2R": 66,
+          "LOP3.LUT": 66
+        },
+        "sha256": "7fdd8722c533b30d132d2aca9473b5dc098fc320f2c1d4e7cc96159b20598758"
+      }
+    }
+  },
+  "mvt": {
+    "instruction_file": "datasets\\datasets\\mvt\\pc_extraction.txt",
+    "instruction_file_sha256": "6da4dfc506c69da8c704f3f7ef4fe7e359a3de15406439cc5eeca07f85cba65b",
+    "mapped_unique_sites": 400,
+    "splits": {
+      "train": {
+        "rows": 31200,
+        "matched_rows": 31200,
+        "matched_fraction": 1.0,
+        "unique_sites": 148,
+        "missing_unique_sites": 0,
+        "missing_examples": [],
+        "opcode_counts": {
+          "LDG.E.SYS": 13840,
+          "FFMA": 6560,
+          "IADD3": 2698,
+          "MOV": 2255,
+          "IMAD.MOV.U32": 2009,
+          "S2R": 1032,
+          "IMAD.WIDE": 912,
+          "IMAD": 484,
+          "LOP3.LUT": 483,
+          "IMAD.X": 360,
+          "IADD3.X": 327,
+          "LEA": 240
+        },
+        "sha256": "9081819047a12544e584ac22554e312168ce6e0b43bb4a47d76ceac09249540f"
+      },
+      "validation": {
+        "rows": 7800,
+        "matched_rows": 7800,
+        "matched_fraction": 1.0,
+        "unique_sites": 148,
+        "missing_unique_sites": 0,
+        "missing_examples": [],
+        "opcode_counts": {
+          "LDG.E.SYS": 3456,
+          "FFMA": 1638,
+          "IADD3": 678,
+          "MOV": 567,
+          "IMAD.MOV.U32": 501,
+          "S2R": 258,
+          "IMAD.WIDE": 228,
+          "IMAD": 123,
+          "LOP3.LUT": 120,
+          "IMAD.X": 90,
+          "IADD3.X": 81,
+          "LEA": 60
+        },
+        "sha256": "6fa79159c46fdb1e142185a2ae22834148aeeb49194cda6f824b81039659249f"
+      }
+    }
+  },
+  "nn": {
+    "instruction_file": "datasets\\datasets\\nn\\pc_extraction.txt",
+    "instruction_file_sha256": "c04a6f583cebc6b5430b426ade71cc1dd9b722a4e828b104b80801ad4aa5f1a1",
+    "mapped_unique_sites": 64,
+    "splits": {
+      "train": {
+        "rows": 24000,
+        "matched_rows": 24000,
+        "matched_fraction": 1.0,
+        "unique_sites": 24,
+        "missing_unique_sites": 0,
+        "missing_examples": [],
+        "opcode_counts": {
+          "S2R": 3096,
+          "MOV": 2976,
+          "FFMA": 2892,
+          "IMAD": 2052,
+          "FMUL.FTZ": 2028,
+          "LDG.E.SYS": 2016,
+          "IMAD.WIDE": 1992,
+          "FADD": 1944,
+          "FMUL": 1068,
+          "MUFU.RSQ": 1020,
+          "FADD.FTZ": 1020,
+          "BMOV.32.CLEAR": 948,
+          "IADD3": 948
+        },
+        "sha256": "490e2d166f4f82ba285392560656d095f2fde64a3fe3752c77cecc6ed55d3a81"
+      },
+      "validation": {
+        "rows": 6000,
+        "matched_rows": 6000,
+        "matched_fraction": 1.0,
+        "unique_sites": 24,
+        "missing_unique_sites": 0,
+        "missing_examples": [],
+        "opcode_counts": {
+          "S2R": 774,
+          "MOV": 744,
+          "FFMA": 723,
+          "IMAD": 513,
+          "FMUL.FTZ": 507,
+          "LDG.E.SYS": 504,
+          "IMAD.WIDE": 498,
+          "FADD": 486,
+          "FMUL": 267,
+          "MUFU.RSQ": 255,
+          "FADD.FTZ": 255,
+          "BMOV.32.CLEAR": 237,
+          "IADD3": 237
+        },
+        "sha256": "ff877131e88997aa01199a7da57026b0dc190e11c727399e1810942705d38517"
+      }
+    }
+  },
+  "nw": {
+    "instruction_file": "datasets\\datasets\\nw\\pc_extraction.txt",
+    "instruction_file_sha256": "b13bb8cab7efa6f89c7862a17e388903bed37c87728cbcef072141e6dd6bf1d0",
+    "mapped_unique_sites": 1520,
+    "splits": {
+      "train": {
+        "rows": 31200,
+        "matched_rows": 31200,
+        "matched_fraction": 1.0,
+        "unique_sites": 878,
+        "missing_unique_sites": 0,
+        "missing_examples": [],
+        "opcode_counts": {
+          "LDS.U": 9775,
+          "IADD3": 6971,
+          "SEL": 4275,
+          "IMAD.IADD": 2422,
+          "BMOV.32.CLEAR": 2186,
+          "IMAD.X": 2041,
+          "LDG.E.SYS": 1211,
+          "P2R": 698,
+          "IMAD.SHL.U32": 460,
+          "IMAD.WIDE": 334,
+          "IMAD": 321,
+          "S2R": 171,
+          "IMAD.MOV.U32": 154,
+          "LOP3.LUT": 100,
+          "SHF.R.S32.HI": 81
+        },
+        "sha256": "92efa877813cea960e99fcd6f5fb344b8073b3c41cbecaff4717dfeaf7fb9da6"
+      },
+      "validation": {
+        "rows": 7800,
+        "matched_rows": 7800,
+        "matched_fraction": 1.0,
+        "unique_sites": 877,
+        "missing_unique_sites": 0,
+        "missing_examples": [],
+        "opcode_counts": {
+          "LDS.U": 2437,
+          "IADD3": 1791,
+          "SEL": 1085,
+          "IMAD.IADD": 595,
+          "BMOV.32.CLEAR": 561,
+          "IMAD.X": 504,
+          "LDG.E.SYS": 291,
+          "P2R": 162,
+          "IMAD.SHL.U32": 103,
+          "IMAD": 76,
+          "IMAD.WIDE": 74,
+          "IMAD.MOV.U32": 42,
+          "S2R": 40,
+          "LOP3.LUT": 20,
+          "SHF.R.S32.HI": 19
+        },
+        "sha256": "ffbdc32cda0c0e55ff11e8a227063ab32700d0eeca234ba7233b9b302f72b9e4"
+      }
+    }
+  },
+  "pathfinder": {
+    "instruction_file": "datasets\\datasets\\pathfinder\\pc_extraction.txt",
+    "instruction_file_sha256": "8435652425f74e31a09563341938a9840f1dcbd5202769254cb1b20e83ecf8c6",
+    "mapped_unique_sites": 96,
+    "splits": {
+      "train": {
+        "rows": 31200,
+        "matched_rows": 31200,
+        "matched_fraction": 1.0,
+        "unique_sites": 55,
+        "missing_unique_sites": 0,
+        "missing_examples": [],
+        "opcode_counts": {
+          "IADD3": 7043,
+          "IMAD.MOV.U32": 5101,
+          "SEL": 2821,
+          "LDS.U": 2434,
+          "PRMT": 1706,
+          "IMAD.SHL.U32": 1680,
+          "IMAD.WIDE": 1629,
+          "IMAD.MOV": 1338,
+          "S2R": 1259,
+          "LOP3.LUT": 1248,
+          "LDG.E.SYS": 1141,
+          "IMAD": 1114,
+          "IMAD.IADD": 1017,
+          "LEA": 599,
+          "BMOV.32.CLEAR": 546,
+          "SHF.R.S32.HI": 524
+        },
+        "sha256": "7d7d19f43025b713a191bf4073a8698ba052e8ce1257a81d4188e58f5b682cfb"
+      },
+      "validation": {
+        "rows": 7800,
+        "matched_rows": 7800,
+        "matched_fraction": 1.0,
+        "unique_sites": 55,
+        "missing_unique_sites": 0,
+        "missing_examples": [],
+        "opcode_counts": {
+          "IADD3": 1785,
+          "IMAD.MOV.U32": 1282,
+          "SEL": 708,
+          "LDS.U": 585,
+          "PRMT": 434,
+          "IMAD.SHL.U32": 412,
+          "IMAD.WIDE": 406,
+          "IMAD.MOV": 335,
+          "S2R": 316,
+          "LOP3.LUT": 314,
+          "IMAD": 284,
+          "LDG.E.SYS": 272,
+          "IMAD.IADD": 240,
+          "LEA": 154,
+          "BMOV.32.CLEAR": 139,
+          "SHF.R.S32.HI": 134
+        },
+        "sha256": "4d1f55828ee91c70925013079034d683b3f1735e1a21415fb78707f2d74fd3e2"
+      }
+    }
+  }
+}

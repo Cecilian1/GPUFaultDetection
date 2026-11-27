@@ -1,0 +1,389 @@
+{
+  "signature": "6546df0ecbf1e2adaefe506e9338882d4fa5e91f1a916094968ae3b7382d4323",
+  "program": "gemm",
+  "stage": "cv",
+  "fold": 2,
+  "variant": "v1",
+  "model": "decision_tree",
+  "fit_inputs": [
+    "gemm_1",
+    "gemm_11",
+    "gemm_12",
+    "gemm_3",
+    "gemm_4",
+    "gemm_5",
+    "gemm_7",
+    "gemm_8",
+    "gemm_9"
+  ],
+  "eval_inputs": [
+    "gemm_2",
+    "gemm_6",
+    "gemm_10"
+  ],
+  "fit_rows": 23400,
+  "feature_count": 182,
+  "categorical_columns": [
+    "kernel_name",
+    "instruction_site"
+  ],
+  "feature_names": [
+    "kernel_name_gemm_kernel(int,int,int,float,float,float*,float*,float*)",
+    "instruction_site_gemm_kernel(int,int,int,float,float,float*,float*,float*)|0x0",
+    "instruction_site_gemm_kernel(int,int,int,float,float,float*,float*,float*)|0x110",
+    "instruction_site_gemm_kernel(int,int,int,float,float,float*,float*,float*)|0x140",
+    "instruction_site_gemm_kernel(int,int,int,float,float,float*,float*,float*)|0x150",
+    "instruction_site_gemm_kernel(int,int,int,float,float,float*,float*,float*)|0x170",
+    "instruction_site_gemm_kernel(int,int,int,float,float,float*,float*,float*)|0x190",
+    "instruction_site_gemm_kernel(int,int,int,float,float,float*,float*,float*)|0x1a0",
+    "instruction_site_gemm_kernel(int,int,int,float,float,float*,float*,float*)|0x1c0",
+    "instruction_site_gemm_kernel(int,int,int,float,float,float*,float*,float*)|0x1d0",
+    "instruction_site_gemm_kernel(int,int,int,float,float,float*,float*,float*)|0x1f0",
+    "instruction_site_gemm_kernel(int,int,int,float,float,float*,float*,float*)|0x20",
+    "instruction_site_gemm_kernel(int,int,int,float,float,float*,float*,float*)|0x200",
+    "instruction_site_gemm_kernel(int,int,int,float,float,float*,float*,float*)|0x230",
+    "instruction_site_gemm_kernel(int,int,int,float,float,float*,float*,float*)|0x240",
+    "instruction_site_gemm_kernel(int,int,int,float,float,float*,float*,float*)|0x250",
+    "instruction_site_gemm_kernel(int,int,int,float,float,float*,float*,float*)|0x260",
+    "instruction_site_gemm_kernel(int,int,int,float,float,float*,float*,float*)|0x280",
+    "instruction_site_gemm_kernel(int,int,int,float,float,float*,float*,float*)|0x290",
+    "instruction_site_gemm_kernel(int,int,int,float,float,float*,float*,float*)|0x2a0",
+    "instruction_site_gemm_kernel(int,int,int,float,float,float*,float*,float*)|0x2b0",
+    "instruction_site_gemm_kernel(int,int,int,float,float,float*,float*,float*)|0x2d0",
+    "instruction_site_gemm_kernel(int,int,int,float,float,float*,float*,float*)|0x2e0",
+    "instruction_site_gemm_kernel(int,int,int,float,float,float*,float*,float*)|0x2f0",
+    "instruction_site_gemm_kernel(int,int,int,float,float,float*,float*,float*)|0x30",
+    "instruction_site_gemm_kernel(int,int,int,float,float,float*,float*,float*)|0x300",
+    "instruction_site_gemm_kernel(int,int,int,float,float,float*,float*,float*)|0x320",
+    "instruction_site_gemm_kernel(int,int,int,float,float,float*,float*,float*)|0x330",
+    "instruction_site_gemm_kernel(int,int,int,float,float,float*,float*,float*)|0x340",
+    "instruction_site_gemm_kernel(int,int,int,float,float,float*,float*,float*)|0x350",
+    "instruction_site_gemm_kernel(int,int,int,float,float,float*,float*,float*)|0x370",
+    "instruction_site_gemm_kernel(int,int,int,float,float,float*,float*,float*)|0x380",
+    "instruction_site_gemm_kernel(int,int,int,float,float,float*,float*,float*)|0x390",
+    "instruction_site_gemm_kernel(int,int,int,float,float,float*,float*,float*)|0x3a0",
+    "instruction_site_gemm_kernel(int,int,int,float,float,float*,float*,float*)|0x3c0",
+    "instruction_site_gemm_kernel(int,int,int,float,float,float*,float*,float*)|0x3d0",
+    "instruction_site_gemm_kernel(int,int,int,float,float,float*,float*,float*)|0x3e0",
+    "instruction_site_gemm_kernel(int,int,int,float,float,float*,float*,float*)|0x3f0",
+    "instruction_site_gemm_kernel(int,int,int,float,float,float*,float*,float*)|0x40",
+    "instruction_site_gemm_kernel(int,int,int,float,float,float*,float*,float*)|0x410",
+    "instruction_site_gemm_kernel(int,int,int,float,float,float*,float*,float*)|0x420",
+    "instruction_site_gemm_kernel(int,int,int,float,float,float*,float*,float*)|0x430",
+    "instruction_site_gemm_kernel(int,int,int,float,float,float*,float*,float*)|0x440",
+    "instruction_site_gemm_kernel(int,int,int,float,float,float*,float*,float*)|0x460",
+    "instruction_site_gemm_kernel(int,int,int,float,float,float*,float*,float*)|0x470",
+    "instruction_site_gemm_kernel(int,int,int,float,float,float*,float*,float*)|0x480",
+    "instruction_site_gemm_kernel(int,int,int,float,float,float*,float*,float*)|0x490",
+    "instruction_site_gemm_kernel(int,int,int,float,float,float*,float*,float*)|0x4b0",
+    "instruction_site_gemm_kernel(int,int,int,float,float,float*,float*,float*)|0x4c0",
+    "instruction_site_gemm_kernel(int,int,int,float,float,float*,float*,float*)|0x4d0",
+    "instruction_site_gemm_kernel(int,int,int,float,float,float*,float*,float*)|0x4e0",
+    "instruction_site_gemm_kernel(int,int,int,float,float,float*,float*,float*)|0x50",
+    "instruction_site_gemm_kernel(int,int,int,float,float,float*,float*,float*)|0x500",
+    "instruction_site_gemm_kernel(int,int,int,float,float,float*,float*,float*)|0x510",
+    "instruction_site_gemm_kernel(int,int,int,float,float,float*,float*,float*)|0x520",
+    "instruction_site_gemm_kernel(int,int,int,float,float,float*,float*,float*)|0x530",
+    "instruction_site_gemm_kernel(int,int,int,float,float,float*,float*,float*)|0x550",
+    "instruction_site_gemm_kernel(int,int,int,float,float,float*,float*,float*)|0x560",
+    "instruction_site_gemm_kernel(int,int,int,float,float,float*,float*,float*)|0x570",
+    "instruction_site_gemm_kernel(int,int,int,float,float,float*,float*,float*)|0x580",
+    "instruction_site_gemm_kernel(int,int,int,float,float,float*,float*,float*)|0x5a0",
+    "instruction_site_gemm_kernel(int,int,int,float,float,float*,float*,float*)|0x5b0",
+    "instruction_site_gemm_kernel(int,int,int,float,float,float*,float*,float*)|0x5c0",
+    "instruction_site_gemm_kernel(int,int,int,float,float,float*,float*,float*)|0x5d0",
+    "instruction_site_gemm_kernel(int,int,int,float,float,float*,float*,float*)|0x5f0",
+    "instruction_site_gemm_kernel(int,int,int,float,float,float*,float*,float*)|0x60",
+    "instruction_site_gemm_kernel(int,int,int,float,float,float*,float*,float*)|0x600",
+    "instruction_site_gemm_kernel(int,int,int,float,float,float*,float*,float*)|0x610",
+    "instruction_site_gemm_kernel(int,int,int,float,float,float*,float*,float*)|0x620",
+    "instruction_site_gemm_kernel(int,int,int,float,float,float*,float*,float*)|0x640",
+    "instruction_site_gemm_kernel(int,int,int,float,float,float*,float*,float*)|0x650",
+    "instruction_site_gemm_kernel(int,int,int,float,float,float*,float*,float*)|0x660",
+    "instruction_site_gemm_kernel(int,int,int,float,float,float*,float*,float*)|0x670",
+    "instruction_site_gemm_kernel(int,int,int,float,float,float*,float*,float*)|0x690",
+    "instruction_site_gemm_kernel(int,int,int,float,float,float*,float*,float*)|0x6a0",
+    "instruction_site_gemm_kernel(int,int,int,float,float,float*,float*,float*)|0x6b0",
+    "instruction_site_gemm_kernel(int,int,int,float,float,float*,float*,float*)|0x6c0",
+    "instruction_site_gemm_kernel(int,int,int,float,float,float*,float*,float*)|0x6e0",
+    "instruction_site_gemm_kernel(int,int,int,float,float,float*,float*,float*)|0x6f0",
+    "instruction_site_gemm_kernel(int,int,int,float,float,float*,float*,float*)|0x700",
+    "instruction_site_gemm_kernel(int,int,int,float,float,float*,float*,float*)|0x710",
+    "instruction_site_gemm_kernel(int,int,int,float,float,float*,float*,float*)|0x730",
+    "instruction_site_gemm_kernel(int,int,int,float,float,float*,float*,float*)|0x740",
+    "instruction_site_gemm_kernel(int,int,int,float,float,float*,float*,float*)|0x750",
+    "instruction_site_gemm_kernel(int,int,int,float,float,float*,float*,float*)|0x760",
+    "instruction_site_gemm_kernel(int,int,int,float,float,float*,float*,float*)|0x770",
+    "instruction_site_gemm_kernel(int,int,int,float,float,float*,float*,float*)|0x780",
+    "instruction_site_gemm_kernel(int,int,int,float,float,float*,float*,float*)|0x7d0",
+    "instruction_site_gemm_kernel(int,int,int,float,float,float*,float*,float*)|0x7e0",
+    "instruction_site_gemm_kernel(int,int,int,float,float,float*,float*,float*)|0x7f0",
+    "instruction_site_gemm_kernel(int,int,int,float,float,float*,float*,float*)|0x80",
+    "instruction_site_gemm_kernel(int,int,int,float,float,float*,float*,float*)|0x800",
+    "instruction_site_gemm_kernel(int,int,int,float,float,float*,float*,float*)|0x820",
+    "instruction_site_gemm_kernel(int,int,int,float,float,float*,float*,float*)|0x830",
+    "instruction_site_gemm_kernel(int,int,int,float,float,float*,float*,float*)|0x840",
+    "instruction_site_gemm_kernel(int,int,int,float,float,float*,float*,float*)|0x850",
+    "instruction_site_gemm_kernel(int,int,int,float,float,float*,float*,float*)|0x870",
+    "instruction_site_gemm_kernel(int,int,int,float,float,float*,float*,float*)|0x880",
+    "instruction_site_gemm_kernel(int,int,int,float,float,float*,float*,float*)|0x890",
+    "instruction_site_gemm_kernel(int,int,int,float,float,float*,float*,float*)|0x8a0",
+    "instruction_site_gemm_kernel(int,int,int,float,float,float*,float*,float*)|0x8c0",
+    "instruction_site_gemm_kernel(int,int,int,float,float,float*,float*,float*)|0x8d0",
+    "instruction_site_gemm_kernel(int,int,int,float,float,float*,float*,float*)|0x8e0",
+    "instruction_site_gemm_kernel(int,int,int,float,float,float*,float*,float*)|0x8f0",
+    "instruction_site_gemm_kernel(int,int,int,float,float,float*,float*,float*)|0x910",
+    "instruction_site_gemm_kernel(int,int,int,float,float,float*,float*,float*)|0x920",
+    "instruction_site_gemm_kernel(int,int,int,float,float,float*,float*,float*)|0x930",
+    "instruction_site_gemm_kernel(int,int,int,float,float,float*,float*,float*)|0x940",
+    "instruction_site_gemm_kernel(int,int,int,float,float,float*,float*,float*)|0x960",
+    "instruction_site_gemm_kernel(int,int,int,float,float,float*,float*,float*)|0x970",
+    "instruction_site_gemm_kernel(int,int,int,float,float,float*,float*,float*)|0x980",
+    "instruction_site_gemm_kernel(int,int,int,float,float,float*,float*,float*)|0x990",
+    "instruction_site_gemm_kernel(int,int,int,float,float,float*,float*,float*)|0x9b0",
+    "instruction_site_gemm_kernel(int,int,int,float,float,float*,float*,float*)|0x9c0",
+    "instruction_site_gemm_kernel(int,int,int,float,float,float*,float*,float*)|0x9d0",
+    "instruction_site_gemm_kernel(int,int,int,float,float,float*,float*,float*)|0x9e0",
+    "instruction_site_gemm_kernel(int,int,int,float,float,float*,float*,float*)|0xa00",
+    "instruction_site_gemm_kernel(int,int,int,float,float,float*,float*,float*)|0xa10",
+    "instruction_site_gemm_kernel(int,int,int,float,float,float*,float*,float*)|0xa30",
+    "instruction_site_gemm_kernel(int,int,int,float,float,float*,float*,float*)|0xa40",
+    "instruction_site_gemm_kernel(int,int,int,float,float,float*,float*,float*)|0xa50",
+    "instruction_site_gemm_kernel(int,int,int,float,float,float*,float*,float*)|0xa60",
+    "instruction_site_gemm_kernel(int,int,int,float,float,float*,float*,float*)|0xa70",
+    "instruction_site_gemm_kernel(int,int,int,float,float,float*,float*,float*)|0xa80",
+    "instruction_site_gemm_kernel(int,int,int,float,float,float*,float*,float*)|0xa90",
+    "instruction_site_gemm_kernel(int,int,int,float,float,float*,float*,float*)|0xaa0",
+    "instruction_site_gemm_kernel(int,int,int,float,float,float*,float*,float*)|0xac0",
+    "instruction_site_gemm_kernel(int,int,int,float,float,float*,float*,float*)|0xad0",
+    "instruction_site_gemm_kernel(int,int,int,float,float,float*,float*,float*)|0xae0",
+    "instruction_site_gemm_kernel(int,int,int,float,float,float*,float*,float*)|0xb0",
+    "instruction_site_gemm_kernel(int,int,int,float,float,float*,float*,float*)|0xb10",
+    "instruction_site_gemm_kernel(int,int,int,float,float,float*,float*,float*)|0xb20",
+    "instruction_site_gemm_kernel(int,int,int,float,float,float*,float*,float*)|0xb30",
+    "instruction_site_gemm_kernel(int,int,int,float,float,float*,float*,float*)|0xb40",
+    "instruction_site_gemm_kernel(int,int,int,float,float,float*,float*,float*)|0xb60",
+    "instruction_site_gemm_kernel(int,int,int,float,float,float*,float*,float*)|0xb70",
+    "instruction_site_gemm_kernel(int,int,int,float,float,float*,float*,float*)|0xb80",
+    "instruction_site_gemm_kernel(int,int,int,float,float,float*,float*,float*)|0xb90",
+    "instruction_site_gemm_kernel(int,int,int,float,float,float*,float*,float*)|0xbb0",
+    "instruction_site_gemm_kernel(int,int,int,float,float,float*,float*,float*)|0xbc0",
+    "instruction_site_gemm_kernel(int,int,int,float,float,float*,float*,float*)|0xbd0",
+    "instruction_site_gemm_kernel(int,int,int,float,float,float*,float*,float*)|0xbe0",
+    "instruction_site_gemm_kernel(int,int,int,float,float,float*,float*,float*)|0xc0",
+    "instruction_site_gemm_kernel(int,int,int,float,float,float*,float*,float*)|0xc00",
+    "instruction_site_gemm_kernel(int,int,int,float,float,float*,float*,float*)|0xc10",
+    "instruction_site_gemm_kernel(int,int,int,float,float,float*,float*,float*)|0xc20",
+    "instruction_site_gemm_kernel(int,int,int,float,float,float*,float*,float*)|0xc30",
+    "instruction_site_gemm_kernel(int,int,int,float,float,float*,float*,float*)|0xc50",
+    "instruction_site_gemm_kernel(int,int,int,float,float,float*,float*,float*)|0xc60",
+    "instruction_site_gemm_kernel(int,int,int,float,float,float*,float*,float*)|0xc70",
+    "instruction_site_gemm_kernel(int,int,int,float,float,float*,float*,float*)|0xc80",
+    "instruction_site_gemm_kernel(int,int,int,float,float,float*,float*,float*)|0xc90",
+    "instruction_site_gemm_kernel(int,int,int,float,float,float*,float*,float*)|0xca0",
+    "instruction_site_gemm_kernel(int,int,int,float,float,float*,float*,float*)|0xcf0",
+    "instruction_site_gemm_kernel(int,int,int,float,float,float*,float*,float*)|0xd0",
+    "instruction_site_gemm_kernel(int,int,int,float,float,float*,float*,float*)|0xd00",
+    "instruction_site_gemm_kernel(int,int,int,float,float,float*,float*,float*)|0xd10",
+    "instruction_site_gemm_kernel(int,int,int,float,float,float*,float*,float*)|0xd20",
+    "instruction_site_gemm_kernel(int,int,int,float,float,float*,float*,float*)|0xd30",
+    "instruction_site_gemm_kernel(int,int,int,float,float,float*,float*,float*)|0xd40",
+    "instruction_site_gemm_kernel(int,int,int,float,float,float*,float*,float*)|0xd50",
+    "instruction_site_gemm_kernel(int,int,int,float,float,float*,float*,float*)|0xd60",
+    "instruction_site_gemm_kernel(int,int,int,float,float,float*,float*,float*)|0xd70",
+    "instruction_site_gemm_kernel(int,int,int,float,float,float*,float*,float*)|0xd80",
+    "instruction_site_gemm_kernel(int,int,int,float,float,float*,float*,float*)|0xd90",
+    "instruction_site_gemm_kernel(int,int,int,float,float,float*,float*,float*)|0xda0",
+    "instruction_site_gemm_kernel(int,int,int,float,float,float*,float*,float*)|0xdb0",
+    "instruction_site_gemm_kernel(int,int,int,float,float,float*,float*,float*)|0xdc0",
+    "instruction_site_gemm_kernel(int,int,int,float,float,float*,float*,float*)|0xde0",
+    "instruction_site_gemm_kernel(int,int,int,float,float,float*,float*,float*)|0xdf0",
+    "instruction_site_gemm_kernel(int,int,int,float,float,float*,float*,float*)|0xe0",
+    "instruction_site_gemm_kernel(int,int,int,float,float,float*,float*,float*)|0xe00",
+    "instruction_site_gemm_kernel(int,int,int,float,float,float*,float*,float*)|0xe10",
+    "instruction_site_gemm_kernel(int,int,int,float,float,float*,float*,float*)|0xe20",
+    "instruction_site_gemm_kernel(int,int,int,float,float,float*,float*,float*)|0xf0",
+    "kernel_index",
+    "instID",
+    "regNo",
+    "fip_pos",
+    "flip_0_to_1",
+    "blockID",
+    "blockTID"
+  ],
+  "fit_seconds": 0.4706259000013233,
+  "metrics": {
+    "rows": 7800,
+    "accuracy": 0.6146153846153846,
+    "macro_f1": 0.6337961671846202,
+    "balanced_accuracy": 0.6408037584339986,
+    "per_class": {
+      "Masked": {
+        "precision": 0.7749273959341723,
+        "recall": 0.8426315789473684,
+        "f1": 0.8073625819465456,
+        "support": 1900
+      },
+      "SDC": {
+        "precision": 0.5530660377358491,
+        "recall": 0.48956158663883087,
+        "f1": 0.5193798449612403,
+        "support": 2874
+      },
+      "DUE": {
+        "precision": 0.5598746081504702,
+        "recall": 0.5902181097157965,
+        "f1": 0.5746460746460746,
+        "support": 3026
+      }
+    },
+    "confusion_matrix": [
+      [
+        1601,
+        151,
+        148
+      ],
+      [
+        211,
+        1407,
+        1256
+      ],
+      [
+        254,
+        986,
+        1786
+      ]
+    ]
+  },
+  "per_input": {
+    "gemm_2": {
+      "rows": 2600,
+      "accuracy": 0.6223076923076923,
+      "macro_f1": 0.630414386294076,
+      "balanced_accuracy": 0.6310780598018311,
+      "per_class": {
+        "Masked": {
+          "precision": 0.8177777777777778,
+          "recall": 0.8263473053892215,
+          "f1": 0.8220402084884587,
+          "support": 668
+        },
+        "SDC": {
+          "precision": 0.4590604026845638,
+          "recall": 0.43291139240506327,
+          "f1": 0.44560260586319217,
+          "support": 790
+        },
+        "DUE": {
+          "precision": 0.6135593220338983,
+          "recall": 0.6339754816112084,
+          "f1": 0.6236003445305771,
+          "support": 1142
+        }
+      },
+      "confusion_matrix": [
+        [
+          552,
+          55,
+          61
+        ],
+        [
+          53,
+          342,
+          395
+        ],
+        [
+          70,
+          348,
+          724
+        ]
+      ]
+    },
+    "gemm_6": {
+      "rows": 2600,
+      "accuracy": 0.6273076923076923,
+      "macro_f1": 0.6339358772991127,
+      "balanced_accuracy": 0.670780115140459,
+      "per_class": {
+        "Masked": {
+          "precision": 0.8035190615835777,
+          "recall": 0.8191330343796711,
+          "f1": 0.8112509252405625,
+          "support": 669
+        },
+        "SDC": {
+          "precision": 0.7791932059447984,
+          "recall": 0.5194621372965322,
+          "f1": 0.6233545647558386,
+          "support": 1413
+        },
+        "DUE": {
+          "precision": 0.35758196721311475,
+          "recall": 0.6737451737451737,
+          "f1": 0.46720214190093706,
+          "support": 518
+        }
+      },
+      "confusion_matrix": [
+        [
+          548,
+          57,
+          64
+        ],
+        [
+          116,
+          734,
+          563
+        ],
+        [
+          18,
+          151,
+          349
+        ]
+      ]
+    },
+    "gemm_10": {
+      "rows": 2600,
+      "accuracy": 0.5942307692307692,
+      "macro_f1": 0.6050495296738999,
+      "balanced_accuracy": 0.635043730126307,
+      "per_class": {
+        "Masked": {
+          "precision": 0.7066290550070522,
+          "recall": 0.8898756660746003,
+          "f1": 0.7877358490566038,
+          "support": 563
+        },
+        "SDC": {
+          "precision": 0.3862310385064177,
+          "recall": 0.4932935916542474,
+          "f1": 0.43324607329842935,
+          "support": 671
+        },
+        "DUE": {
+          "precision": 0.6895551257253385,
+          "recall": 0.5219619326500732,
+          "f1": 0.5941666666666666,
+          "support": 1366
+        }
+      },
+      "confusion_matrix": [
+        [
+          501,
+          39,
+          23
+        ],
+        [
+          42,
+          331,
+          298
+        ],
+        [
+          166,
+          487,
+          713
+        ]
+      ]
+    }
+  }
+}

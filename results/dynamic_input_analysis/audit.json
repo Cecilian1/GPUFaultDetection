@@ -1,0 +1,1382 @@
+{
+  "config_sha256": "aa3f9192be9438fb9de0971d44ff1ac329c3330b255e87c0e50b986083f17bed",
+  "sensitivity_source_sha256": {
+    "analysis.json": "ad24f585ef8152b1cf846aae6cbbe19f452bcdecbb326e96744bc65e6ef0d958",
+    "per_input.csv": "2915daa1eb2922052bfe7be0e156c892d990f3ff3b8a2b31af784bf24aeb950f",
+    "site_input.csv": "779156421f4292a4dc91e63a6f43e7843a1f45fdc7d924ec2e04f647e49afb9f",
+    "case_studies.json": "510d08f177164c0e6f9f2ecd79fefc8c8a05445acd2b266c76764efa9344dbb5"
+  },
+  "programs": [
+    {
+      "program": "2mm",
+      "source_dynamic_rows": 30,
+      "selected_inputs": [
+        "2mm_1",
+        "2mm_2",
+        "2mm_3",
+        "2mm_4",
+        "2mm_5",
+        "2mm_6",
+        "2mm_7",
+        "2mm_8",
+        "2mm_9",
+        "2mm_10",
+        "2mm_11",
+        "2mm_12",
+        "2mm_13",
+        "2mm_14",
+        "2mm_15"
+      ],
+      "dynamic_sha256": "e6dc891e7bee76d062cf7e06075a1f79e6b42021e9016871c3d3eaea8f305945",
+      "instruction_sha256": "5a18b074000f94153fd26b6b6da44bb8784f673ec069496a8f0068fc5ec1d61e",
+      "split_sha256": {
+        "train": "c19f679a341ff69866a47da4f7d16bcf77c389ca6e383d292a000b7f4e141318",
+        "validation": "55b5d1e364d18dc1333ec666ff0c432dbab16e6d4ea06855cc44cf9fa9307c0b"
+      },
+      "mapped_static_sites": 440,
+      "kernel_columns": 2,
+      "all_counts_nonnegative_integer": true,
+      "kernel_column_crosscheck": [
+        {
+          "input": "2mm_1",
+          "kernel_raw_sum": 2,
+          "observed_max_kernel_index_plus_one": 2,
+          "equal": true
+        },
+        {
+          "input": "2mm_2",
+          "kernel_raw_sum": 2,
+          "observed_max_kernel_index_plus_one": 2,
+          "equal": true
+        },
+        {
+          "input": "2mm_3",
+          "kernel_raw_sum": 2,
+          "observed_max_kernel_index_plus_one": 2,
+          "equal": true
+        },
+        {
+          "input": "2mm_4",
+          "kernel_raw_sum": 2,
+          "observed_max_kernel_index_plus_one": 2,
+          "equal": true
+        },
+        {
+          "input": "2mm_5",
+          "kernel_raw_sum": 2,
+          "observed_max_kernel_index_plus_one": 2,
+          "equal": true
+        },
+        {
+          "input": "2mm_6",
+          "kernel_raw_sum": 2,
+          "observed_max_kernel_index_plus_one": 2,
+          "equal": true
+        },
+        {
+          "input": "2mm_7",
+          "kernel_raw_sum": 2,
+          "observed_max_kernel_index_plus_one": 2,
+          "equal": true
+        },
+        {
+          "input": "2mm_8",
+          "kernel_raw_sum": 2,
+          "observed_max_kernel_index_plus_one": 2,
+          "equal": true
+        },
+        {
+          "input": "2mm_9",
+          "kernel_raw_sum": 2,
+          "observed_max_kernel_index_plus_one": 2,
+          "equal": true
+        },
+        {
+          "input": "2mm_10",
+          "kernel_raw_sum": 2,
+          "observed_max_kernel_index_plus_one": 2,
+          "equal": true
+        },
+        {
+          "input": "2mm_11",
+          "kernel_raw_sum": 2,
+          "observed_max_kernel_index_plus_one": 2,
+          "equal": true
+        },
+        {
+          "input": "2mm_12",
+          "kernel_raw_sum": 2,
+          "observed_max_kernel_index_plus_one": 2,
+          "equal": true
+        },
+        {
+          "input": "2mm_13",
+          "kernel_raw_sum": 2,
+          "observed_max_kernel_index_plus_one": 2,
+          "equal": true
+        },
+        {
+          "input": "2mm_14",
+          "kernel_raw_sum": 2,
+          "observed_max_kernel_index_plus_one": 2,
+          "equal": true
+        },
+        {
+          "input": "2mm_15",
+          "kernel_raw_sum": 2,
+          "observed_max_kernel_index_plus_one": 2,
+          "equal": true
+        }
+      ],
+      "kernel_column_interpretation": "unverified; raw values cross-checked against observed kernel_index ranges only",
+      "coverage_interpretation": "nonzero static instruction sites, not branch or path coverage"
+    },
+    {
+      "program": "atax",
+      "source_dynamic_rows": 30,
+      "selected_inputs": [
+        "atax_1",
+        "atax_2",
+        "atax_3",
+        "atax_4",
+        "atax_5",
+        "atax_6",
+        "atax_7",
+        "atax_8",
+        "atax_9",
+        "atax_10",
+        "atax_11",
+        "atax_12",
+        "atax_13",
+        "atax_14",
+        "atax_15"
+      ],
+      "dynamic_sha256": "d19ad4cd0aa72fa36192a429518f36d43843b5bb64cd7a3004013aba3f63436e",
+      "instruction_sha256": "898d8d90f4aa424b320442b27017dfe9c2bd26e5f10868c68f29f618e5529236",
+      "split_sha256": {
+        "train": "787a1b1dc245bf266b2661a48321d5967b0a2d36137441086d82f14557a86723",
+        "validation": "33657e7e6d463ca74ac1e6708001dcbadd16ae9ff02e15fde5299be421426e1f"
+      },
+      "mapped_static_sites": 400,
+      "kernel_columns": 2,
+      "all_counts_nonnegative_integer": true,
+      "kernel_column_crosscheck": [
+        {
+          "input": "atax_1",
+          "kernel_raw_sum": 2,
+          "observed_max_kernel_index_plus_one": 2,
+          "equal": true
+        },
+        {
+          "input": "atax_2",
+          "kernel_raw_sum": 2,
+          "observed_max_kernel_index_plus_one": 2,
+          "equal": true
+        },
+        {
+          "input": "atax_3",
+          "kernel_raw_sum": 2,
+          "observed_max_kernel_index_plus_one": 2,
+          "equal": true
+        },
+        {
+          "input": "atax_4",
+          "kernel_raw_sum": 2,
+          "observed_max_kernel_index_plus_one": 2,
+          "equal": true
+        },
+        {
+          "input": "atax_5",
+          "kernel_raw_sum": 2,
+          "observed_max_kernel_index_plus_one": 2,
+          "equal": true
+        },
+        {
+          "input": "atax_6",
+          "kernel_raw_sum": 2,
+          "observed_max_kernel_index_plus_one": 2,
+          "equal": true
+        },
+        {
+          "input": "atax_7",
+          "kernel_raw_sum": 2,
+          "observed_max_kernel_index_plus_one": 2,
+          "equal": true
+        },
+        {
+          "input": "atax_8",
+          "kernel_raw_sum": 2,
+          "observed_max_kernel_index_plus_one": 2,
+          "equal": true
+        },
+        {
+          "input": "atax_9",
+          "kernel_raw_sum": 2,
+          "observed_max_kernel_index_plus_one": 2,
+          "equal": true
+        },
+        {
+          "input": "atax_10",
+          "kernel_raw_sum": 2,
+          "observed_max_kernel_index_plus_one": 2,
+          "equal": true
+        },
+        {
+          "input": "atax_11",
+          "kernel_raw_sum": 2,
+          "observed_max_kernel_index_plus_one": 2,
+          "equal": true
+        },
+        {
+          "input": "atax_12",
+          "kernel_raw_sum": 2,
+          "observed_max_kernel_index_plus_one": 2,
+          "equal": true
+        },
+        {
+          "input": "atax_13",
+          "kernel_raw_sum": 2,
+          "observed_max_kernel_index_plus_one": 2,
+          "equal": true
+        },
+        {
+          "input": "atax_14",
+          "kernel_raw_sum": 2,
+          "observed_max_kernel_index_plus_one": 2,
+          "equal": true
+        },
+        {
+          "input": "atax_15",
+          "kernel_raw_sum": 2,
+          "observed_max_kernel_index_plus_one": 2,
+          "equal": true
+        }
+      ],
+      "kernel_column_interpretation": "unverified; raw values cross-checked against observed kernel_index ranges only",
+      "coverage_interpretation": "nonzero static instruction sites, not branch or path coverage"
+    },
+    {
+      "program": "backprop",
+      "source_dynamic_rows": 30,
+      "selected_inputs": [
+        "backprop_1",
+        "backprop_2",
+        "backprop_3",
+        "backprop_4",
+        "backprop_5",
+        "backprop_6",
+        "backprop_7",
+        "backprop_8",
+        "backprop_9",
+        "backprop_10",
+        "backprop_11",
+        "backprop_12",
+        "backprop_13",
+        "backprop_14",
+        "backprop_15"
+      ],
+      "dynamic_sha256": "1861ae6e8e7e0a6ec51d480a3055ad8548e1849c7a15a7247661078bede0eb82",
+      "instruction_sha256": "05473ae9fa5fad39c49db4dfd9d8eefaffe2e2462f55eab54815bd15e98ae5bf",
+      "split_sha256": {
+        "train": "5042dd4970a60244d3822b8df027854ae27ed03db7384d0bd5dd6f5f7476b75b",
+        "validation": "c85bc2625a33dfdb380bf211c73b6f0095d10e36160c84c849756e00e31e89cc"
+      },
+      "mapped_static_sites": 208,
+      "kernel_columns": 2,
+      "all_counts_nonnegative_integer": true,
+      "kernel_column_crosscheck": [
+        {
+          "input": "backprop_1",
+          "kernel_raw_sum": 2,
+          "observed_max_kernel_index_plus_one": 2,
+          "equal": true
+        },
+        {
+          "input": "backprop_2",
+          "kernel_raw_sum": 2,
+          "observed_max_kernel_index_plus_one": 2,
+          "equal": true
+        },
+        {
+          "input": "backprop_3",
+          "kernel_raw_sum": 2,
+          "observed_max_kernel_index_plus_one": 2,
+          "equal": true
+        },
+        {
+          "input": "backprop_4",
+          "kernel_raw_sum": 2,
+          "observed_max_kernel_index_plus_one": 2,
+          "equal": true
+        },
+        {
+          "input": "backprop_5",
+          "kernel_raw_sum": 2,
+          "observed_max_kernel_index_plus_one": 2,
+          "equal": true
+        },
+        {
+          "input": "backprop_6",
+          "kernel_raw_sum": 2,
+          "observed_max_kernel_index_plus_one": 2,
+          "equal": true
+        },
+        {
+          "input": "backprop_7",
+          "kernel_raw_sum": 2,
+          "observed_max_kernel_index_plus_one": 2,
+          "equal": true
+        },
+        {
+          "input": "backprop_8",
+          "kernel_raw_sum": 2,
+          "observed_max_kernel_index_plus_one": 2,
+          "equal": true
+        },
+        {
+          "input": "backprop_9",
+          "kernel_raw_sum": 2,
+          "observed_max_kernel_index_plus_one": 2,
+          "equal": true
+        },
+        {
+          "input": "backprop_10",
+          "kernel_raw_sum": 2,
+          "observed_max_kernel_index_plus_one": 2,
+          "equal": true
+        },
+        {
+          "input": "backprop_11",
+          "kernel_raw_sum": 2,
+          "observed_max_kernel_index_plus_one": 2,
+          "equal": true
+        },
+        {
+          "input": "backprop_12",
+          "kernel_raw_sum": 2,
+          "observed_max_kernel_index_plus_one": 2,
+          "equal": true
+        },
+        {
+          "input": "backprop_13",
+          "kernel_raw_sum": 2,
+          "observed_max_kernel_index_plus_one": 2,
+          "equal": true
+        },
+        {
+          "input": "backprop_14",
+          "kernel_raw_sum": 2,
+          "observed_max_kernel_index_plus_one": 2,
+          "equal": true
+        },
+        {
+          "input": "backprop_15",
+          "kernel_raw_sum": 2,
+          "observed_max_kernel_index_plus_one": 2,
+          "equal": true
+        }
+      ],
+      "kernel_column_interpretation": "unverified; raw values cross-checked against observed kernel_index ranges only",
+      "coverage_interpretation": "nonzero static instruction sites, not branch or path coverage"
+    },
+    {
+      "program": "conv2d",
+      "source_dynamic_rows": 30,
+      "selected_inputs": [
+        "conv2d_1",
+        "conv2d_2",
+        "conv2d_3",
+        "conv2d_4",
+        "conv2d_5",
+        "conv2d_6",
+        "conv2d_7",
+        "conv2d_8",
+        "conv2d_9",
+        "conv2d_10",
+        "conv2d_11",
+        "conv2d_12",
+        "conv2d_13",
+        "conv2d_14",
+        "conv2d_15"
+      ],
+      "dynamic_sha256": "ab1f2a13c0ca8592248c418940f3f7f8c76e10a0de1d1af86c52eb1633d5dfb6",
+      "instruction_sha256": "2c406816f1bbc85b8d83f7cbefe504e3223f0f0510f379556ab896744dade236",
+      "split_sha256": {
+        "train": "5319f0e2f64e3a8f786230ff699706e94778d06f17873ed64985d8a8aab2c37c",
+        "validation": "75b7c6632f02acc1eeac37207e58e78816e278bb546889d08830d60c170d0064"
+      },
+      "mapped_static_sites": 48,
+      "kernel_columns": 1,
+      "all_counts_nonnegative_integer": true,
+      "kernel_column_crosscheck": [
+        {
+          "input": "conv2d_1",
+          "kernel_raw_sum": 1,
+          "observed_max_kernel_index_plus_one": 1,
+          "equal": true
+        },
+        {
+          "input": "conv2d_2",
+          "kernel_raw_sum": 1,
+          "observed_max_kernel_index_plus_one": 1,
+          "equal": true
+        },
+        {
+          "input": "conv2d_3",
+          "kernel_raw_sum": 1,
+          "observed_max_kernel_index_plus_one": 1,
+          "equal": true
+        },
+        {
+          "input": "conv2d_4",
+          "kernel_raw_sum": 1,
+          "observed_max_kernel_index_plus_one": 1,
+          "equal": true
+        },
+        {
+          "input": "conv2d_5",
+          "kernel_raw_sum": 1,
+          "observed_max_kernel_index_plus_one": 1,
+          "equal": true
+        },
+        {
+          "input": "conv2d_6",
+          "kernel_raw_sum": 1,
+          "observed_max_kernel_index_plus_one": 1,
+          "equal": true
+        },
+        {
+          "input": "conv2d_7",
+          "kernel_raw_sum": 1,
+          "observed_max_kernel_index_plus_one": 1,
+          "equal": true
+        },
+        {
+          "input": "conv2d_8",
+          "kernel_raw_sum": 1,
+          "observed_max_kernel_index_plus_one": 1,
+          "equal": true
+        },
+        {
+          "input": "conv2d_9",
+          "kernel_raw_sum": 1,
+          "observed_max_kernel_index_plus_one": 1,
+          "equal": true
+        },
+        {
+          "input": "conv2d_10",
+          "kernel_raw_sum": 1,
+          "observed_max_kernel_index_plus_one": 1,
+          "equal": true
+        },
+        {
+          "input": "conv2d_11",
+          "kernel_raw_sum": 1,
+          "observed_max_kernel_index_plus_one": 1,
+          "equal": true
+        },
+        {
+          "input": "conv2d_12",
+          "kernel_raw_sum": 1,
+          "observed_max_kernel_index_plus_one": 1,
+          "equal": true
+        },
+        {
+          "input": "conv2d_13",
+          "kernel_raw_sum": 1,
+          "observed_max_kernel_index_plus_one": 1,
+          "equal": true
+        },
+        {
+          "input": "conv2d_14",
+          "kernel_raw_sum": 1,
+          "observed_max_kernel_index_plus_one": 1,
+          "equal": true
+        },
+        {
+          "input": "conv2d_15",
+          "kernel_raw_sum": 1,
+          "observed_max_kernel_index_plus_one": 1,
+          "equal": true
+        }
+      ],
+      "kernel_column_interpretation": "unverified; raw values cross-checked against observed kernel_index ranges only",
+      "coverage_interpretation": "nonzero static instruction sites, not branch or path coverage"
+    },
+    {
+      "program": "gaussian",
+      "source_dynamic_rows": 100,
+      "selected_inputs": [
+        "gaussian_1",
+        "gaussian_2",
+        "gaussian_3",
+        "gaussian_4",
+        "gaussian_5",
+        "gaussian_6",
+        "gaussian_7",
+        "gaussian_8",
+        "gaussian_9",
+        "gaussian_10",
+        "gaussian_11",
+        "gaussian_12",
+        "gaussian_13",
+        "gaussian_14",
+        "gaussian_15"
+      ],
+      "dynamic_sha256": "df7fb5e71c2283f9c1f0ef6eed4dc67f242e9d325aa2a510db5ccf5faf63baec",
+      "instruction_sha256": "7c64b9cf0b6df090b18faf729f78f2ae629206fe6e3ac89d01521fefe0a8c293",
+      "split_sha256": {
+        "train": "199e06ad94d7962dc0b1643fe1349a66c849e64a7dedee83d67fd5d0e0365a78",
+        "validation": "ae6b415cd05ff118aa9e4663bcbfb286fc54e0b4ba28e63a114098c84a56d8ee"
+      },
+      "mapped_static_sites": 232,
+      "kernel_columns": 2,
+      "all_counts_nonnegative_integer": true,
+      "kernel_column_crosscheck": [
+        {
+          "input": "gaussian_1",
+          "kernel_raw_sum": 332,
+          "observed_max_kernel_index_plus_one": 332,
+          "equal": true
+        },
+        {
+          "input": "gaussian_2",
+          "kernel_raw_sum": 62,
+          "observed_max_kernel_index_plus_one": 62,
+          "equal": true
+        },
+        {
+          "input": "gaussian_3",
+          "kernel_raw_sum": 18,
+          "observed_max_kernel_index_plus_one": 18,
+          "equal": true
+        },
+        {
+          "input": "gaussian_4",
+          "kernel_raw_sum": 384,
+          "observed_max_kernel_index_plus_one": 384,
+          "equal": true
+        },
+        {
+          "input": "gaussian_5",
+          "kernel_raw_sum": 146,
+          "observed_max_kernel_index_plus_one": 146,
+          "equal": true
+        },
+        {
+          "input": "gaussian_6",
+          "kernel_raw_sum": 130,
+          "observed_max_kernel_index_plus_one": 130,
+          "equal": true
+        },
+        {
+          "input": "gaussian_7",
+          "kernel_raw_sum": 120,
+          "observed_max_kernel_index_plus_one": 120,
+          "equal": true
+        },
+        {
+          "input": "gaussian_8",
+          "kernel_raw_sum": 76,
+          "observed_max_kernel_index_plus_one": 76,
+          "equal": true
+        },
+        {
+          "input": "gaussian_9",
+          "kernel_raw_sum": 382,
+          "observed_max_kernel_index_plus_one": 379,
+          "equal": false
+        },
+        {
+          "input": "gaussian_10",
+          "kernel_raw_sum": 58,
+          "observed_max_kernel_index_plus_one": 58,
+          "equal": true
+        },
+        {
+          "input": "gaussian_11",
+          "kernel_raw_sum": 352,
+          "observed_max_kernel_index_plus_one": 351,
+          "equal": false
+        },
+        {
+          "input": "gaussian_12",
+          "kernel_raw_sum": 502,
+          "observed_max_kernel_index_plus_one": 497,
+          "equal": false
+        },
+        {
+          "input": "gaussian_13",
+          "kernel_raw_sum": 462,
+          "observed_max_kernel_index_plus_one": 461,
+          "equal": false
+        },
+        {
+          "input": "gaussian_14",
+          "kernel_raw_sum": 284,
+          "observed_max_kernel_index_plus_one": 284,
+          "equal": true
+        },
+        {
+          "input": "gaussian_15",
+          "kernel_raw_sum": 50,
+          "observed_max_kernel_index_plus_one": 50,
+          "equal": true
+        }
+      ],
+      "kernel_column_interpretation": "unverified; raw values cross-checked against observed kernel_index ranges only",
+      "coverage_interpretation": "nonzero static instruction sites, not branch or path coverage"
+    },
+    {
+      "program": "gemm",
+      "source_dynamic_rows": 30,
+      "selected_inputs": [
+        "gemm_1",
+        "gemm_2",
+        "gemm_3",
+        "gemm_4",
+        "gemm_5",
+        "gemm_6",
+        "gemm_7",
+        "gemm_8",
+        "gemm_9",
+        "gemm_10",
+        "gemm_11",
+        "gemm_12",
+        "gemm_13",
+        "gemm_14",
+        "gemm_15"
+      ],
+      "dynamic_sha256": "9cc2467382d87b5fe7e2900cba37ca3389fdc95d811c086cc13ff821ed94ddcc",
+      "instruction_sha256": "2360f6547b4d36ce7c855ccfdd1c951d847053539ded5c901a41ccc75a28f5c1",
+      "split_sha256": {
+        "train": "b80888fe86cdb23ca19514280162051afa99b292a36acb64c806fecced6ef522",
+        "validation": "a276b9f394edf11698c6bd56416ad0d664c6f7e70a6ce852b86c80b5e2cee6d5"
+      },
+      "mapped_static_sites": 232,
+      "kernel_columns": 1,
+      "all_counts_nonnegative_integer": true,
+      "kernel_column_crosscheck": [
+        {
+          "input": "gemm_1",
+          "kernel_raw_sum": 1,
+          "observed_max_kernel_index_plus_one": 1,
+          "equal": true
+        },
+        {
+          "input": "gemm_2",
+          "kernel_raw_sum": 1,
+          "observed_max_kernel_index_plus_one": 1,
+          "equal": true
+        },
+        {
+          "input": "gemm_3",
+          "kernel_raw_sum": 1,
+          "observed_max_kernel_index_plus_one": 1,
+          "equal": true
+        },
+        {
+          "input": "gemm_4",
+          "kernel_raw_sum": 1,
+          "observed_max_kernel_index_plus_one": 1,
+          "equal": true
+        },
+        {
+          "input": "gemm_5",
+          "kernel_raw_sum": 1,
+          "observed_max_kernel_index_plus_one": 1,
+          "equal": true
+        },
+        {
+          "input": "gemm_6",
+          "kernel_raw_sum": 1,
+          "observed_max_kernel_index_plus_one": 1,
+          "equal": true
+        },
+        {
+          "input": "gemm_7",
+          "kernel_raw_sum": 1,
+          "observed_max_kernel_index_plus_one": 1,
+          "equal": true
+        },
+        {
+          "input": "gemm_8",
+          "kernel_raw_sum": 1,
+          "observed_max_kernel_index_plus_one": 1,
+          "equal": true
+        },
+        {
+          "input": "gemm_9",
+          "kernel_raw_sum": 1,
+          "observed_max_kernel_index_plus_one": 1,
+          "equal": true
+        },
+        {
+          "input": "gemm_10",
+          "kernel_raw_sum": 1,
+          "observed_max_kernel_index_plus_one": 1,
+          "equal": true
+        },
+        {
+          "input": "gemm_11",
+          "kernel_raw_sum": 1,
+          "observed_max_kernel_index_plus_one": 1,
+          "equal": true
+        },
+        {
+          "input": "gemm_12",
+          "kernel_raw_sum": 1,
+          "observed_max_kernel_index_plus_one": 1,
+          "equal": true
+        },
+        {
+          "input": "gemm_13",
+          "kernel_raw_sum": 1,
+          "observed_max_kernel_index_plus_one": 1,
+          "equal": true
+        },
+        {
+          "input": "gemm_14",
+          "kernel_raw_sum": 1,
+          "observed_max_kernel_index_plus_one": 1,
+          "equal": true
+        },
+        {
+          "input": "gemm_15",
+          "kernel_raw_sum": 1,
+          "observed_max_kernel_index_plus_one": 1,
+          "equal": true
+        }
+      ],
+      "kernel_column_interpretation": "unverified; raw values cross-checked against observed kernel_index ranges only",
+      "coverage_interpretation": "nonzero static instruction sites, not branch or path coverage"
+    },
+    {
+      "program": "lavaMD",
+      "source_dynamic_rows": 30,
+      "selected_inputs": [
+        "lavaMD_1",
+        "lavaMD_2",
+        "lavaMD_3",
+        "lavaMD_4",
+        "lavaMD_5",
+        "lavaMD_6",
+        "lavaMD_7",
+        "lavaMD_8",
+        "lavaMD_9",
+        "lavaMD_10",
+        "lavaMD_11",
+        "lavaMD_12",
+        "lavaMD_13",
+        "lavaMD_14",
+        "lavaMD_15"
+      ],
+      "dynamic_sha256": "a2e7f7920dc6c33391a458fa992bc568d05da1ff7e26658ea2fa39a37a4ef005",
+      "instruction_sha256": "23d3a11c335c75f947921a07006b455aa8630f6acd855904ff03c9e15c595cb5",
+      "split_sha256": {
+        "train": "5ff87e7f61880e45a422ef69f34eb2c8340886b1fa0b6c49b2228209a9eb988d",
+        "validation": "7fdd8722c533b30d132d2aca9473b5dc098fc320f2c1d4e7cc96159b20598758"
+      },
+      "mapped_static_sites": 384,
+      "kernel_columns": 1,
+      "all_counts_nonnegative_integer": true,
+      "kernel_column_crosscheck": [
+        {
+          "input": "lavaMD_1",
+          "kernel_raw_sum": 1,
+          "observed_max_kernel_index_plus_one": 1,
+          "equal": true
+        },
+        {
+          "input": "lavaMD_2",
+          "kernel_raw_sum": 1,
+          "observed_max_kernel_index_plus_one": 1,
+          "equal": true
+        },
+        {
+          "input": "lavaMD_3",
+          "kernel_raw_sum": 1,
+          "observed_max_kernel_index_plus_one": 1,
+          "equal": true
+        },
+        {
+          "input": "lavaMD_4",
+          "kernel_raw_sum": 1,
+          "observed_max_kernel_index_plus_one": 1,
+          "equal": true
+        },
+        {
+          "input": "lavaMD_5",
+          "kernel_raw_sum": 1,
+          "observed_max_kernel_index_plus_one": 1,
+          "equal": true
+        },
+        {
+          "input": "lavaMD_6",
+          "kernel_raw_sum": 1,
+          "observed_max_kernel_index_plus_one": 1,
+          "equal": true
+        },
+        {
+          "input": "lavaMD_7",
+          "kernel_raw_sum": 1,
+          "observed_max_kernel_index_plus_one": 1,
+          "equal": true
+        },
+        {
+          "input": "lavaMD_8",
+          "kernel_raw_sum": 1,
+          "observed_max_kernel_index_plus_one": 1,
+          "equal": true
+        },
+        {
+          "input": "lavaMD_9",
+          "kernel_raw_sum": 1,
+          "observed_max_kernel_index_plus_one": 1,
+          "equal": true
+        },
+        {
+          "input": "lavaMD_10",
+          "kernel_raw_sum": 1,
+          "observed_max_kernel_index_plus_one": 1,
+          "equal": true
+        },
+        {
+          "input": "lavaMD_11",
+          "kernel_raw_sum": 1,
+          "observed_max_kernel_index_plus_one": 1,
+          "equal": true
+        },
+        {
+          "input": "lavaMD_12",
+          "kernel_raw_sum": 1,
+          "observed_max_kernel_index_plus_one": 1,
+          "equal": true
+        },
+        {
+          "input": "lavaMD_13",
+          "kernel_raw_sum": 1,
+          "observed_max_kernel_index_plus_one": 1,
+          "equal": true
+        },
+        {
+          "input": "lavaMD_14",
+          "kernel_raw_sum": 1,
+          "observed_max_kernel_index_plus_one": 1,
+          "equal": true
+        },
+        {
+          "input": "lavaMD_15",
+          "kernel_raw_sum": 1,
+          "observed_max_kernel_index_plus_one": 1,
+          "equal": true
+        }
+      ],
+      "kernel_column_interpretation": "unverified; raw values cross-checked against observed kernel_index ranges only",
+      "coverage_interpretation": "nonzero static instruction sites, not branch or path coverage"
+    },
+    {
+      "program": "mvt",
+      "source_dynamic_rows": 30,
+      "selected_inputs": [
+        "mvt_1",
+        "mvt_2",
+        "mvt_3",
+        "mvt_4",
+        "mvt_5",
+        "mvt_6",
+        "mvt_7",
+        "mvt_8",
+        "mvt_9",
+        "mvt_10",
+        "mvt_11",
+        "mvt_12",
+        "mvt_13",
+        "mvt_14",
+        "mvt_15"
+      ],
+      "dynamic_sha256": "5970b05ee9151cf53b0dab612696b0deaa7e3c9cf032475f92533a109d0ba9b1",
+      "instruction_sha256": "6da4dfc506c69da8c704f3f7ef4fe7e359a3de15406439cc5eeca07f85cba65b",
+      "split_sha256": {
+        "train": "9081819047a12544e584ac22554e312168ce6e0b43bb4a47d76ceac09249540f",
+        "validation": "6fa79159c46fdb1e142185a2ae22834148aeeb49194cda6f824b81039659249f"
+      },
+      "mapped_static_sites": 400,
+      "kernel_columns": 2,
+      "all_counts_nonnegative_integer": true,
+      "kernel_column_crosscheck": [
+        {
+          "input": "mvt_1",
+          "kernel_raw_sum": 2,
+          "observed_max_kernel_index_plus_one": 2,
+          "equal": true
+        },
+        {
+          "input": "mvt_2",
+          "kernel_raw_sum": 2,
+          "observed_max_kernel_index_plus_one": 2,
+          "equal": true
+        },
+        {
+          "input": "mvt_3",
+          "kernel_raw_sum": 2,
+          "observed_max_kernel_index_plus_one": 2,
+          "equal": true
+        },
+        {
+          "input": "mvt_4",
+          "kernel_raw_sum": 2,
+          "observed_max_kernel_index_plus_one": 2,
+          "equal": true
+        },
+        {
+          "input": "mvt_5",
+          "kernel_raw_sum": 2,
+          "observed_max_kernel_index_plus_one": 2,
+          "equal": true
+        },
+        {
+          "input": "mvt_6",
+          "kernel_raw_sum": 2,
+          "observed_max_kernel_index_plus_one": 2,
+          "equal": true
+        },
+        {
+          "input": "mvt_7",
+          "kernel_raw_sum": 2,
+          "observed_max_kernel_index_plus_one": 2,
+          "equal": true
+        },
+        {
+          "input": "mvt_8",
+          "kernel_raw_sum": 2,
+          "observed_max_kernel_index_plus_one": 2,
+          "equal": true
+        },
+        {
+          "input": "mvt_9",
+          "kernel_raw_sum": 2,
+          "observed_max_kernel_index_plus_one": 2,
+          "equal": true
+        },
+        {
+          "input": "mvt_10",
+          "kernel_raw_sum": 2,
+          "observed_max_kernel_index_plus_one": 2,
+          "equal": true
+        },
+        {
+          "input": "mvt_11",
+          "kernel_raw_sum": 2,
+          "observed_max_kernel_index_plus_one": 2,
+          "equal": true
+        },
+        {
+          "input": "mvt_12",
+          "kernel_raw_sum": 2,
+          "observed_max_kernel_index_plus_one": 2,
+          "equal": true
+        },
+        {
+          "input": "mvt_13",
+          "kernel_raw_sum": 2,
+          "observed_max_kernel_index_plus_one": 2,
+          "equal": true
+        },
+        {
+          "input": "mvt_14",
+          "kernel_raw_sum": 2,
+          "observed_max_kernel_index_plus_one": 2,
+          "equal": true
+        },
+        {
+          "input": "mvt_15",
+          "kernel_raw_sum": 2,
+          "observed_max_kernel_index_plus_one": 2,
+          "equal": true
+        }
+      ],
+      "kernel_column_interpretation": "unverified; raw values cross-checked against observed kernel_index ranges only",
+      "coverage_interpretation": "nonzero static instruction sites, not branch or path coverage"
+    },
+    {
+      "program": "nn",
+      "source_dynamic_rows": 30,
+      "selected_inputs": [
+        "nn_1",
+        "nn_2",
+        "nn_3",
+        "nn_4",
+        "nn_5",
+        "nn_6",
+        "nn_7",
+        "nn_8",
+        "nn_9",
+        "nn_10",
+        "nn_11",
+        "nn_12",
+        "nn_13",
+        "nn_14",
+        "nn_15"
+      ],
+      "dynamic_sha256": "1c103c71b13d299a6b7ee117fd83f0787765df19ecb471d7b5484b7316e27c99",
+      "instruction_sha256": "c04a6f583cebc6b5430b426ade71cc1dd9b722a4e828b104b80801ad4aa5f1a1",
+      "split_sha256": {
+        "train": "490e2d166f4f82ba285392560656d095f2fde64a3fe3752c77cecc6ed55d3a81",
+        "validation": "ff877131e88997aa01199a7da57026b0dc190e11c727399e1810942705d38517"
+      },
+      "mapped_static_sites": 64,
+      "kernel_columns": 1,
+      "all_counts_nonnegative_integer": true,
+      "kernel_column_crosscheck": [
+        {
+          "input": "nn_1",
+          "kernel_raw_sum": 1,
+          "observed_max_kernel_index_plus_one": 1,
+          "equal": true
+        },
+        {
+          "input": "nn_2",
+          "kernel_raw_sum": 1,
+          "observed_max_kernel_index_plus_one": 1,
+          "equal": true
+        },
+        {
+          "input": "nn_3",
+          "kernel_raw_sum": 1,
+          "observed_max_kernel_index_plus_one": 1,
+          "equal": true
+        },
+        {
+          "input": "nn_4",
+          "kernel_raw_sum": 1,
+          "observed_max_kernel_index_plus_one": 1,
+          "equal": true
+        },
+        {
+          "input": "nn_5",
+          "kernel_raw_sum": 1,
+          "observed_max_kernel_index_plus_one": 1,
+          "equal": true
+        },
+        {
+          "input": "nn_6",
+          "kernel_raw_sum": 1,
+          "observed_max_kernel_index_plus_one": 1,
+          "equal": true
+        },
+        {
+          "input": "nn_7",
+          "kernel_raw_sum": 1,
+          "observed_max_kernel_index_plus_one": 1,
+          "equal": true
+        },
+        {
+          "input": "nn_8",
+          "kernel_raw_sum": 1,
+          "observed_max_kernel_index_plus_one": 1,
+          "equal": true
+        },
+        {
+          "input": "nn_9",
+          "kernel_raw_sum": 1,
+          "observed_max_kernel_index_plus_one": 1,
+          "equal": true
+        },
+        {
+          "input": "nn_10",
+          "kernel_raw_sum": 1,
+          "observed_max_kernel_index_plus_one": 1,
+          "equal": true
+        },
+        {
+          "input": "nn_11",
+          "kernel_raw_sum": 1,
+          "observed_max_kernel_index_plus_one": 1,
+          "equal": true
+        },
+        {
+          "input": "nn_12",
+          "kernel_raw_sum": 1,
+          "observed_max_kernel_index_plus_one": 1,
+          "equal": true
+        },
+        {
+          "input": "nn_13",
+          "kernel_raw_sum": 1,
+          "observed_max_kernel_index_plus_one": 1,
+          "equal": true
+        },
+        {
+          "input": "nn_14",
+          "kernel_raw_sum": 1,
+          "observed_max_kernel_index_plus_one": 1,
+          "equal": true
+        },
+        {
+          "input": "nn_15",
+          "kernel_raw_sum": 1,
+          "observed_max_kernel_index_plus_one": 1,
+          "equal": true
+        }
+      ],
+      "kernel_column_interpretation": "unverified; raw values cross-checked against observed kernel_index ranges only",
+      "coverage_interpretation": "nonzero static instruction sites, not branch or path coverage"
+    },
+    {
+      "program": "nw",
+      "source_dynamic_rows": 30,
+      "selected_inputs": [
+        "nw_1",
+        "nw_2",
+        "nw_3",
+        "nw_4",
+        "nw_5",
+        "nw_6",
+        "nw_7",
+        "nw_8",
+        "nw_9",
+        "nw_10",
+        "nw_11",
+        "nw_12",
+        "nw_13",
+        "nw_14",
+        "nw_15"
+      ],
+      "dynamic_sha256": "048b20e56df281ca36ce52f0c42e7cc2596675714067cef26971032248c7ae86",
+      "instruction_sha256": "b13bb8cab7efa6f89c7862a17e388903bed37c87728cbcef072141e6dd6bf1d0",
+      "split_sha256": {
+        "train": "92efa877813cea960e99fcd6f5fb344b8073b3c41cbecaff4717dfeaf7fb9da6",
+        "validation": "ffbdc32cda0c0e55ff11e8a227063ab32700d0eeca234ba7233b9b302f72b9e4"
+      },
+      "mapped_static_sites": 1520,
+      "kernel_columns": 2,
+      "all_counts_nonnegative_integer": true,
+      "kernel_column_crosscheck": [
+        {
+          "input": "nw_1",
+          "kernel_raw_sum": 165,
+          "observed_max_kernel_index_plus_one": 164,
+          "equal": false
+        },
+        {
+          "input": "nw_2",
+          "kernel_raw_sum": 31,
+          "observed_max_kernel_index_plus_one": 31,
+          "equal": true
+        },
+        {
+          "input": "nw_3",
+          "kernel_raw_sum": 9,
+          "observed_max_kernel_index_plus_one": 9,
+          "equal": true
+        },
+        {
+          "input": "nw_4",
+          "kernel_raw_sum": 191,
+          "observed_max_kernel_index_plus_one": 189,
+          "equal": false
+        },
+        {
+          "input": "nw_5",
+          "kernel_raw_sum": 73,
+          "observed_max_kernel_index_plus_one": 73,
+          "equal": true
+        },
+        {
+          "input": "nw_6",
+          "kernel_raw_sum": 65,
+          "observed_max_kernel_index_plus_one": 65,
+          "equal": true
+        },
+        {
+          "input": "nw_7",
+          "kernel_raw_sum": 59,
+          "observed_max_kernel_index_plus_one": 59,
+          "equal": true
+        },
+        {
+          "input": "nw_8",
+          "kernel_raw_sum": 37,
+          "observed_max_kernel_index_plus_one": 37,
+          "equal": true
+        },
+        {
+          "input": "nw_9",
+          "kernel_raw_sum": 247,
+          "observed_max_kernel_index_plus_one": 246,
+          "equal": false
+        },
+        {
+          "input": "nw_10",
+          "kernel_raw_sum": 29,
+          "observed_max_kernel_index_plus_one": 29,
+          "equal": true
+        },
+        {
+          "input": "nw_11",
+          "kernel_raw_sum": 175,
+          "observed_max_kernel_index_plus_one": 175,
+          "equal": true
+        },
+        {
+          "input": "nw_12",
+          "kernel_raw_sum": 237,
+          "observed_max_kernel_index_plus_one": 237,
+          "equal": true
+        },
+        {
+          "input": "nw_13",
+          "kernel_raw_sum": 141,
+          "observed_max_kernel_index_plus_one": 141,
+          "equal": true
+        },
+        {
+          "input": "nw_14",
+          "kernel_raw_sum": 25,
+          "observed_max_kernel_index_plus_one": 25,
+          "equal": true
+        },
+        {
+          "input": "nw_15",
+          "kernel_raw_sum": 153,
+          "observed_max_kernel_index_plus_one": 153,
+          "equal": true
+        }
+      ],
+      "kernel_column_interpretation": "unverified; raw values cross-checked against observed kernel_index ranges only",
+      "coverage_interpretation": "nonzero static instruction sites, not branch or path coverage"
+    },
+    {
+      "program": "pathfinder",
+      "source_dynamic_rows": 30,
+      "selected_inputs": [
+        "pathfinder_1",
+        "pathfinder_2",
+        "pathfinder_3",
+        "pathfinder_4",
+        "pathfinder_5",
+        "pathfinder_6",
+        "pathfinder_7",
+        "pathfinder_8",
+        "pathfinder_9",
+        "pathfinder_10",
+        "pathfinder_11",
+        "pathfinder_12",
+        "pathfinder_13",
+        "pathfinder_14",
+        "pathfinder_15"
+      ],
+      "dynamic_sha256": "4b9c54898c298a6abf454fdb40cb32e7f45ff8f6ce519a7060752a4d55a8a50b",
+      "instruction_sha256": "8435652425f74e31a09563341938a9840f1dcbd5202769254cb1b20e83ecf8c6",
+      "split_sha256": {
+        "train": "7d7d19f43025b713a191bf4073a8698ba052e8ce1257a81d4188e58f5b682cfb",
+        "validation": "4d1f55828ee91c70925013079034d683b3f1735e1a21415fb78707f2d74fd3e2"
+      },
+      "mapped_static_sites": 96,
+      "kernel_columns": 1,
+      "all_counts_nonnegative_integer": true,
+      "kernel_column_crosscheck": [
+        {
+          "input": "pathfinder_1",
+          "kernel_raw_sum": 262,
+          "observed_max_kernel_index_plus_one": 262,
+          "equal": true
+        },
+        {
+          "input": "pathfinder_2",
+          "kernel_raw_sum": 127,
+          "observed_max_kernel_index_plus_one": 127,
+          "equal": true
+        },
+        {
+          "input": "pathfinder_3",
+          "kernel_raw_sum": 100,
+          "observed_max_kernel_index_plus_one": 100,
+          "equal": true
+        },
+        {
+          "input": "pathfinder_4",
+          "kernel_raw_sum": 422,
+          "observed_max_kernel_index_plus_one": 422,
+          "equal": true
+        },
+        {
+          "input": "pathfinder_5",
+          "kernel_raw_sum": 50,
+          "observed_max_kernel_index_plus_one": 50,
+          "equal": true
+        },
+        {
+          "input": "pathfinder_6",
+          "kernel_raw_sum": 262,
+          "observed_max_kernel_index_plus_one": 262,
+          "equal": true
+        },
+        {
+          "input": "pathfinder_7",
+          "kernel_raw_sum": 119,
+          "observed_max_kernel_index_plus_one": 119,
+          "equal": true
+        },
+        {
+          "input": "pathfinder_8",
+          "kernel_raw_sum": 62,
+          "observed_max_kernel_index_plus_one": 62,
+          "equal": true
+        },
+        {
+          "input": "pathfinder_9",
+          "kernel_raw_sum": 157,
+          "observed_max_kernel_index_plus_one": 157,
+          "equal": true
+        },
+        {
+          "input": "pathfinder_10",
+          "kernel_raw_sum": 42,
+          "observed_max_kernel_index_plus_one": 42,
+          "equal": true
+        },
+        {
+          "input": "pathfinder_11",
+          "kernel_raw_sum": 77,
+          "observed_max_kernel_index_plus_one": 77,
+          "equal": true
+        },
+        {
+          "input": "pathfinder_12",
+          "kernel_raw_sum": 39,
+          "observed_max_kernel_index_plus_one": 39,
+          "equal": true
+        },
+        {
+          "input": "pathfinder_13",
+          "kernel_raw_sum": 303,
+          "observed_max_kernel_index_plus_one": 303,
+          "equal": true
+        },
+        {
+          "input": "pathfinder_14",
+          "kernel_raw_sum": 112,
+          "observed_max_kernel_index_plus_one": 112,
+          "equal": true
+        },
+        {
+          "input": "pathfinder_15",
+          "kernel_raw_sum": 45,
+          "observed_max_kernel_index_plus_one": 45,
+          "equal": true
+        }
+      ],
+      "kernel_column_interpretation": "unverified; raw values cross-checked against observed kernel_index ranges only",
+      "coverage_interpretation": "nonzero static instruction sites, not branch or path coverage"
+    }
+  ],
+  "test_labels_accessed": false,
+  "limitations": [
+    "fault trials at a common site are not paired across inputs",
+    "kernel-level raw columns are not confirmed invocation counts",
+    "nonzero static-site coverage does not recover executed control-flow edges",
+    "correlations across 15 inputs are descriptive and not causal"
+  ]
+}

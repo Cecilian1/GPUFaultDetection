@@ -1,0 +1,8 @@
+{
+  "2mm": {
+    "train_rows": 31200,
+    "validation_rows": 7800,
+    "features": 178,
+    "unseen_validation_sites": 0
+  }
+}

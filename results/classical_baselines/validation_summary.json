@@ -1,0 +1,68 @@
+{
+  "2mm": {
+    "selected_model": "linear_svm",
+    "macro_f1": 0.7066409503108385,
+    "train_rows": 31200,
+    "validation_rows": 7800
+  },
+  "atax": {
+    "selected_model": "linear_svm",
+    "macro_f1": 0.5988964037707549,
+    "train_rows": 31200,
+    "validation_rows": 7800
+  },
+  "backprop": {
+    "selected_model": "random_forest",
+    "macro_f1": 0.8018547303366926,
+    "train_rows": 31200,
+    "validation_rows": 7800
+  },
+  "conv2d": {
+    "selected_model": "random_forest",
+    "macro_f1": 0.788910582424072,
+    "train_rows": 31200,
+    "validation_rows": 7800
+  },
+  "gaussian": {
+    "selected_model": "random_forest",
+    "macro_f1": 0.723696081757918,
+    "train_rows": 31200,
+    "validation_rows": 7800
+  },
+  "gemm": {
+    "selected_model": "random_forest",
+    "macro_f1": 0.6495651881234226,
+    "train_rows": 31200,
+    "validation_rows": 7800
+  },
+  "lavaMD": {
+    "selected_model": "decision_tree",
+    "macro_f1": 0.7775305449298414,
+    "train_rows": 31200,
+    "validation_rows": 7800
+  },
+  "mvt": {
+    "selected_model": "decision_tree",
+    "macro_f1": 0.6949639168911531,
+    "train_rows": 31200,
+    "validation_rows": 7800
+  },
+  "nn": {
+    "selected_model": "random_forest",
+    "macro_f1": 0.7703260261800041,
+    "train_rows": 24000,
+    "validation_rows": 6000
+  },
+  "nw": {
+    "selected_model": "decision_tree",
+    "macro_f1": 0.8084602838639471,
+    "train_rows": 31200,
+    "validation_rows": 7800
+  },
+  "pathfinder": {
+    "selected_model": "random_forest",
+    "macro_f1": 0.7794022685655189,
+    "train_rows": 31200,
+    "validation_rows": 7800
+  }
+}

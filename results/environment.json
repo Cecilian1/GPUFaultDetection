@@ -1,0 +1,42 @@
+{
+  "recorded_at": "2026-11-22T09:33:39.260157+00:00",
+  "system": "Windows-11-10.0.26200-SP0",
+  "python": "3.12.13",
+  "python_executable": "E:\\files\\code_pycharm\\GPUFaultDetection\\.venv\\Scripts\\python.exe",
+  "packages": {
+    "torch": null,
+    "pandas": "3.1.1",
+    "numpy": "2.5.5",
+    "scikit-learn": "1.9.1",
+    "scipy": "1.18.1",
+    "joblib": "1.6.0",
+    "tqdm": null
+  },
+  "project_files_sha256": {
+    "pyproject.toml": "e2f1c352aba4cba80bc14182155c80c6d91f5f5e1cb91841432223d06ae876c4",
+    "uv.lock": "3935e672a6c0b62e9394f1ac835f62e0ce3ca5901c043eeea7e4a43f5b8183d7",
+    "config/input_split.json": "aa3f9192be9438fb9de0971d44ff1ac329c3330b255e87c0e50b986083f17bed",
+    "config/data_exclusions.json": "1b000c76d9e7a0071e952486b0321014dffaf4ddccbbeefd45b214ef6f3c7011"
+  },
+  "gpu": {
+    "returncode": 0,
+    "stdout": "NVIDIA GeForce RTX 4050 Laptop GPU, 555.97, 6141",
+    "stderr": ""
+  },
+  "cuda_compiler": {
+    "error": "[WinError 2] 系统找不到指定的文件。"
+  },
+  "git": {
+    "returncode": 0,
+    "stdout": "git version 2.49.0.windows.1",
+    "stderr": ""
+  },
+  "upstream_commit": {
+    "returncode": 0,
+    "stdout": "d33765dd017f1320f13524e452f167b0e01816ea",
+    "stderr": ""
+  },
+  "torch_runtime": {
+    "error": "No module named 'torch'"
+  }
+}

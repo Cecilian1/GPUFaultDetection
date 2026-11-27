@@ -1,0 +1,1464 @@
+{
+  "label_order": [
+    "Masked",
+    "SDC",
+    "DUE"
+  ],
+  "note": "Per-input Macro-F1 includes zero for absent true classes; inspect class supports.",
+  "rows": [
+    {
+      "program": "2mm",
+      "model": "linear_svm",
+      "input": "all",
+      "rows": 7800,
+      "macro_f1": 0.7066409503108385,
+      "true_Masked": 2161,
+      "true_SDC": 4262,
+      "true_DUE": 1377,
+      "recall_DUE": 0.5875090777051561,
+      "DUE_as_Masked": 76,
+      "DUE_as_SDC": 492,
+      "SDC_as_Masked": 376,
+      "SDC_as_DUE": 943,
+      "missing_true_classes": [],
+      "confusion_matrix": [
+        [
+          1977,
+          100,
+          84
+        ],
+        [
+          376,
+          2943,
+          943
+        ],
+        [
+          76,
+          492,
+          809
+        ]
+      ]
+    },
+    {
+      "program": "2mm",
+      "model": "linear_svm",
+      "input": "2mm_13",
+      "rows": 2600,
+      "macro_f1": 0.6841206359930717,
+      "true_Masked": 655,
+      "true_SDC": 1219,
+      "true_DUE": 726,
+      "recall_DUE": 0.3774104683195592,
+      "DUE_as_Masked": 44,
+      "DUE_as_SDC": 408,
+      "SDC_as_Masked": 107,
+      "SDC_as_DUE": 145,
+      "missing_true_classes": [],
+      "confusion_matrix": [
+        [
+          595,
+          26,
+          34
+        ],
+        [
+          107,
+          967,
+          145
+        ],
+        [
+          44,
+          408,
+          274
+        ]
+      ]
+    },
+    {
+      "program": "2mm",
+      "model": "linear_svm",
+      "input": "2mm_14",
+      "rows": 2600,
+      "macro_f1": 0.7893518848670066,
+      "true_Masked": 758,
+      "true_SDC": 1478,
+      "true_DUE": 364,
+      "recall_DUE": 0.7252747252747253,
+      "DUE_as_Masked": 19,
+      "DUE_as_SDC": 81,
+      "SDC_as_Masked": 97,
+      "SDC_as_DUE": 183,
+      "missing_true_classes": [],
+      "confusion_matrix": [
+        [
+          688,
+          46,
+          24
+        ],
+        [
+          97,
+          1198,
+          183
+        ],
+        [
+          19,
+          81,
+          264
+        ]
+      ]
+    },
+    {
+      "program": "2mm",
+      "model": "linear_svm",
+      "input": "2mm_15",
+      "rows": 2600,
+      "macro_f1": 0.65352703617441,
+      "true_Masked": 748,
+      "true_SDC": 1565,
+      "true_DUE": 287,
+      "recall_DUE": 0.9442508710801394,
+      "DUE_as_Masked": 13,
+      "DUE_as_SDC": 3,
+      "SDC_as_Masked": 172,
+      "SDC_as_DUE": 615,
+      "missing_true_classes": [],
+      "confusion_matrix": [
+        [
+          694,
+          28,
+          26
+        ],
+        [
+          172,
+          778,
+          615
+        ],
+        [
+          13,
+          3,
+          271
+        ]
+      ]
+    },
+    {
+      "program": "atax",
+      "model": "linear_svm",
+      "input": "all",
+      "rows": 7800,
+      "macro_f1": 0.5988964037707549,
+      "true_Masked": 2377,
+      "true_SDC": 3363,
+      "true_DUE": 2060,
+      "recall_DUE": 0.4849514563106796,
+      "DUE_as_Masked": 513,
+      "DUE_as_SDC": 548,
+      "SDC_as_Masked": 1141,
+      "SDC_as_DUE": 403,
+      "missing_true_classes": [],
+      "confusion_matrix": [
+        [
+          1916,
+          250,
+          211
+        ],
+        [
+          1141,
+          1819,
+          403
+        ],
+        [
+          513,
+          548,
+          999
+        ]
+      ]
+    },
+    {
+      "program": "atax",
+      "model": "linear_svm",
+      "input": "atax_13",
+      "rows": 2600,
+      "macro_f1": 0.3484666422055363,
+      "true_Masked": 0,
+      "true_SDC": 1670,
+      "true_DUE": 930,
+      "recall_DUE": 0.41397849462365593,
+      "DUE_as_Masked": 337,
+      "DUE_as_SDC": 208,
+      "SDC_as_Masked": 782,
+      "SDC_as_DUE": 199,
+      "missing_true_classes": [
+        "Masked"
+      ],
+      "confusion_matrix": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          782,
+          689,
+          199
+        ],
+        [
+          337,
+          208,
+          385
+        ]
+      ]
+    },
+    {
+      "program": "atax",
+      "model": "linear_svm",
+      "input": "atax_14",
+      "rows": 2600,
+      "macro_f1": 0.46305908427512477,
+      "true_Masked": 265,
+      "true_SDC": 1568,
+      "true_DUE": 767,
+      "recall_DUE": 0.4576271186440678,
+      "DUE_as_Masked": 78,
+      "DUE_as_SDC": 338,
+      "SDC_as_Masked": 251,
+      "SDC_as_DUE": 189,
+      "missing_true_classes": [],
+      "confusion_matrix": [
+        [
+          53,
+          175,
+          37
+        ],
+        [
+          251,
+          1128,
+          189
+        ],
+        [
+          78,
+          338,
+          351
+        ]
+      ]
+    },
+    {
+      "program": "atax",
+      "model": "linear_svm",
+      "input": "atax_15",
+      "rows": 2600,
+      "macro_f1": 0.5187269921147662,
+      "true_Masked": 2112,
+      "true_SDC": 125,
+      "true_DUE": 363,
+      "recall_DUE": 0.7245179063360881,
+      "DUE_as_Masked": 98,
+      "DUE_as_SDC": 2,
+      "SDC_as_Masked": 108,
+      "SDC_as_DUE": 15,
+      "missing_true_classes": [],
+      "confusion_matrix": [
+        [
+          1863,
+          75,
+          174
+        ],
+        [
+          108,
+          2,
+          15
+        ],
+        [
+          98,
+          2,
+          263
+        ]
+      ]
+    },
+    {
+      "program": "backprop",
+      "model": "random_forest",
+      "input": "all",
+      "rows": 7800,
+      "macro_f1": 0.8018547303366926,
+      "true_Masked": 5614,
+      "true_SDC": 669,
+      "true_DUE": 1517,
+      "recall_DUE": 0.7686222808174028,
+      "DUE_as_Masked": 51,
+      "DUE_as_SDC": 300,
+      "SDC_as_Masked": 36,
+      "SDC_as_DUE": 126,
+      "missing_true_classes": [],
+      "confusion_matrix": [
+        [
+          5391,
+          143,
+          80
+        ],
+        [
+          36,
+          507,
+          126
+        ],
+        [
+          51,
+          300,
+          1166
+        ]
+      ]
+    },
+    {
+      "program": "backprop",
+      "model": "random_forest",
+      "input": "backprop_13",
+      "rows": 2600,
+      "macro_f1": 0.7736574101000099,
+      "true_Masked": 1906,
+      "true_SDC": 184,
+      "true_DUE": 510,
+      "recall_DUE": 0.7607843137254902,
+      "DUE_as_Masked": 13,
+      "DUE_as_SDC": 109,
+      "SDC_as_Masked": 16,
+      "SDC_as_DUE": 41,
+      "missing_true_classes": [],
+      "confusion_matrix": [
+        [
+          1833,
+          47,
+          26
+        ],
+        [
+          16,
+          127,
+          41
+        ],
+        [
+          13,
+          109,
+          388
+        ]
+      ]
+    },
+    {
+      "program": "backprop",
+      "model": "random_forest",
+      "input": "backprop_14",
+      "rows": 2600,
+      "macro_f1": 0.8255275570323755,
+      "true_Masked": 1879,
+      "true_SDC": 257,
+      "true_DUE": 464,
+      "recall_DUE": 0.8146551724137931,
+      "DUE_as_Masked": 15,
+      "DUE_as_SDC": 71,
+      "SDC_as_Masked": 10,
+      "SDC_as_DUE": 51,
+      "missing_true_classes": [],
+      "confusion_matrix": [
+        [
+          1801,
+          48,
+          30
+        ],
+        [
+          10,
+          196,
+          51
+        ],
+        [
+          15,
+          71,
+          378
+        ]
+      ]
+    },
+    {
+      "program": "backprop",
+      "model": "random_forest",
+      "input": "backprop_15",
+      "rows": 2600,
+      "macro_f1": 0.8015566727232172,
+      "true_Masked": 1829,
+      "true_SDC": 228,
+      "true_DUE": 543,
+      "recall_DUE": 0.7366482504604052,
+      "DUE_as_Masked": 23,
+      "DUE_as_SDC": 120,
+      "SDC_as_Masked": 10,
+      "SDC_as_DUE": 34,
+      "missing_true_classes": [],
+      "confusion_matrix": [
+        [
+          1757,
+          48,
+          24
+        ],
+        [
+          10,
+          184,
+          34
+        ],
+        [
+          23,
+          120,
+          400
+        ]
+      ]
+    },
+    {
+      "program": "conv2d",
+      "model": "random_forest",
+      "input": "all",
+      "rows": 7800,
+      "macro_f1": 0.788910582424072,
+      "true_Masked": 4531,
+      "true_SDC": 1930,
+      "true_DUE": 1339,
+      "recall_DUE": 0.6811053024645257,
+      "DUE_as_Masked": 15,
+      "DUE_as_SDC": 412,
+      "SDC_as_Masked": 51,
+      "SDC_as_DUE": 478,
+      "missing_true_classes": [],
+      "confusion_matrix": [
+        [
+          4392,
+          128,
+          11
+        ],
+        [
+          51,
+          1401,
+          478
+        ],
+        [
+          15,
+          412,
+          912
+        ]
+      ]
+    },
+    {
+      "program": "conv2d",
+      "model": "random_forest",
+      "input": "conv2d_13",
+      "rows": 2600,
+      "macro_f1": 0.800150749814863,
+      "true_Masked": 1489,
+      "true_SDC": 689,
+      "true_DUE": 422,
+      "recall_DUE": 0.7156398104265402,
+      "DUE_as_Masked": 4,
+      "DUE_as_SDC": 116,
+      "SDC_as_Masked": 15,
+      "SDC_as_DUE": 168,
+      "missing_true_classes": [],
+      "confusion_matrix": [
+        [
+          1443,
+          44,
+          2
+        ],
+        [
+          15,
+          506,
+          168
+        ],
+        [
+          4,
+          116,
+          302
+        ]
+      ]
+    },
+    {
+      "program": "conv2d",
+      "model": "random_forest",
+      "input": "conv2d_14",
+      "rows": 2600,
+      "macro_f1": 0.7980312554395793,
+      "true_Masked": 1538,
+      "true_SDC": 599,
+      "true_DUE": 463,
+      "recall_DUE": 0.693304535637149,
+      "DUE_as_Masked": 7,
+      "DUE_as_SDC": 135,
+      "SDC_as_Masked": 18,
+      "SDC_as_DUE": 142,
+      "missing_true_classes": [],
+      "confusion_matrix": [
+        [
+          1497,
+          35,
+          6
+        ],
+        [
+          18,
+          439,
+          142
+        ],
+        [
+          7,
+          135,
+          321
+        ]
+      ]
+    },
+    {
+      "program": "conv2d",
+      "model": "random_forest",
+      "input": "conv2d_15",
+      "rows": 2600,
+      "macro_f1": 0.7682613116327955,
+      "true_Masked": 1504,
+      "true_SDC": 642,
+      "true_DUE": 454,
+      "recall_DUE": 0.6365638766519823,
+      "DUE_as_Masked": 4,
+      "DUE_as_SDC": 161,
+      "SDC_as_Masked": 18,
+      "SDC_as_DUE": 168,
+      "missing_true_classes": [],
+      "confusion_matrix": [
+        [
+          1452,
+          49,
+          3
+        ],
+        [
+          18,
+          456,
+          168
+        ],
+        [
+          4,
+          161,
+          289
+        ]
+      ]
+    },
+    {
+      "program": "gaussian",
+      "model": "random_forest",
+      "input": "all",
+      "rows": 7800,
+      "macro_f1": 0.723696081757918,
+      "true_Masked": 2949,
+      "true_SDC": 1226,
+      "true_DUE": 3625,
+      "recall_DUE": 0.72,
+      "DUE_as_Masked": 114,
+      "DUE_as_SDC": 901,
+      "SDC_as_Masked": 129,
+      "SDC_as_DUE": 398,
+      "missing_true_classes": [],
+      "confusion_matrix": [
+        [
+          2732,
+          153,
+          64
+        ],
+        [
+          129,
+          699,
+          398
+        ],
+        [
+          114,
+          901,
+          2610
+        ]
+      ]
+    },
+    {
+      "program": "gaussian",
+      "model": "random_forest",
+      "input": "gaussian_13",
+      "rows": 2600,
+      "macro_f1": 0.7209575805951252,
+      "true_Masked": 950,
+      "true_SDC": 410,
+      "true_DUE": 1240,
+      "recall_DUE": 0.7548387096774194,
+      "DUE_as_Masked": 50,
+      "DUE_as_SDC": 254,
+      "SDC_as_Masked": 72,
+      "SDC_as_DUE": 140,
+      "missing_true_classes": [],
+      "confusion_matrix": [
+        [
+          905,
+          28,
+          17
+        ],
+        [
+          72,
+          198,
+          140
+        ],
+        [
+          50,
+          254,
+          936
+        ]
+      ]
+    },
+    {
+      "program": "gaussian",
+      "model": "random_forest",
+      "input": "gaussian_14",
+      "rows": 2600,
+      "macro_f1": 0.7280073391484382,
+      "true_Masked": 975,
+      "true_SDC": 422,
+      "true_DUE": 1203,
+      "recall_DUE": 0.7223607647547797,
+      "DUE_as_Masked": 36,
+      "DUE_as_SDC": 298,
+      "SDC_as_Masked": 42,
+      "SDC_as_DUE": 137,
+      "missing_true_classes": [],
+      "confusion_matrix": [
+        [
+          905,
+          49,
+          21
+        ],
+        [
+          42,
+          243,
+          137
+        ],
+        [
+          36,
+          298,
+          869
+        ]
+      ]
+    },
+    {
+      "program": "gaussian",
+      "model": "random_forest",
+      "input": "gaussian_15",
+      "rows": 2600,
+      "macro_f1": 0.7202198045589245,
+      "true_Masked": 1024,
+      "true_SDC": 394,
+      "true_DUE": 1182,
+      "recall_DUE": 0.6810490693739425,
+      "DUE_as_Masked": 28,
+      "DUE_as_SDC": 349,
+      "SDC_as_Masked": 15,
+      "SDC_as_DUE": 121,
+      "missing_true_classes": [],
+      "confusion_matrix": [
+        [
+          922,
+          76,
+          26
+        ],
+        [
+          15,
+          258,
+          121
+        ],
+        [
+          28,
+          349,
+          805
+        ]
+      ]
+    },
+    {
+      "program": "gemm",
+      "model": "random_forest",
+      "input": "all",
+      "rows": 7800,
+      "macro_f1": 0.6495651881234226,
+      "true_Masked": 2084,
+      "true_SDC": 2276,
+      "true_DUE": 3440,
+      "recall_DUE": 0.44883720930232557,
+      "DUE_as_Masked": 163,
+      "DUE_as_SDC": 1733,
+      "SDC_as_Masked": 164,
+      "SDC_as_DUE": 509,
+      "missing_true_classes": [],
+      "confusion_matrix": [
+        [
+          1769,
+          96,
+          219
+        ],
+        [
+          164,
+          1603,
+          509
+        ],
+        [
+          163,
+          1733,
+          1544
+        ]
+      ]
+    },
+    {
+      "program": "gemm",
+      "model": "random_forest",
+      "input": "gemm_13",
+      "rows": 2600,
+      "macro_f1": 0.6315540542342425,
+      "true_Masked": 710,
+      "true_SDC": 967,
+      "true_DUE": 923,
+      "recall_DUE": 0.27735644637053086,
+      "DUE_as_Masked": 58,
+      "DUE_as_SDC": 609,
+      "SDC_as_Masked": 65,
+      "SDC_as_DUE": 64,
+      "missing_true_classes": [],
+      "confusion_matrix": [
+        [
+          586,
+          33,
+          91
+        ],
+        [
+          65,
+          838,
+          64
+        ],
+        [
+          58,
+          609,
+          256
+        ]
+      ]
+    },
+    {
+      "program": "gemm",
+      "model": "random_forest",
+      "input": "gemm_14",
+      "rows": 2600,
+      "macro_f1": 0.5913219358536274,
+      "true_Masked": 752,
+      "true_SDC": 570,
+      "true_DUE": 1278,
+      "recall_DUE": 0.3763693270735524,
+      "DUE_as_Masked": 60,
+      "DUE_as_SDC": 737,
+      "SDC_as_Masked": 43,
+      "SDC_as_DUE": 121,
+      "missing_true_classes": [],
+      "confusion_matrix": [
+        [
+          603,
+          43,
+          106
+        ],
+        [
+          43,
+          406,
+          121
+        ],
+        [
+          60,
+          737,
+          481
+        ]
+      ]
+    },
+    {
+      "program": "gemm",
+      "model": "random_forest",
+      "input": "gemm_15",
+      "rows": 2600,
+      "macro_f1": 0.6806929458478307,
+      "true_Masked": 622,
+      "true_SDC": 739,
+      "true_DUE": 1239,
+      "recall_DUE": 0.6513317191283293,
+      "DUE_as_Masked": 45,
+      "DUE_as_SDC": 387,
+      "SDC_as_Masked": 56,
+      "SDC_as_DUE": 324,
+      "missing_true_classes": [],
+      "confusion_matrix": [
+        [
+          580,
+          20,
+          22
+        ],
+        [
+          56,
+          359,
+          324
+        ],
+        [
+          45,
+          387,
+          807
+        ]
+      ]
+    },
+    {
+      "program": "lavaMD",
+      "model": "decision_tree",
+      "input": "all",
+      "rows": 7800,
+      "macro_f1": 0.7775305449298414,
+      "true_Masked": 3888,
+      "true_SDC": 1668,
+      "true_DUE": 2244,
+      "recall_DUE": 0.6737967914438503,
+      "DUE_as_Masked": 52,
+      "DUE_as_SDC": 680,
+      "SDC_as_Masked": 70,
+      "SDC_as_DUE": 375,
+      "missing_true_classes": [],
+      "confusion_matrix": [
+        [
+          3668,
+          160,
+          60
+        ],
+        [
+          70,
+          1223,
+          375
+        ],
+        [
+          52,
+          680,
+          1512
+        ]
+      ]
+    },
+    {
+      "program": "lavaMD",
+      "model": "decision_tree",
+      "input": "lavaMD_13",
+      "rows": 2600,
+      "macro_f1": 0.8092844324626051,
+      "true_Masked": 1319,
+      "true_SDC": 611,
+      "true_DUE": 670,
+      "recall_DUE": 0.7417910447761195,
+      "DUE_as_Masked": 13,
+      "DUE_as_SDC": 160,
+      "SDC_as_Masked": 26,
+      "SDC_as_DUE": 121,
+      "missing_true_classes": [],
+      "confusion_matrix": [
+        [
+          1236,
+          63,
+          20
+        ],
+        [
+          26,
+          464,
+          121
+        ],
+        [
+          13,
+          160,
+          497
+        ]
+      ]
+    },
+    {
+      "program": "lavaMD",
+      "model": "decision_tree",
+      "input": "lavaMD_14",
+      "rows": 2600,
+      "macro_f1": 0.7619867184599639,
+      "true_Masked": 1288,
+      "true_SDC": 538,
+      "true_DUE": 774,
+      "recall_DUE": 0.6563307493540051,
+      "DUE_as_Masked": 21,
+      "DUE_as_SDC": 245,
+      "SDC_as_Masked": 25,
+      "SDC_as_DUE": 140,
+      "missing_true_classes": [],
+      "confusion_matrix": [
+        [
+          1227,
+          43,
+          18
+        ],
+        [
+          25,
+          373,
+          140
+        ],
+        [
+          21,
+          245,
+          508
+        ]
+      ]
+    },
+    {
+      "program": "lavaMD",
+      "model": "decision_tree",
+      "input": "lavaMD_15",
+      "rows": 2600,
+      "macro_f1": 0.7611741771430496,
+      "true_Masked": 1281,
+      "true_SDC": 519,
+      "true_DUE": 800,
+      "recall_DUE": 0.63375,
+      "DUE_as_Masked": 18,
+      "DUE_as_SDC": 275,
+      "SDC_as_Masked": 19,
+      "SDC_as_DUE": 114,
+      "missing_true_classes": [],
+      "confusion_matrix": [
+        [
+          1205,
+          54,
+          22
+        ],
+        [
+          19,
+          386,
+          114
+        ],
+        [
+          18,
+          275,
+          507
+        ]
+      ]
+    },
+    {
+      "program": "mvt",
+      "model": "decision_tree",
+      "input": "all",
+      "rows": 7800,
+      "macro_f1": 0.6949639168911531,
+      "true_Masked": 6027,
+      "true_SDC": 512,
+      "true_DUE": 1261,
+      "recall_DUE": 0.8072957969865187,
+      "DUE_as_Masked": 101,
+      "DUE_as_SDC": 142,
+      "SDC_as_Masked": 108,
+      "SDC_as_DUE": 106,
+      "missing_true_classes": [],
+      "confusion_matrix": [
+        [
+          5238,
+          497,
+          292
+        ],
+        [
+          108,
+          298,
+          106
+        ],
+        [
+          101,
+          142,
+          1018
+        ]
+      ]
+    },
+    {
+      "program": "mvt",
+      "model": "decision_tree",
+      "input": "mvt_13",
+      "rows": 2600,
+      "macro_f1": 0.7673775801916308,
+      "true_Masked": 2023,
+      "true_SDC": 166,
+      "true_DUE": 411,
+      "recall_DUE": 0.8345498783454988,
+      "DUE_as_Masked": 18,
+      "DUE_as_SDC": 50,
+      "SDC_as_Masked": 19,
+      "SDC_as_DUE": 34,
+      "missing_true_classes": [],
+      "confusion_matrix": [
+        [
+          1872,
+          83,
+          68
+        ],
+        [
+          19,
+          113,
+          34
+        ],
+        [
+          18,
+          50,
+          343
+        ]
+      ]
+    },
+    {
+      "program": "mvt",
+      "model": "decision_tree",
+      "input": "mvt_14",
+      "rows": 2600,
+      "macro_f1": 0.6056670979328601,
+      "true_Masked": 1956,
+      "true_SDC": 172,
+      "true_DUE": 472,
+      "recall_DUE": 0.7648305084745762,
+      "DUE_as_Masked": 52,
+      "DUE_as_SDC": 59,
+      "SDC_as_Masked": 64,
+      "SDC_as_DUE": 22,
+      "missing_true_classes": [],
+      "confusion_matrix": [
+        [
+          1474,
+          339,
+          143
+        ],
+        [
+          64,
+          86,
+          22
+        ],
+        [
+          52,
+          59,
+          361
+        ]
+      ]
+    },
+    {
+      "program": "mvt",
+      "model": "decision_tree",
+      "input": "mvt_15",
+      "rows": 2600,
+      "macro_f1": 0.7432313182417628,
+      "true_Masked": 2048,
+      "true_SDC": 174,
+      "true_DUE": 378,
+      "recall_DUE": 0.8306878306878307,
+      "DUE_as_Masked": 31,
+      "DUE_as_SDC": 33,
+      "SDC_as_Masked": 25,
+      "SDC_as_DUE": 50,
+      "missing_true_classes": [],
+      "confusion_matrix": [
+        [
+          1892,
+          75,
+          81
+        ],
+        [
+          25,
+          99,
+          50
+        ],
+        [
+          31,
+          33,
+          314
+        ]
+      ]
+    },
+    {
+      "program": "nn",
+      "model": "random_forest",
+      "input": "all",
+      "rows": 6000,
+      "macro_f1": 0.7703260261800041,
+      "true_Masked": 3783,
+      "true_SDC": 524,
+      "true_DUE": 1693,
+      "recall_DUE": 0.7282929710572947,
+      "DUE_as_Masked": 3,
+      "DUE_as_SDC": 457,
+      "SDC_as_Masked": 10,
+      "SDC_as_DUE": 166,
+      "missing_true_classes": [],
+      "confusion_matrix": [
+        [
+          3761,
+          0,
+          22
+        ],
+        [
+          10,
+          348,
+          166
+        ],
+        [
+          3,
+          457,
+          1233
+        ]
+      ]
+    },
+    {
+      "program": "nn",
+      "model": "random_forest",
+      "input": "nn_13",
+      "rows": 2000,
+      "macro_f1": 0.7703098045077194,
+      "true_Masked": 1251,
+      "true_SDC": 177,
+      "true_DUE": 572,
+      "recall_DUE": 0.7465034965034965,
+      "DUE_as_Masked": 1,
+      "DUE_as_SDC": 144,
+      "SDC_as_Masked": 7,
+      "SDC_as_DUE": 59,
+      "missing_true_classes": [],
+      "confusion_matrix": [
+        [
+          1245,
+          0,
+          6
+        ],
+        [
+          7,
+          111,
+          59
+        ],
+        [
+          1,
+          144,
+          427
+        ]
+      ]
+    },
+    {
+      "program": "nn",
+      "model": "random_forest",
+      "input": "nn_14",
+      "rows": 2000,
+      "macro_f1": 0.759963153271963,
+      "true_Masked": 1260,
+      "true_SDC": 167,
+      "true_DUE": 573,
+      "recall_DUE": 0.7102966841186736,
+      "DUE_as_Masked": 1,
+      "DUE_as_SDC": 165,
+      "SDC_as_Masked": 1,
+      "SDC_as_DUE": 55,
+      "missing_true_classes": [],
+      "confusion_matrix": [
+        [
+          1254,
+          0,
+          6
+        ],
+        [
+          1,
+          111,
+          55
+        ],
+        [
+          1,
+          165,
+          407
+        ]
+      ]
+    },
+    {
+      "program": "nn",
+      "model": "random_forest",
+      "input": "nn_15",
+      "rows": 2000,
+      "macro_f1": 0.7802746594485334,
+      "true_Masked": 1272,
+      "true_SDC": 180,
+      "true_DUE": 548,
+      "recall_DUE": 0.7281021897810219,
+      "DUE_as_Masked": 1,
+      "DUE_as_SDC": 148,
+      "SDC_as_Masked": 2,
+      "SDC_as_DUE": 52,
+      "missing_true_classes": [],
+      "confusion_matrix": [
+        [
+          1262,
+          0,
+          10
+        ],
+        [
+          2,
+          126,
+          52
+        ],
+        [
+          1,
+          148,
+          399
+        ]
+      ]
+    },
+    {
+      "program": "nw",
+      "model": "decision_tree",
+      "input": "all",
+      "rows": 7800,
+      "macro_f1": 0.8084602838639471,
+      "true_Masked": 6481,
+      "true_SDC": 293,
+      "true_DUE": 1026,
+      "recall_DUE": 0.8810916179337231,
+      "DUE_as_Masked": 86,
+      "DUE_as_SDC": 36,
+      "SDC_as_Masked": 16,
+      "SDC_as_DUE": 26,
+      "missing_true_classes": [],
+      "confusion_matrix": [
+        [
+          5967,
+          138,
+          376
+        ],
+        [
+          16,
+          251,
+          26
+        ],
+        [
+          86,
+          36,
+          904
+        ]
+      ]
+    },
+    {
+      "program": "nw",
+      "model": "decision_tree",
+      "input": "nw_13",
+      "rows": 2600,
+      "macro_f1": 0.8047827178595922,
+      "true_Masked": 2180,
+      "true_SDC": 98,
+      "true_DUE": 322,
+      "recall_DUE": 0.8944099378881988,
+      "DUE_as_Masked": 22,
+      "DUE_as_SDC": 12,
+      "SDC_as_Masked": 5,
+      "SDC_as_DUE": 10,
+      "missing_true_classes": [],
+      "confusion_matrix": [
+        [
+          2011,
+          51,
+          118
+        ],
+        [
+          5,
+          83,
+          10
+        ],
+        [
+          22,
+          12,
+          288
+        ]
+      ]
+    },
+    {
+      "program": "nw",
+      "model": "decision_tree",
+      "input": "nw_14",
+      "rows": 2600,
+      "macro_f1": 0.7787256780631022,
+      "true_Masked": 2134,
+      "true_SDC": 91,
+      "true_DUE": 375,
+      "recall_DUE": 0.872,
+      "DUE_as_Masked": 32,
+      "DUE_as_SDC": 16,
+      "SDC_as_Masked": 9,
+      "SDC_as_DUE": 7,
+      "missing_true_classes": [],
+      "confusion_matrix": [
+        [
+          1938,
+          60,
+          136
+        ],
+        [
+          9,
+          75,
+          7
+        ],
+        [
+          32,
+          16,
+          327
+        ]
+      ]
+    },
+    {
+      "program": "nw",
+      "model": "decision_tree",
+      "input": "nw_15",
+      "rows": 2600,
+      "macro_f1": 0.8433481748871392,
+      "true_Masked": 2167,
+      "true_SDC": 104,
+      "true_DUE": 329,
+      "recall_DUE": 0.878419452887538,
+      "DUE_as_Masked": 32,
+      "DUE_as_SDC": 8,
+      "SDC_as_Masked": 2,
+      "SDC_as_DUE": 9,
+      "missing_true_classes": [],
+      "confusion_matrix": [
+        [
+          2018,
+          27,
+          122
+        ],
+        [
+          2,
+          93,
+          9
+        ],
+        [
+          32,
+          8,
+          289
+        ]
+      ]
+    },
+    {
+      "program": "pathfinder",
+      "model": "random_forest",
+      "input": "all",
+      "rows": 7800,
+      "macro_f1": 0.7794022685655189,
+      "true_Masked": 5482,
+      "true_SDC": 672,
+      "true_DUE": 1646,
+      "recall_DUE": 0.9125151883353585,
+      "DUE_as_Masked": 73,
+      "DUE_as_SDC": 71,
+      "SDC_as_Masked": 98,
+      "SDC_as_DUE": 43,
+      "missing_true_classes": [],
+      "confusion_matrix": [
+        [
+          4616,
+          545,
+          321
+        ],
+        [
+          98,
+          531,
+          43
+        ],
+        [
+          73,
+          71,
+          1502
+        ]
+      ]
+    },
+    {
+      "program": "pathfinder",
+      "model": "random_forest",
+      "input": "pathfinder_13",
+      "rows": 2600,
+      "macro_f1": 0.6835547411579492,
+      "true_Masked": 2001,
+      "true_SDC": 97,
+      "true_DUE": 502,
+      "recall_DUE": 0.9402390438247012,
+      "DUE_as_Masked": 17,
+      "DUE_as_SDC": 13,
+      "SDC_as_Masked": 25,
+      "SDC_as_DUE": 1,
+      "missing_true_classes": [],
+      "confusion_matrix": [
+        [
+          1604,
+          263,
+          134
+        ],
+        [
+          25,
+          71,
+          1
+        ],
+        [
+          17,
+          13,
+          472
+        ]
+      ]
+    },
+    {
+      "program": "pathfinder",
+      "model": "random_forest",
+      "input": "pathfinder_14",
+      "rows": 2600,
+      "macro_f1": 0.7777179613371937,
+      "true_Masked": 1780,
+      "true_SDC": 232,
+      "true_DUE": 588,
+      "recall_DUE": 0.9030612244897959,
+      "DUE_as_Masked": 29,
+      "DUE_as_SDC": 28,
+      "SDC_as_Masked": 37,
+      "SDC_as_DUE": 13,
+      "missing_true_classes": [],
+      "confusion_matrix": [
+        [
+          1491,
+          186,
+          103
+        ],
+        [
+          37,
+          182,
+          13
+        ],
+        [
+          29,
+          28,
+          531
+        ]
+      ]
+    },
+    {
+      "program": "pathfinder",
+      "model": "random_forest",
+      "input": "pathfinder_15",
+      "rows": 2600,
+      "macro_f1": 0.8415966758968905,
+      "true_Masked": 1701,
+      "true_SDC": 343,
+      "true_DUE": 556,
+      "recall_DUE": 0.8974820143884892,
+      "DUE_as_Masked": 27,
+      "DUE_as_SDC": 30,
+      "SDC_as_Masked": 36,
+      "SDC_as_DUE": 29,
+      "missing_true_classes": [],
+      "confusion_matrix": [
+        [
+          1521,
+          96,
+          84
+        ],
+        [
+          36,
+          278,
+          29
+        ],
+        [
+          27,
+          30,
+          499
+        ]
+      ]
+    }
+  ]
+}

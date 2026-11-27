@@ -1,0 +1,57 @@
+{
+  "program": "pathfinder",
+  "fit_on": "train only",
+  "test_accessed": false,
+  "feature_count": 63,
+  "train": {
+    "path": "datasets\\splits\\pathfinder\\train.csv",
+    "sha256": "7d7d19f43025b713a191bf4073a8698ba052e8ce1257a81d4188e58f5b682cfb",
+    "rows": 31200,
+    "inputs": [
+      "pathfinder_1",
+      "pathfinder_10",
+      "pathfinder_11",
+      "pathfinder_12",
+      "pathfinder_2",
+      "pathfinder_3",
+      "pathfinder_4",
+      "pathfinder_5",
+      "pathfinder_6",
+      "pathfinder_7",
+      "pathfinder_8",
+      "pathfinder_9"
+    ],
+    "labels": {
+      "Masked": 21596,
+      "SDC": 2939,
+      "DUE": 6665
+    },
+    "matrix_shape": [
+      31200,
+      63
+    ]
+  },
+  "validation": {
+    "path": "datasets\\splits\\pathfinder\\validation.csv",
+    "sha256": "4d1f55828ee91c70925013079034d683b3f1735e1a21415fb78707f2d74fd3e2",
+    "rows": 7800,
+    "inputs": [
+      "pathfinder_13",
+      "pathfinder_14",
+      "pathfinder_15"
+    ],
+    "labels": {
+      "Masked": 5482,
+      "SDC": 672,
+      "DUE": 1646
+    },
+    "matrix_shape": [
+      7800,
+      63
+    ],
+    "unseen_categories": {
+      "kernel_name": 0,
+      "instruction_site": 0
+    }
+  }
+}

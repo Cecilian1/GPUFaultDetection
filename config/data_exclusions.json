@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "exclusions": [
+    {
+      "program": "lud",
+      "status": "temporarily_excluded",
+      "effective_date": "2026-11-14",
+      "scope": [
+        "input_sensitivity_analysis",
+        "model_training",
+        "validation",
+        "testing",
+        "aggregate_metrics"
+      ],
+      "reason": "The released lud labels do not match the paper's three-class statistics. The author confirmed that the released lud data are incorrect and that the special DUE-to-Masked remapping is obsolete code.",
+      "reentry_condition": "Include lud only after a new fault-injection campaign produces auditable Masked, SDC, and DUE labels under a documented environment and labeling protocol.",
+      "raw_data_policy": "Preserve the original released files unchanged for provenance."
+    }
+  ]
+}

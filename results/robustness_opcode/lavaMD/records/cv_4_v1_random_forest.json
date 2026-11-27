@@ -1,0 +1,400 @@
+{
+  "signature": "dbb85d1e78e3bad51f4134c6053e27fa1ae0729d78e580e324b906ad91e5ff44",
+  "program": "lavaMD",
+  "stage": "cv",
+  "fold": 4,
+  "variant": "v1",
+  "model": "random_forest",
+  "fit_inputs": [
+    "lavaMD_1",
+    "lavaMD_10",
+    "lavaMD_11",
+    "lavaMD_2",
+    "lavaMD_3",
+    "lavaMD_5",
+    "lavaMD_6",
+    "lavaMD_7",
+    "lavaMD_9"
+  ],
+  "eval_inputs": [
+    "lavaMD_4",
+    "lavaMD_8",
+    "lavaMD_12"
+  ],
+  "fit_rows": 23400,
+  "feature_count": 193,
+  "categorical_columns": [
+    "kernel_name",
+    "instruction_site"
+  ],
+  "feature_names": [
+    "kernel_name_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0x0",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0x100",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0x1000",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0x1010",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0x1020",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0x1030",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0x1040",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0x1050",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0x1060",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0x1070",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0x1080",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0x1090",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0x10a0",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0x10b0",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0x10c0",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0x10d0",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0x10e0",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0x11f0",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0x1200",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0x1210",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0x1220",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0x1240",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0x1250",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0x1260",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0x1270",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0x1280",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0x1290",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0x12a0",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0x12b0",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0x12c0",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0x12d0",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0x12e0",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0x12f0",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0x130",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0x1300",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0x1310",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0x1320",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0x1330",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0x1340",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0x1350",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0x1360",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0x1370",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0x1380",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0x1390",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0x13a0",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0x13b0",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0x13c0",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0x13d0",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0x13e0",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0x13f0",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0x1400",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0x1410",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0x1420",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0x1430",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0x1440",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0x1450",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0x1460",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0x1470",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0x1480",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0x1490",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0x14a0",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0x150",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0x15a0",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0x15b0",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0x15c0",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0x15d0",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0x15f0",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0x160",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0x1600",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0x1610",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0x1620",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0x1630",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0x1640",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0x1650",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0x1660",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0x1670",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0x1690",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0x16b0",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0x170",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0x1740",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0x1750",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0x1770",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0x180",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0x1a0",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0x1b0",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0x1d0",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0x1f0",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0x20",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0x200",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0x210",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0x220",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0x230",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0x240",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0x250",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0x260",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0x270",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0x280",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0x40",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0x4f0",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0x520",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0x530",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0x540",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0x560",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0x570",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0x580",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0x590",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0x5a0",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0x5b0",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0x5c0",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0x5d0",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0x5e0",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0x5f0",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0x600",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0x610",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0x620",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0x630",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0x640",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0x650",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0x660",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0x670",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0x690",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0x6c0",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0x6d0",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0x6f0",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0x70",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0x700",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0x710",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0x720",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0x730",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0x740",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0x750",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0x770",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0x780",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0x7a0",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0x7c0",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0x7e0",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0x80",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0x800",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0x810",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0x820",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0x830",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0x840",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0x850",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0x860",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0x870",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0x880",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0x890",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0x8a0",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0x8b0",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0x8c0",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0x8e0",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0x90",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0xa0",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0xb0",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0xd0",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0xde0",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0xe0",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0xe30",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0xe40",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0xe50",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0xe60",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0xe70",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0xe80",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0xe90",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0xea0",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0xeb0",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0xec0",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0xed0",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0xee0",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0xef0",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0xf10",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0xf20",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0xf30",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0xf40",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0xf50",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0xf60",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0xf70",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0xf80",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0xf90",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0xfa0",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0xfb0",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0xfc0",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0xfd0",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0xfe0",
+    "instruction_site_kernel_gpu_cuda(par_str,dim_str,box_str*,FOUR_VECTOR*,double*,FOUR_VECTOR*)|0xff0",
+    "kernel_index",
+    "instID",
+    "regNo",
+    "fip_pos",
+    "flip_0_to_1",
+    "blockID",
+    "blockTID"
+  ],
+  "fit_seconds": 1.1773956999968505,
+  "metrics": {
+    "rows": 7800,
+    "accuracy": 0.7433333333333333,
+    "macro_f1": 0.7157963683423091,
+    "balanced_accuracy": 0.7408408337584328,
+    "per_class": {
+      "Masked": {
+        "precision": 0.927136431784108,
+        "recall": 0.7636453445295135,
+        "f1": 0.8374864572047671,
+        "support": 4049
+      },
+      "SDC": {
+        "precision": 0.48662420382165605,
+        "recall": 0.7686116700201208,
+        "f1": 0.5959438377535101,
+        "support": 1491
+      },
+      "DUE": {
+        "precision": 0.7393364928909952,
+        "recall": 0.6902654867256637,
+        "f1": 0.7139588100686499,
+        "support": 2260
+      }
+    },
+    "confusion_matrix": [
+      [
+        3092,
+        620,
+        337
+      ],
+      [
+        132,
+        1146,
+        213
+      ],
+      [
+        111,
+        589,
+        1560
+      ]
+    ]
+  },
+  "per_input": {
+    "lavaMD_4": {
+      "rows": 2600,
+      "accuracy": 0.76,
+      "macro_f1": 0.7494748192475847,
+      "balanced_accuracy": 0.7757843261376451,
+      "per_class": {
+        "Masked": {
+          "precision": 0.9037800687285223,
+          "recall": 0.7285318559556787,
+          "f1": 0.8067484662576687,
+          "support": 1444
+        },
+        "SDC": {
+          "precision": 0.5679442508710801,
+          "recall": 0.797716150081566,
+          "f1": 0.6635006784260515,
+          "support": 613
+        },
+        "DUE": {
+          "precision": 0.7565217391304347,
+          "recall": 0.8011049723756906,
+          "f1": 0.778175313059034,
+          "support": 543
+        }
+      },
+      "confusion_matrix": [
+        [
+          1052,
+          313,
+          79
+        ],
+        [
+          63,
+          489,
+          61
+        ],
+        [
+          49,
+          59,
+          435
+        ]
+      ]
+    },
+    "lavaMD_8": {
+      "rows": 2600,
+      "accuracy": 0.693076923076923,
+      "macro_f1": 0.6480711492106884,
+      "balanced_accuracy": 0.6774516020251085,
+      "per_class": {
+        "Masked": {
+          "precision": 0.935871743486974,
+          "recall": 0.7245927075252133,
+          "f1": 0.8167905553126367,
+          "support": 1289
+        },
+        "SDC": {
+          "precision": 0.3685064935064935,
+          "recall": 0.6358543417366946,
+          "f1": 0.46659815005138744,
+          "support": 357
+        },
+        "DUE": {
+          "precision": 0.6501014198782962,
+          "recall": 0.6719077568134172,
+          "f1": 0.6608247422680412,
+          "support": 954
+        }
+      },
+      "confusion_matrix": [
+        [
+          934,
+          118,
+          237
+        ],
+        [
+          22,
+          227,
+          108
+        ],
+        [
+          42,
+          271,
+          641
+        ]
+      ]
+    },
+    "lavaMD_12": {
+      "rows": 2600,
+      "accuracy": 0.7769230769230769,
+      "macro_f1": 0.747080002303901,
+      "balanced_accuracy": 0.7666998544515279,
+      "per_class": {
+        "Masked": {
+          "precision": 0.9428815004262575,
+          "recall": 0.8404255319148937,
+          "f1": 0.8887103254319003,
+          "support": 1316
+        },
+        "SDC": {
+          "precision": 0.489749430523918,
+          "recall": 0.8253358925143954,
+          "f1": 0.6147248034310222,
+          "support": 521
+        },
+        "DUE": {
+          "precision": 0.8816029143897997,
+          "recall": 0.6343381389252949,
+          "f1": 0.7378048780487805,
+          "support": 763
+        }
+      },
+      "confusion_matrix": [
+        [
+          1106,
+          189,
+          21
+        ],
+        [
+          47,
+          430,
+          44
+        ],
+        [
+          20,
+          259,
+          484
+        ]
+      ]
+    }
+  }
+}

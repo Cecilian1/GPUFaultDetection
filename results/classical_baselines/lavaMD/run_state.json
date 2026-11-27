@@ -1,0 +1,12 @@
+{
+  "program": "lavaMD",
+  "status": "complete",
+  "run_identity": "b24c5f508ce878314eb43ea00a8baee18a3e668c2e33c4990106a2cf6537055c",
+  "completed_models": [
+    "linear_svm",
+    "decision_tree",
+    "random_forest",
+    "adaboost"
+  ],
+  "selected_model": "decision_tree"
+}

@@ -1,0 +1,49 @@
+{
+  "program": "atax",
+  "fit_on": "train only",
+  "test_accessed": false,
+  "feature_count": 176,
+  "train": {
+    "path": "datasets\\splits\\atax\\train.csv",
+    "sha256": "787a1b1dc245bf266b2661a48321d5967b0a2d36137441086d82f14557a86723",
+    "rows": 31200,
+    "inputs": [
+      "atax_1",
+      "atax_10",
+      "atax_11",
+      "atax_12",
+      "atax_2",
+      "atax_3",
+      "atax_4",
+      "atax_5",
+      "atax_6",
+      "atax_7",
+      "atax_8",
+      "atax_9"
+    ],
+    "matrix_shape": [
+      31200,
+      176
+    ]
+  },
+  "validation": {
+    "path": "datasets\\splits\\atax\\validation.csv",
+    "sha256": "33657e7e6d463ca74ac1e6708001dcbadd16ae9ff02e15fde5299be421426e1f",
+    "rows": 7800,
+    "inputs": [
+      "atax_13",
+      "atax_14",
+      "atax_15"
+    ],
+    "matrix_shape": [
+      7800,
+      176
+    ],
+    "unseen_categories": {
+      "kernel_name": 0,
+      "instruction_site": 0,
+      "opcode_family": 0,
+      "opcode": 0
+    }
+  }
+}

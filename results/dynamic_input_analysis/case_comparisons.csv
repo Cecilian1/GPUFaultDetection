@@ -1,0 +1,7 @@
+﻿program,kernel_name,pcOffset,opcode,input,dynamic_instruction_count_at_site,dynamic_instruction_total,executed_static_sites,rate_Masked,rate_SDC,rate_DUE,site_fault_label_counts,shared_setting_label_counts
+2mm,"mm2_kernel1(int,int,int,int,float,float,float*,float*,float*)",0x470,FFMA,2mm_12,8388608,1089470464,171,0.2746153846153846,0.2976923076923077,0.4276923076923077,"{""Masked"": 2, ""SDC"": 1, ""DUE"": 16}","{""Masked"": 0, ""SDC"": 1, ""DUE"": 4}"
+2mm,"mm2_kernel1(int,int,int,int,float,float,float*,float*,float*)",0x470,FFMA,2mm_15,8388608,1089470464,171,0.2876923076923077,0.6019230769230769,0.11038461538461539,"{""Masked"": 1, ""SDC"": 16, ""DUE"": 0}","{""Masked"": 0, ""SDC"": 7, ""DUE"": 0}"
+atax,"atax_kernel1(int,int,float*,float*,float*)",0x300,IADD3,atax_1,2048,61009920,150,0.8215384615384616,0.03884615384615384,0.1396153846153846,"{""Masked"": 17, ""SDC"": 0, ""DUE"": 4}","{""Masked"": 3, ""SDC"": 0, ""DUE"": 2}"
+atax,"atax_kernel1(int,int,float*,float*,float*)",0x300,IADD3,atax_8,4096,7944192,150,0.0,0.7034615384615385,0.29653846153846153,"{""Masked"": 0, ""SDC"": 21, ""DUE"": 0}","{""Masked"": 0, ""SDC"": 8, ""DUE"": 0}"
+mvt,"mvt_kernel1(int,float*,float*,float*)",0x170,MOV,mvt_1,1024,1351680,150,0.791923076923077,0.06307692307692307,0.145,"{""Masked"": 17, ""SDC"": 0, ""DUE"": 0}","{""Masked"": 7, ""SDC"": 0, ""DUE"": 0}"
+mvt,"mvt_kernel1(int,float*,float*,float*)",0x170,MOV,mvt_6,8192,60358656,150,0.0,0.6138461538461538,0.3861538461538462,"{""Masked"": 0, ""SDC"": 17, ""DUE"": 0}","{""Masked"": 0, ""SDC"": 6, ""DUE"": 0}"

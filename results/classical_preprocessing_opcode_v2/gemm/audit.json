@@ -1,0 +1,49 @@
+{
+  "program": "gemm",
+  "fit_on": "train only",
+  "test_accessed": false,
+  "feature_count": 202,
+  "train": {
+    "path": "datasets\\splits\\gemm\\train.csv",
+    "sha256": "b80888fe86cdb23ca19514280162051afa99b292a36acb64c806fecced6ef522",
+    "rows": 31200,
+    "inputs": [
+      "gemm_1",
+      "gemm_10",
+      "gemm_11",
+      "gemm_12",
+      "gemm_2",
+      "gemm_3",
+      "gemm_4",
+      "gemm_5",
+      "gemm_6",
+      "gemm_7",
+      "gemm_8",
+      "gemm_9"
+    ],
+    "matrix_shape": [
+      31200,
+      202
+    ]
+  },
+  "validation": {
+    "path": "datasets\\splits\\gemm\\validation.csv",
+    "sha256": "a276b9f394edf11698c6bd56416ad0d664c6f7e70a6ce852b86c80b5e2cee6d5",
+    "rows": 7800,
+    "inputs": [
+      "gemm_13",
+      "gemm_14",
+      "gemm_15"
+    ],
+    "matrix_shape": [
+      7800,
+      202
+    ],
+    "unseen_categories": {
+      "kernel_name": 0,
+      "instruction_site": 0,
+      "opcode_family": 0,
+      "opcode": 0
+    }
+  }
+}

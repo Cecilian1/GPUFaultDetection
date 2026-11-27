@@ -1,0 +1,122 @@
+[
+  {
+    "program": "2mm",
+    "kernel_name": "mm2_kernel1(int,int,int,int,float,float,float*,float*,float*)",
+    "pcOffset": "0x470",
+    "opcode": "FFMA",
+    "inputs": {
+      "2mm_12": {
+        "site_rows": 19,
+        "site_labels": {
+          "Masked": 2,
+          "SDC": 1,
+          "DUE": 16
+        },
+        "shared_setting_rows": 5,
+        "shared_setting_labels": {
+          "Masked": 0,
+          "SDC": 1,
+          "DUE": 4
+        },
+        "fault_free_dynamic_instruction_count": 8388608
+      },
+      "2mm_15": {
+        "site_rows": 17,
+        "site_labels": {
+          "Masked": 1,
+          "SDC": 16,
+          "DUE": 0
+        },
+        "shared_setting_rows": 7,
+        "shared_setting_labels": {
+          "Masked": 0,
+          "SDC": 7,
+          "DUE": 0
+        },
+        "fault_free_dynamic_instruction_count": 8388608
+      }
+    },
+    "shared_register_bit_direction_groups": 5,
+    "comparison_note": "same static site and some matching register/bit/direction settings; injection trials and thread/timing are not paired"
+  },
+  {
+    "program": "atax",
+    "kernel_name": "atax_kernel1(int,int,float*,float*,float*)",
+    "pcOffset": "0x300",
+    "opcode": "IADD3",
+    "inputs": {
+      "atax_1": {
+        "site_rows": 21,
+        "site_labels": {
+          "Masked": 17,
+          "SDC": 0,
+          "DUE": 4
+        },
+        "shared_setting_rows": 5,
+        "shared_setting_labels": {
+          "Masked": 3,
+          "SDC": 0,
+          "DUE": 2
+        },
+        "fault_free_dynamic_instruction_count": 2048
+      },
+      "atax_8": {
+        "site_rows": 21,
+        "site_labels": {
+          "Masked": 0,
+          "SDC": 21,
+          "DUE": 0
+        },
+        "shared_setting_rows": 8,
+        "shared_setting_labels": {
+          "Masked": 0,
+          "SDC": 8,
+          "DUE": 0
+        },
+        "fault_free_dynamic_instruction_count": 4096
+      }
+    },
+    "shared_register_bit_direction_groups": 5,
+    "comparison_note": "same static site and some matching register/bit/direction settings; injection trials and thread/timing are not paired"
+  },
+  {
+    "program": "mvt",
+    "kernel_name": "mvt_kernel1(int,float*,float*,float*)",
+    "pcOffset": "0x170",
+    "opcode": "MOV",
+    "inputs": {
+      "mvt_1": {
+        "site_rows": 17,
+        "site_labels": {
+          "Masked": 17,
+          "SDC": 0,
+          "DUE": 0
+        },
+        "shared_setting_rows": 7,
+        "shared_setting_labels": {
+          "Masked": 7,
+          "SDC": 0,
+          "DUE": 0
+        },
+        "fault_free_dynamic_instruction_count": 1024
+      },
+      "mvt_6": {
+        "site_rows": 17,
+        "site_labels": {
+          "Masked": 0,
+          "SDC": 17,
+          "DUE": 0
+        },
+        "shared_setting_rows": 6,
+        "shared_setting_labels": {
+          "Masked": 0,
+          "SDC": 6,
+          "DUE": 0
+        },
+        "fault_free_dynamic_instruction_count": 8192
+      }
+    },
+    "shared_register_bit_direction_groups": 4,
+    "comparison_note": "same static site and some matching register/bit/direction settings; injection trials and thread/timing are not paired"
+  }
+]

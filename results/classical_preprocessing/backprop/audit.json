@@ -1,0 +1,57 @@
+{
+  "program": "backprop",
+  "fit_on": "train only",
+  "test_accessed": false,
+  "feature_count": 147,
+  "train": {
+    "path": "datasets\\splits\\backprop\\train.csv",
+    "sha256": "5042dd4970a60244d3822b8df027854ae27ed03db7384d0bd5dd6f5f7476b75b",
+    "rows": 31200,
+    "inputs": [
+      "backprop_1",
+      "backprop_10",
+      "backprop_11",
+      "backprop_12",
+      "backprop_2",
+      "backprop_3",
+      "backprop_4",
+      "backprop_5",
+      "backprop_6",
+      "backprop_7",
+      "backprop_8",
+      "backprop_9"
+    ],
+    "labels": {
+      "Masked": 22244,
+      "SDC": 2413,
+      "DUE": 6543
+    },
+    "matrix_shape": [
+      31200,
+      147
+    ]
+  },
+  "validation": {
+    "path": "datasets\\splits\\backprop\\validation.csv",
+    "sha256": "c85bc2625a33dfdb380bf211c73b6f0095d10e36160c84c849756e00e31e89cc",
+    "rows": 7800,
+    "inputs": [
+      "backprop_13",
+      "backprop_14",
+      "backprop_15"
+    ],
+    "labels": {
+      "Masked": 5614,
+      "SDC": 669,
+      "DUE": 1517
+    },
+    "matrix_shape": [
+      7800,
+      147
+    ],
+    "unseen_categories": {
+      "kernel_name": 0,
+      "instruction_site": 0
+    }
+  }
+}

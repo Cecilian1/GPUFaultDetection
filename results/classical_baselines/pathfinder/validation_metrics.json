@@ -1,0 +1,275 @@
+{
+  "program": "pathfinder",
+  "policy": "train inputs only for fitting; pooled validation macro-F1 for selection; test not accessed",
+  "selection_metric": "pooled_validation_macro_f1",
+  "tie_break_order": [
+    "linear_svm",
+    "decision_tree",
+    "random_forest",
+    "adaboost"
+  ],
+  "selected_model": "random_forest",
+  "selected_macro_f1": 0.7794022685655189,
+  "train_inputs": [
+    "pathfinder_1",
+    "pathfinder_10",
+    "pathfinder_11",
+    "pathfinder_12",
+    "pathfinder_2",
+    "pathfinder_3",
+    "pathfinder_4",
+    "pathfinder_5",
+    "pathfinder_6",
+    "pathfinder_7",
+    "pathfinder_8",
+    "pathfinder_9"
+  ],
+  "validation_inputs": [
+    "pathfinder_13",
+    "pathfinder_14",
+    "pathfinder_15"
+  ],
+  "train_rows": 31200,
+  "validation_rows": 7800,
+  "feature_count": 63,
+  "train_sha256": "7d7d19f43025b713a191bf4073a8698ba052e8ce1257a81d4188e58f5b682cfb",
+  "validation_sha256": "4d1f55828ee91c70925013079034d683b3f1735e1a21415fb78707f2d74fd3e2",
+  "preprocessor_sha256": "66707c08cd66d7117ec4ab91c2fd7c8acbea9788c93536df6220ca0ab507b8f2",
+  "sklearn_version": "1.9.1",
+  "checkpoint_version": 1,
+  "restored_models": [],
+  "models": {
+    "linear_svm": {
+      "rows": 7800,
+      "accuracy": 0.7821794871794872,
+      "macro_f1": 0.6927300806480758,
+      "balanced_accuracy": 0.7619029660833019,
+      "per_class": {
+        "Masked": {
+          "precision": 0.9336164506034869,
+          "recall": 0.7619481940897482,
+          "f1": 0.8390920048212134,
+          "support": 5482
+        },
+        "SDC": {
+          "precision": 0.3569530558015943,
+          "recall": 0.5997023809523809,
+          "f1": 0.44752915047196,
+          "support": 672
+        },
+        "DUE": {
+          "precision": 0.6923076923076923,
+          "recall": 0.9240583232077765,
+          "f1": 0.7915690866510539,
+          "support": 1646
+        }
+      },
+      "confusion_matrix": [
+        [
+          4177,
+          670,
+          635
+        ],
+        [
+          228,
+          403,
+          41
+        ],
+        [
+          69,
+          56,
+          1521
+        ]
+      ],
+      "fit_seconds": 0.15624619997106493,
+      "parameters": {
+        "C": 1.0,
+        "class_weight": "balanced",
+        "dual": false,
+        "fit_intercept": true,
+        "intercept_scaling": 1,
+        "loss": "squared_hinge",
+        "max_iter": 10000,
+        "multi_class": "ovr",
+        "penalty": "l2",
+        "random_state": 42,
+        "tol": 0.0001,
+        "verbose": 0
+      }
+    },
+    "decision_tree": {
+      "rows": 7800,
+      "accuracy": 0.8270512820512821,
+      "macro_f1": 0.7462791170104257,
+      "balanced_accuracy": 0.816190830226991,
+      "per_class": {
+        "Masked": {
+          "precision": 0.9523305084745762,
+          "recall": 0.8199562203575338,
+          "f1": 0.8811997647520095,
+          "support": 5482
+        },
+        "SDC": {
+          "precision": 0.3952569169960474,
+          "recall": 0.7440476190476191,
+          "f1": 0.5162622612287042,
+          "support": 672
+        },
+        "DUE": {
+          "precision": 0.8022038567493113,
+          "recall": 0.8845686512758202,
+          "f1": 0.8413753250505634,
+          "support": 1646
+        }
+      },
+      "confusion_matrix": [
+        [
+          4495,
+          672,
+          315
+        ],
+        [
+          128,
+          500,
+          44
+        ],
+        [
+          97,
+          93,
+          1456
+        ]
+      ],
+      "fit_seconds": 0.40982949995668605,
+      "parameters": {
+        "ccp_alpha": 0.0,
+        "class_weight": "balanced",
+        "criterion": "gini",
+        "max_depth": null,
+        "max_features": null,
+        "max_leaf_nodes": null,
+        "min_impurity_decrease": 0.0,
+        "min_samples_leaf": 5,
+        "min_samples_split": 2,
+        "min_weight_fraction_leaf": 0.0,
+        "monotonic_cst": null,
+        "random_state": 42,
+        "splitter": "best"
+      }
+    },
+    "random_forest": {
+      "rows": 7800,
+      "accuracy": 0.8524358974358974,
+      "macro_f1": 0.7794022685655189,
+      "balanced_accuracy": 0.8482407388438443,
+      "per_class": {
+        "Masked": {
+          "precision": 0.9642782536035095,
+          "recall": 0.8420284567676031,
+          "f1": 0.8990164572986659,
+          "support": 5482
+        },
+        "SDC": {
+          "precision": 0.4629468177855275,
+          "recall": 0.7901785714285714,
+          "f1": 0.5838372732270478,
+          "support": 672
+        },
+        "DUE": {
+          "precision": 0.804930332261522,
+          "recall": 0.9125151883353585,
+          "f1": 0.8553530751708428,
+          "support": 1646
+        }
+      },
+      "confusion_matrix": [
+        [
+          4616,
+          545,
+          321
+        ],
+        [
+          98,
+          531,
+          43
+        ],
+        [
+          73,
+          71,
+          1502
+        ]
+      ],
+      "fit_seconds": 2.754369999980554,
+      "parameters": {
+        "bootstrap": true,
+        "ccp_alpha": 0.0,
+        "class_weight": "balanced_subsample",
+        "criterion": "gini",
+        "max_depth": null,
+        "max_features": "sqrt",
+        "max_leaf_nodes": null,
+        "max_samples": null,
+        "min_impurity_decrease": 0.0,
+        "min_samples_leaf": 5,
+        "min_samples_split": 2,
+        "min_weight_fraction_leaf": 0.0,
+        "monotonic_cst": null,
+        "n_estimators": 100,
+        "n_jobs": 4,
+        "oob_score": false,
+        "random_state": 42,
+        "verbose": 0,
+        "warm_start": false
+      }
+    },
+    "adaboost": {
+      "rows": 7800,
+      "accuracy": 0.7028205128205128,
+      "macro_f1": 0.27515936354966625,
+      "balanced_accuracy": 0.3333333333333333,
+      "per_class": {
+        "Masked": {
+          "precision": 0.7028205128205128,
+          "recall": 1.0,
+          "f1": 0.8254780906489987,
+          "support": 5482
+        },
+        "SDC": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 672
+        },
+        "DUE": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 1646
+        }
+      },
+      "confusion_matrix": [
+        [
+          5482,
+          0,
+          0
+        ],
+        [
+          672,
+          0,
+          0
+        ],
+        [
+          1646,
+          0,
+          0
+        ]
+      ],
+      "fit_seconds": 1.2040514000109397,
+      "parameters": {
+        "estimator": null,
+        "learning_rate": 0.5,
+        "n_estimators": 100,
+        "random_state": 42
+      }
+    }
+  }
+}
