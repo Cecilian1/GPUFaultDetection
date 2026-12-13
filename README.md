@@ -1,116 +1,119 @@
-# 多输入 GPU 程序软错误弹性分析与预测
+# GPUFaultDetection
 
-本项目对应毕业设计任务书，研究同一 GPU 程序在不同输入下的 Masked、SDC、DUE 结果分布及未见输入预测。第一阶段优先复用 Sera-DI，暂不开展本地大规模故障注入。
+面向多输入GPU程序的软错误结果预测研究。使用公开Sera-DI数据，预测Masked、SDC、DUE；当前结果主要是输入留出的开发验证，不是论文原始分数的直接复现。
 
-## 已有成果
+## 安装与首次检查
 
-- `external/Sera-DI/`：下载的上游公开代码，未修改。
-- `datasets/datasets/`：公开数据解压目录，覆盖 12 个基准程序。
-- `scripts/inspect_environment.py`：记录环境及上游代码版本。
-- `scripts/explore_data.py`：按程序、原始文件、输入统计三分类分布及 Wilson 95% 区间，检查标签、空值、重复记录和跨文件输入交集。
-- `results/`：真实运行输出。
-- `notes/`：研究方案、核验记录和汇报材料。
-
-## 复现步骤
-
-在项目根目录打开终端，依次运行：
+目前运行验证Windows、Python 3.12、NVIDIA CUDA；依赖锁同时覆盖Linux x86_64，尚未实测Linux GPU。项目只使用根目录`.venv`，依赖统一在`pyproject.toml`与`uv.lock`。环境安装/更新由用户手动执行。
 
 ```powershell
 uv sync --locked
-.\.venv\Scripts\python.exe scripts/inspect_environment.py
-.\.venv\Scripts\python.exe -m unittest discover -s tests -v
-.\.venv\Scripts\python.exe scripts/explore_data.py --root datasets --out results/data_audit
-.\.venv\Scripts\python.exe scripts/create_input_splits.py
+.\.venv\Scripts\python.exe main.py doctor --cuda
+.\.venv\Scripts\python.exe main.py test
 ```
 
-上述数据分析与划分脚本仅依赖 Python 标准库；`uv sync --locked` 用于建立与锁文件一致的项目环境。环境记录脚本会尝试检测现有 PyTorch，并记录当前解释器、依赖版本、上游 commit 和关键配置的哈希。当前快照在 `results/environment.json`，安装依赖前的历史快照在 `results/environment_initial_2026-11-13.json`，完整口径见 `notes/reproducibility.md`。当前虚拟环境未安装 PyTorch，图模型阶段需单独配置并再次记录环境。
+CPU可去掉doctor的`--cuda`，实验选择`--device cpu`。PyTorch首次下载较大。无需激活环境，所有命令从项目根目录执行。
 
-查看 `results/data_audit/label_distribution.csv` 获取各输入分布，查看 `audit.json` 获取原始数据核验结果。CSV 可在 Excel 中打开。原始 train/val/test 文件分开统计，避免混合采样造成误读。
+## 数据与已有结果
 
-固定的未见输入划分定义在 `config/input_split.json`：`dataset_train.csv` 的输入 1—12 用于训练、13—15 用于验证，`dataset_test_cleaned.csv` 的输入 16—30 作为冻结测试集。运行划分脚本后，可直接使用 `datasets/splits/{program}/train.csv`、`validation.csv` 和 `test.csv`。核验结果写入 `results/input_split_audit.json`。测试集不能用于调参或模型选择；`dataset_val_cleaned.csv` 不参与主实验划分。
-
-`lud` 当前不参与主实验。论文中的三分类统计与公开 CSV 不一致，且作者确认公开数据有误。排除规则和重新纳入条件记录在 `config/data_exclusions.json`。原始 `datasets/datasets/lud/` 保留不变，待故障注入平台搭建完成后重新采集。
-
-## 经典基线的特征预处理
-
-在项目根目录运行：
+从[Sera-DI上游](https://github.com/Yflyfly/Sera-DI)提供的[数据链接](https://drive.google.com/file/d/1ar3go8fFTCCM8Q9HqIi4fuheWef4yNcL/view)取得`Sera-DI.zip`，导入时自动校验冻结哈希。
 
 ```powershell
-uv sync --locked
-uv run --locked python scripts/prepare_classical_features.py --program all
+.\.venv\Scripts\python.exe main.py data import --archive "D:\downloads\Sera-DI.zip"
+.\.venv\Scripts\python.exe main.py data split --allow-final-test
+.\.venv\Scripts\python.exe main.py prepare
+.\.venv\Scripts\python.exe main.py audit --metrics
 ```
 
-如只检查一个程序，将 `all` 改为 `2mm` 等 `config/input_split.json` 中的名称。此步骤需要 pandas、NumPy、SciPy、scikit-learn 和 joblib，已写入 `pyproject.toml` 与 `uv.lock`；不需要 GPU 或 PyTorch。
+已存在的数据、划分和图只做校验；prepare不会重训已有Word2Vec。输入1—12训练、13—15开发验证、16—30最终测试，排除lud。首次split的显式参数仅允许生成冻结测试文件，不进行测试选模。早期经典实验曾查看16—30，后续候选不能根据它们调参。
 
-脚本为每个程序单独读取 `datasets/splits/{program}/train.csv` 和 `validation.csv`，只用训练输入拟合类别编码器与数值缩放器。`input` 仅用于确认输入划分，`inject_result` 仅作为标签，两者都不会进入特征。`01` 表示 0→1，编码为 1；`10` 表示 1→0，编码为 0。`instID` 是数据中的注入指令编号，不等于 G-SEPM 的每线程动态指令总数。
+| 实验 | 状态 | 位置 |
+| --- | --- | --- |
+| 经典基线、冻结测试、四折特征对照 | 已完成历史结果 | `results/classical_*`、`results/robustness_opcode/` |
+| S/D | 66次完成 | `results/static_dual_flow/`、`results/input_aware_dual_flow/` |
+| 全程序画像G/M | 66次完成 | `results/global_count_comparison/` |
+| 第7周模块消融 | 165次完成 | `results/module_ablations/` |
+| 画像交换诊断 | 33个D模型×四条件完成 | `results/profile_diagnostics/` |
+| 执行规模scale | 66/66次完成并核验 | `results/candidates/scale/` |
+| 传播统计propagation | 66/66次完成并核验 | `results/candidates/propagation/` |
+| RDG方向rdg-direction | 99/99次完成并核验 | `results/candidates/rdg_direction/` |
+| 类别与位instruction-bit | 66/66次完成并核验 | `results/candidates/instruction_bit/` |
+| 完整组合combined | 待开展，共132次 | `results/candidates/combined/` |
+| A组四个real语义/消息组合 | 132/132次完成并只读核验，三个语义种子完成 | `results/candidates/semantic_message/real_global_init_v1/` |
 
-输出位于 `results/classical_preprocessing/`。每个程序都有 `preprocessor.joblib`、`feature_manifest.json` 和 `audit.json`，根目录的 `summary.json` 汇总行数、特征数和验证集未见指令地址数。后续树模型调用 `transform(features)` 使用未缩放的数值列，SVM 调用 `transform(features, scaled_numeric=True)` 使用训练集拟合的数值缩放。特征矩阵在训练时转换，不在此步重复保存。最终测试集此时不读取、不调参。
+A组本轮只运行`wd_real/wh_real/td_real/th_real`。D保持原局部两通道及初始门控；H改用完整程序归一化计数与故障上下文拼接投影，只在初始化接入，后续Q/K/V只读隐藏状态。T为4层静态Transformer，经MLM和对比学习后缓存70维向量。执行顺序、用户手动同步依赖、语义预训练、四条正式训练及核验命令见[A组执行指南](docs/semantic-message.md)。代码交付未执行真实check/smoke/train；本轮不实现mean、消融或最终测试，不能估计动态贡献增量。
 
-这组特征是基于现有注入记录的经典基线，受 G-SEPM 启发；尚未包含论文的指令类型、错误传播切片或共享内存特征，因此不能称为完整复现。
+2026-12-13训练后分析：四组中W-D六项主要分类指标均值最高；W-H/T-H总体Accuracy接近W-D，但Macro-F1、BA和SDC指标退步，atax收益与nw等程序损失相抵。T-D相对W-D在11程序Accuracy均下降，配对差−0.574个百分点，探索性95%区间[−0.841, −0.299]。完整结果、语义缓存尺度诊断和解释边界见[A组结果分析](notes/reports/semantic_message_real_results_2026-12-13.md)。本次只分析，没有重训或读取最终测试标签。
 
-### 指令 opcode 特征的独立版本
+当前方法对任务书的完成边界、与IASCM语义底座/图算子/故障编码/训练政策及评估设置的差异见[任务书与论文差距核对](notes/reports/taskbook_and_iascm_gap_2026-12-13.md)。H已包含全局画像初始注入，不能继续用旧D的局部门控差异概括H；尺度差异尚不能解释全部指标差距。
 
-`pc_extraction.txt` 的完整内核名和指令偏移可对应到训练、验证记录中的全部 420,000 行。下列命令先核验映射，再生成带有 opcode 和 opcode family 的独立预处理器：
+轻量Transformer替换指令语义编码的规模和收益边界见[可行性评估](notes/reference/transformer_encoder_feasibility.md)。该方向尚未实现或训练，不计入已完成配置和429次候选计划。
+
+全部已完成配置的六项分类指标、四折结果和效率见[模型指标总表](notes/reports/model_inventory_2026-12-10.md)，开发验证与历史冻结测试分别列示。
+
+轻量动态特征、节点拼接和小型Transformer的结论边界与复杂度评估见[专题分析](notes/reports/fusion_transformer_assessment_2026-12-12.md)，该专题未训练新模型。
+
+IASCM论文公式与公开代码的动态注入差异、当前D的间接注意力条件化及逐层调制的待验证方案见[机制核对](notes/reports/iascm_dynamic_injection_assessment_2026-12-12.md)。论文及公开代码默认图层数为1，逐层重复注入的收益尚未在本项目验证。
+
+以真实/训练平均画像匹配对照检验动态贡献、再分别验证条件消息和语义协同的下一轮设计见[动态贡献路线](notes/reports/iascm_dynamic_contribution_roadmap_2026-12-12.md)，该路线尚未实现或训练，不替代原429次计划。
+
+依据任务书补全的[语义与条件消息研究方案](notes/reports/semantic_message_feasibility_and_cost_2026-12-13.md)保留264/891/1683次后续研究设计及原测速附录；本次实现范围缩为其A组四个real版本，并将H更新为全局画像初始注入。后续mean/桥接/消融/覆盖实验仍未实现或训练，不计入旧429次计划。原完整组合132次保留。论文数值与实现差异见[论文差距说明](notes/reports/paper_gap_and_next_step_recommendation.md)。
+
+四项独立候选均已核验，主对照尚无稳定Accuracy改善证据。新增特征使用、覆盖、程序差异与解释边界见[综合原因分析](notes/reports/independent_candidates_cause_analysis.md)；冻结模型置零属于依赖性诊断，不替代从头训练的正式对照。
+
+整理前`results/candidate_*`仅为旧源码下的准备和check，保留作历史证据，不能算候选正式训练。新输出统一位于`results/candidates/`，支持任务的新输出位于`results/current/`；历史目录不覆盖。
+
+## 接下来运行候选
+
+统一入口`main.py`，不再使用五个独立启动脚本。先完成一个方法的检查、冒烟、正式训练与结果核验，再运行下一项。
 
 ```powershell
-uv run --locked python scripts/audit_instruction_mapping.py
-uv run --locked python scripts/prepare_opcode_features.py --program all
+.\.venv\Scripts\python.exe main.py run scale --stage check --program all --device cuda
+.\.venv\Scripts\python.exe main.py run scale --stage smoke --device cuda
+.\.venv\Scripts\python.exe main.py run scale --stage train --program all --device cuda
+.\.venv\Scripts\python.exe main.py analyze scale --program all
 ```
 
-结果在 `results/instruction_mapping_audit.json` 和 `results/classical_preprocessing_opcode_v2/`。这个独立目录只保存用训练输入拟合的预处理器，本身不含训练后的分类器。随后第 3—4 周的 `scripts/run_feature_robustness.py` 在输入 1—12 的四折及输入 13—15 上，独立训练并比较了 v1、v1+opcode 和去静态位置编码三组特征，结果见 `results/robustness_opcode/`；它没有更新原来的冻结 v1 模型，也没有读取 16—30 的最终测试标签。这里的 opcode 是反汇编助记符，不包含错误传播切片，因此仍不是完整 G-SEPM 特征集。字段口径详见 `notes/data_dictionary.md`。
+| 方法名 | 内容 | 正式次数 |
+| --- | --- | ---: |
+| `scale` | 执行规模：零标量/真实标量 | 66 |
+| `propagation` | 静态下游六维统计：零/真实 | 66 |
+| `rdg-direction` | 原向/反向/双向RDG | 99 |
+| `instruction-bit` | 类别及类别×翻转位：零/真实 | 66 |
+| `combined` | 三特征整体组合和三个方向，含同结构零对照 | 132 |
 
-### 输入敏感性分析
+其余方法只替换`scale`。默认阶段是check，不训练；smoke默认2mm/nw、种子42、两轮、每输入前32条。正式默认三个种子42/43/44；`--seed`可分批启动，`--micro-batch`可降显存占用。相同命令续跑，来源变化拒绝混用旧结果。不会自动串联正式训练。
+
+规格与比较关系见[候选说明](docs/candidates.md)。报告优先展示Accuracy差，保持Macro-F1选轮，并报告SDC漏报等取舍。结果不能保证提高，负向实验同样保留。
+
+## 项目结构与维护
+
+```text
+main.py                   唯一公开入口
+config/                   固定数据划分、排除规则、唯一候选配置
+gpufault/                 按职责分包
+  data/ models/           特征、图、骨干与候选注册
+  training/ evaluation/   训练、续跑、保存预测与查验
+  analysis/               数据描述分析
+notes/                    文献、报告、数据参考、历史计划
+reproducibility/          数据/结果清单、旧源码及依赖存档
+tests/                    当前合成与协议测试
+docs/                     完整复现、候选规格和代码规则
+results/                  历史证据与新的独立实验输出
+```
+
+新增代码规则写入[AGENTS.md](AGENTS.md)，实现路径见[架构说明](docs/architecture.md)。核心规则是一个环境、一个入口、共用训练引擎，新增方法不再复制`run_*.py`。笔记入口是[notes/README.md](notes/README.md)。
+
+## 他人完整复现与交付
+
+Git仓库只保存代码、配置、依赖锁、测试、文档和复现所需的源码存档。`results/`、数据、模型权重、环境、IDE配置和临时文件留在本地，不随代码提交。查看文档中的结果文件链接需要另行取得完整交付包。
+
+[完整复现指南](docs/reproducibility.md)包含数据校验、全部历史训练顺序、版本回放和新候选流程。历史源码存档有82份文件；其88个合成测试可独立解压回放。旧经典实验的依赖版本与当前锁不同，精确回放时显式切换同一个`.venv`中的版本，结束后恢复current；日常无需切换，也没有第二个虚拟环境。
 
 ```powershell
-uv run --locked python scripts/analyze_input_sensitivity.py
+.\.venv\Scripts\python.exe main.py package --out release/GPUFaultDetection-full.zip
 ```
 
-脚本只分析输入 1～15，统计每个输入的三类结果，并在所有输入都出现且每个输入至少有 10 次注入的静态位置上，计算统一位置权重后的占比、多数标签一致性和熵。输出在 `results/input_sensitivity/`，通俗解读及三个案例已写入原汇报文件 `notes/week1_report.md`。同位置不是同一次故障试验，不能从这些结果单独推断输入因果作用。
+交付包显式包含被git忽略的`.pt`检查点、joblib、概率、配置、报告和源码存档，并生成逐文件及ZIP哈希。数据和论文PDF按原来源另行获取。只发git源码可以重训，但不能核验未交付的历史模型；完整证据交付请使用上述打包命令。
 
-## 经典分类器训练与验证
-
-先运行上述预处理，再在项目根目录执行：
-
-```powershell
-uv run --locked python scripts/train_classical_baselines.py --program 2mm
-```
-
-参数也可改成 `--program all`，分别训练 11 个程序。脚本使用同一程序的输入 1—12 训练线性 SVM、决策树、随机森林和 AdaBoost；SVM 使用缩放数值特征，其余模型使用原始数值特征。四组参数预先固定，随机种子为 42。每个模型在输入 13—15 上计算 pooled Macro-F1、准确率、三类召回率和混淆矩阵，并单独报告每个输入的指标。按 pooled Macro-F1 选择一个模型；分数相同时按脚本中的模型顺序决定。最终测试集不参与此步骤。
-
-查看 `results/classical_baselines/2mm/validation_metrics.csv` 比较四个模型，查看 `per_input_metrics.csv` 分析 13—15 号输入，查看 `validation_metrics.json` 获取完整混淆矩阵和参数。`selected_model.joblib` 保存选中的分类器及对应预处理器，供后续冻结测试使用。`validation_predictions.csv` 保留每条验证记录的真实标签和四个预测标签。训练仍只使用 CPU 上的 scikit-learn，不需要 PyTorch 或 GPU。
-
-训练脚本在每个模型完成后，将模型和验证预测保存到 `results/classical_baselines/{program}/checkpoints/`。同一命令中断后重新运行，会核对数据文件、预处理器、模型参数和 scikit-learn 版本；匹配的模型显示 `restored` 并跳过训练，正在训练时被打断的模型重新训练。`run_state.json` 的 `status=complete` 表示该程序四个模型和汇总结果都已写完。旧检查点与当前配置不匹配时会重新训练，因此重新生成预处理器或改动参数不会误用旧模型。
-
-## 验证诊断与最终测试
-
-完成全部 11 个程序的训练后，先生成验证诊断和冻结清单，再评估未见输入：
-
-```powershell
-uv run --locked python scripts/freeze_classical_baselines.py
-uv run --locked python scripts/evaluate_frozen_baselines.py
-```
-
-前一条命令只使用验证预测，输出 `results/classical_baselines/validation_diagnostics.csv` 和 `frozen_manifest.json`。诊断列出各输入三类样本数及误判去向；缺少某一真实类别的输入要结合样本数解读其三分类 Macro-F1。冻结清单记录所选模型、预处理器、划分和验证报告的哈希，不改变模型或参数。
-
-后一条命令核对冻结文件后，按 50,000 行一批处理 `datasets/splits/{program}/test.csv` 的输入 16—30。结果位于 `results/classical_test/`：`summary.json` 对照 11 个程序的验证与测试 Macro-F1，每个程序的 `test_metrics.json` 和 `per_input_metrics.csv` 记录总体、逐输入指标、样本数与三分类混淆矩阵。已完成且哈希一致的结果会直接复用；中断后只需重新运行相同命令。测试文件中 `fip_tp` 的 `1` 与训练文件中的 `01` 都表示 0→1 翻转，按同一特征编码。
-
-## 数据来源与解释边界
-
-### 第 3—4 周：输入分组稳健性与动态行为
-
-在现有 11 个程序上运行独立的经典特征对照和无故障动态计数分析：
-
-```powershell
-.\.venv\Scripts\python.exe scripts/run_feature_robustness.py --program all
-.\.venv\Scripts\python.exe scripts/analyze_dynamic_inputs.py
-```
-
-第一条命令在训练输入 1—12 上做四折按输入分组验证（每折留出三个输入），并用全部训练输入拟合后在 13—15 上确认。四种原有分类器均比较 v1、v1+opcode、去静态位置编码但保留 opcode 三组特征。每折单独拟合编码器和缩放器；结果及可续跑的逐模型记录在 `results/robustness_opcode/`。其中 `historical_v1_audit.json` 核对新实验的 v1 验证结果与既有同参数基线一致。原冻结模型及其测试报告不被更新。
-
-第二条命令只分析 1—15 号输入的公开无故障动态指令计数，输出逐输入总数、逐内核执行量、非零静态指令位置覆盖率、输入对覆盖集合及描述性关联到 `results/dynamic_input_analysis/`。它将内核列保留为未经证实的原始值，不把它直接称为内核调用次数；非零位置覆盖率也不是真实控制流路径覆盖率。三篇文献阅读记录和本阶段结论在 `notes/`。两条命令均不读取 16—30 号输入的最终测试标签。
-
-来源：https://github.com/Yflyfly/Sera-DI 。下载入口及标签含义来自作者 README；0=Masked、1=SDC、2=DUE。本项目保留原始标签，不沿用上游对 lud 的 2→0 特例转换。
-
-故障注入分布取决于采样方式，不等于真实硬件自然故障率。Wilson 区间暂按独立伯努利试验计算；若存在重复或相关注入，区间可能偏窄。跨输入总体分布差异不能直接归因为输入，还需控制指令、翻转位和采样差异。当前统计并非预测模型性能。
-
-公开数据与代码仍分别遵循原作者的使用条件；本地下载不代表获得重新分发授权。
+GPU浮点归约可能使重新训练的结果有差异，不能承诺跨硬件位级一致。原始GPU故障注入过程还受公开数据未提供的运行日志等限制；可复现范围和已知限制详见复现指南。

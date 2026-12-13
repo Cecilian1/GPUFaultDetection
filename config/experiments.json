@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "seeds": [42, 43, 44],
+  "semantic": {"dimension": 70, "window": 5, "negative": 5, "epochs": 20, "seed": 42},
+  "hidden": 128,
+  "layers": 2,
+  "heads": 4,
+  "dropout": 0.2,
+  "learning_rate": 0.001,
+  "epochs": 30,
+  "patience": 5,
+  "batch_size": 64,
+  "micro_batch": 64,
+  "label_order": ["Masked", "SDC", "DUE"],
+  "bootstrap_repetitions": 10000,
+  "bootstrap_seed": 20261206,
+  "semantic_message": {
+    "revision": "global_initial_v1",
+    "encoder": {
+      "hidden": 128, "heads": 4, "layers": 4, "ffn": 512,
+      "dropout": 0.1, "max_length": 32, "dimension": 70,
+      "mlm_epochs": 30, "contrastive_epochs": 30,
+      "learning_rate": 0.0003, "weight_decay": 0.01,
+      "batch_size": 128, "gradient_clip": 1.0, "temperature": 0.1
+    }
+  }
+}

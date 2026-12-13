@@ -5,7 +5,7 @@ from pathlib import Path
 import numpy as np
 from sklearn.tree import DecisionTreeClassifier
 
-from scripts.train_classical_baselines import (
+from gpufault.training.train_classical_baselines import (
     checkpoint_signature,
     evaluate,
     load_checkpoint,

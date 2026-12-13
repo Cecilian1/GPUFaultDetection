@@ -4,7 +4,7 @@ import tempfile
 import unittest
 from pathlib import Path
 
-spec = importlib.util.spec_from_file_location("explore", Path(__file__).resolve().parents[1] / "scripts/explore_data.py")
+spec = importlib.util.spec_from_file_location("explore", Path(__file__).resolve().parents[1] / "gpufault/analysis/explore_data.py")
 module = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(module)
 
@@ -25,7 +25,7 @@ class AuditTests(unittest.TestCase):
                     w = csv.DictWriter(f, fieldnames=sorted(module.REQUIRED))
                     w.writeheader()
                     w.writerows(rows)
-            summary, audit = module.analyze(root)
+            summary, audit = module.analyze(root, include_final_test=True)
             self.assertEqual(audit["files"]["dataset_train.csv"]["duplicate_record_excess"], 1)
             self.assertEqual(next(iter(audit["overlaps"].values()))["shared_records"], 1)
             self.assertEqual(sum(r["count"] for r in summary if r["label"] == "DUE"), 3)

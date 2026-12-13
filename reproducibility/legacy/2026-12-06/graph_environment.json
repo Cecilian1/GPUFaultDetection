@@ -1,0 +1,46 @@
+{
+  "recorded_at": "2026-11-28T07:38:03.530419+00:00",
+  "system": "Windows-11-10.0.26200-SP0",
+  "python": "3.12.13",
+  "python_executable": "E:\\files\\code_pycharm\\GPUFaultDetection\\.venv-graph\\Scripts\\python.exe",
+  "packages": {
+    "torch": "2.6.0+cu124",
+    "pandas": "2.2.3",
+    "numpy": "2.2.6",
+    "scikit-learn": "1.6.1",
+    "scipy": "1.15.3",
+    "joblib": "1.4.2",
+    "tqdm": null,
+    "gensim": "4.4.0"
+  },
+  "project_files_sha256": {
+    "pyproject.toml": "e2f1c352aba4cba80bc14182155c80c6d91f5f5e1cb91841432223d06ae876c4",
+    "uv.lock": "3935e672a6c0b62e9394f1ac835f62e0ce3ca5901c043eeea7e4a43f5b8183d7",
+    "config/input_split.json": "aa3f9192be9438fb9de0971d44ff1ac329c3330b255e87c0e50b986083f17bed",
+    "config/data_exclusions.json": "1b000c76d9e7a0071e952486b0321014dffaf4ddccbbeefd45b214ef6f3c7011",
+    "config/graph_experiment.json": "d454912f025a82440dad179cdd45b8280993cceff6ce5c7f604f6dc8f8d46e84",
+    "requirements-graph.lock.txt": "d1d7eb228576823b65d9ca7c448a39efc66fe01849a132c4942e7110f829f92a"
+  },
+  "gpu": {
+    "returncode": 0,
+    "stdout": "NVIDIA GeForce RTX 4050 Laptop GPU, 555.97, 6141",
+    "stderr": ""
+  },
+  "cuda_compiler": {
+    "error": "[WinError 2] 系统找不到指定的文件。"
+  },
+  "git": {
+    "returncode": 0,
+    "stdout": "git version 2.49.0.windows.1",
+    "stderr": ""
+  },
+  "upstream_commit": {
+    "returncode": 0,
+    "stdout": "d33765dd017f1320f13524e452f167b0e01816ea",
+    "stderr": ""
+  },
+  "torch_runtime": {
+    "cuda_available": true,
+    "built_with_cuda": "12.4"
+  }
+}

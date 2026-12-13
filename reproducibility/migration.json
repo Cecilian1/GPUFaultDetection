@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-06",
+  "source_archive": "reproducibility/legacy/2026-12-06/source.zip",
+  "relocated": {
+    "scripts/classical_features.py": "gpufault/data/classical_features.py",
+    "scripts/opcode_features.py": "gpufault/data/opcode_features.py",
+    "scripts/audit_instruction_mapping.py": "gpufault/data/audit_instruction_mapping.py",
+    "scripts/create_input_splits.py": "gpufault/data/create_input_splits.py",
+    "scripts/prepare_classical_features.py": "gpufault/data/prepare_classical_features.py",
+    "scripts/prepare_opcode_features.py": "gpufault/data/prepare_opcode_features.py",
+    "scripts/graph_data.py": "gpufault/data/graph_data.py",
+    "scripts/candidate_features.py": "gpufault/data/candidate_features.py",
+    "scripts/explore_data.py": "gpufault/analysis/explore_data.py",
+    "scripts/analyze_input_sensitivity.py": "gpufault/analysis/analyze_input_sensitivity.py",
+    "scripts/analyze_dynamic_inputs.py": "gpufault/analysis/analyze_dynamic_inputs.py",
+    "scripts/dual_flow_model.py": "gpufault/models/dual_flow_model.py",
+    "scripts/candidate_model.py": "gpufault/models/candidate_model.py",
+    "scripts/train_classical_baselines.py": "gpufault/training/train_classical_baselines.py",
+    "scripts/run_feature_robustness.py": "gpufault/training/run_feature_robustness.py",
+    "scripts/candidate_experiment.py": "gpufault/training/engine.py",
+    "scripts/freeze_classical_baselines.py": "gpufault/evaluation/freeze_classical_baselines.py",
+    "scripts/evaluate_frozen_baselines.py": "gpufault/evaluation/evaluate_frozen_baselines.py",
+    "scripts/candidate_analysis.py": "gpufault/evaluation/candidate_analysis.py",
+    "scripts/diagnose_input_profiles.py": "gpufault/evaluation/diagnose_input_profiles.py"
+  },
+  "retired_scripts": [
+    "analyze_global_count_results.py",
+    "analyze_module_ablations.py",
+    "audit_graph_results.py",
+    "build_graph_report.py",
+    "build_week1_report.py",
+    "global_count_model.py",
+    "inspect_environment.py",
+    "module_ablation_model.py",
+    "run_combined_candidate.py",
+    "run_global_count_experiment.py",
+    "run_graph_experiment.py",
+    "run_instruction_bit_candidate.py",
+    "run_module_ablations.py",
+    "run_propagation_candidate.py",
+    "run_rdg_direction_candidate.py",
+    "run_scale_candidate.py",
+    "__init__.py"
+  ],
+  "retired_tests": [
+    "test_global_count_reports.py",
+    "test_global_counts.py",
+    "test_module_ablation_reports.py",
+    "test_module_ablations.py"
+  ],
+  "policy": "Original sources remain byte-for-byte in source.zip; old result metadata is not rewritten."
+}

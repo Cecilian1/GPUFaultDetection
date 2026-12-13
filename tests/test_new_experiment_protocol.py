@@ -5,9 +5,9 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 
-from scripts.analyze_dynamic_inputs import read_dynamic, spearman
-from scripts.opcode_features import OpcodeFeaturePreprocessor
-from scripts.run_feature_robustness import FOLDS, jobs
+from gpufault.analysis.analyze_dynamic_inputs import read_dynamic, spearman
+from gpufault.data.opcode_features import OpcodeFeaturePreprocessor
+from gpufault.training.run_feature_robustness import FOLDS, jobs
 
 
 class ExperimentProtocolTests(unittest.TestCase):

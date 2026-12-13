@@ -1,8 +1,47 @@
 __pycache__/
 .venv/
+.venv-graph/
 .uv-cache/
 .uv-python/
 .uv-tmp/
 datasets/
 external/
 *.pt
+/tmp/
+/release/
+/.idea/
+*.pyc
+/.pytest_cache/
+
+# Generated experiment artifacts stay local; deliver them with main.py package.
+/results/
+/downloads/
+*.joblib
+*.pkl
+*.pickle
+*.pth
+*.ckpt
+*.onnx
+*.safetensors
+*.npy
+*.npz
+*.zip
+*.7z
+*.tar
+*.gz
+# Immutable source-only archive is required for historical reproduction.
+!reproducibility/legacy/**/source.zip
+
+# Local credentials and tool caches.
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.log
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.DS_Store
+Thumbs.db

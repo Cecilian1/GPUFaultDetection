@@ -8,9 +8,9 @@ import pandas as pd
 from sklearn.metrics import confusion_matrix
 from sklearn.tree import DecisionTreeClassifier
 
-from scripts.classical_features import ClassicalFeaturePreprocessor, prepare_rows
-from scripts.evaluate_frozen_baselines import evaluate_program
-from scripts.train_classical_baselines import evaluate, evaluate_confusion, file_sha256
+from gpufault.data.classical_features import ClassicalFeaturePreprocessor, prepare_rows
+from gpufault.evaluation.evaluate_frozen_baselines import evaluate_program
+from gpufault.training.train_classical_baselines import evaluate, evaluate_confusion, file_sha256
 
 
 def row(input_id, label, inst_id):

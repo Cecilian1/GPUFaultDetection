@@ -7,8 +7,7 @@ from pathlib import Path
 import numpy as np
 
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from scripts.classical_features import (  # noqa: E402
+from gpufault.data.classical_features import (  # noqa: E402
     SOURCE_COLUMNS,
     ClassicalFeaturePreprocessor,
     load_split,

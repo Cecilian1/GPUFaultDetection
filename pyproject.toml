@@ -1,12 +1,52 @@
 [project]
 name = "gpufaultdetection"
-version = "0.1.0"
-description = "Add your description here"
-requires-python = ">=3.12"
+version = "0.2.0"
+description = "Reproducible multi-input GPU soft-error prediction experiments"
+requires-python = ">=3.12,<3.13"
 dependencies = [
-    "joblib",
-    "numpy",
-    "pandas",
-    "scikit-learn",
-    "scipy",
+    "torch==2.6.0+cu124",
+    "gensim==4.4.0",
+    "numpy==2.2.6",
+    "pandas==2.2.3",
+    "scipy==1.15.3",
+    "scikit-learn==1.6.1",
+    "joblib==1.4.2",
 ]
+
+[tool.uv]
+constraint-dependencies = [
+    "filelock==4.2.4",
+    "fsspec==2026.9.0",
+    "gensim==4.4.0",
+    "jinja2==3.1.6",
+    "joblib==1.4.2",
+    "markupsafe==3.0.3",
+    "mpmath==1.3.0",
+    "networkx==3.7",
+    "numpy==2.2.6",
+    "pandas==2.2.3",
+    "python-dateutil==4.0.0",
+    "pytz==2026.6",
+    "scikit-learn==1.6.1",
+    "scipy==1.15.3",
+    "setuptools==78.1.0",
+    "smart-open==10.0.1",
+    "sympy==1.13.1",
+    "threadpoolctl==3.8.0",
+    "torch==2.6.0+cu124",
+    "typing-extensions==4.16.0",
+    "tzdata==2026.6",
+    "wrapt==2.5.2",
+]
+environments = [
+    "sys_platform == 'win32' and platform_machine == 'AMD64'",
+    "sys_platform == 'linux' and platform_machine == 'x86_64'",
+]
+
+[tool.uv.sources]
+torch = { index = "pytorch-cu124" }
+
+[[tool.uv.index]]
+name = "pytorch-cu124"
+url = "https://download.pytorch.org/whl/cu124"
+explicit = true

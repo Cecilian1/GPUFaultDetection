@@ -5,9 +5,9 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 
-from scripts.audit_instruction_mapping import read_instructions
-from scripts.analyze_input_sensitivity import entropy
-from scripts.opcode_features import OpcodeFeaturePreprocessor
+from gpufault.data.audit_instruction_mapping import read_instructions
+from gpufault.analysis.analyze_input_sensitivity import entropy
+from gpufault.data.opcode_features import OpcodeFeaturePreprocessor
 
 
 def features(sites):
